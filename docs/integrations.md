@@ -1,5 +1,7 @@
 # Optional integrations
 
+Slop Sleuth includes two optional Marked workflows on macOS and an experimental local passage-signal adapter for the browser reader.
+
 ## Marked on macOS
 
 The [base installation](get-started.md) includes the pair command. You need Marked 3 and Pandoc for Markdown. Plain text keeps its line breaks and literal punctuation. The scorer still applies its usual code exclusions. The pair runs locally without a browser, server or Marked processor rule.
@@ -89,7 +91,7 @@ No weights, models, fonts, scoring scripts, training or automatic downloads are
 included. We could not establish a separate grant for Context's rank weights.
 The EcoGPT terms cover its own model. The [font license](https://github.com/context-dot-dev/slopsans/blob/main/dist/OFL.txt)
 and [MiniLM and ONNX notices](https://github.com/context-dot-dev/slopsans/blob/main/dist/ThirdPartyNotices.txt)
-cover other artifacts. Neither the combined classifier nor the neural bundle runs here.
+cover other artifacts. The combined classifier and neural bundle do not run here.
 
 The first 160 whitespace-separated words include Markdown and code. The
 adapter skips passages with fewer than 45 words containing ASCII letters.

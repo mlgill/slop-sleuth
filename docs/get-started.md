@@ -24,7 +24,7 @@ uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sle
 sg README.md
 ```
 
-You can pin a specific revision when reproducibility matters:
+Pin a full commit SHA when reproducibility matters.
 
 ```bash
 uv tool install --from 'git+https://github.com/mlgill/slop-sleuth@<full-commit-sha>' slop-sleuth
@@ -56,7 +56,7 @@ new executable directory in your shell.
 
 ## Gate prose in CI
 
-Use a threshold when you want prose checks to fail the build:
+Set a threshold to fail CI when prose falls below a score.
 
 ```bash
 sg -t 60 README.md docs/**/*.md
@@ -68,19 +68,19 @@ Add `-v` to inspect individual hits, or `-j` when you want JSON output for scrip
 
 Slop Sleuth has six presets. Three [audience profiles](writing-profiles.md) cover casual writing, professional email and leadership updates. The default (`ai_slop`) targets model-generated tells. Pass `--preset writing_quality` for opinionated style checks, or `--preset all` to run both pipelines together.
 
-Run the default `ai_slop` preset:
+Run the default `ai_slop` preset.
 
 ```bash
 sg README.md
 ```
 
-Run the `writing_quality` preset:
+Run the `writing_quality` preset.
 
 ```bash
 sg --preset writing_quality README.md
 ```
 
-Run both presets in one pass:
+Run both presets in one pass.
 
 ```bash
 sg --preset all README.md
@@ -90,7 +90,7 @@ When the active pipeline includes any non-default preset, each violation in the 
 
 ## Work from source
 
-From a local checkout, `uv run` exposes the same entry points without publishing a package first:
+From a local checkout, `uv run` exposes the same entry points without publishing a package first.
 
 ```bash
 uv run sg README.md
@@ -98,7 +98,7 @@ uv run slop-guard
 uv run sg-fit --help
 ```
 
-If you are working on this repository's documentation site, these project targets cover the Zensical workflow:
+For local documentation builds, use the Zensical targets.
 
 ```bash
 make docs-serve

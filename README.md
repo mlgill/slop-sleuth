@@ -56,7 +56,7 @@ uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://githu
 .reader/bin/slop-sleuth --viz --watch draft.md
 ```
 
-The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked and local model options](docs/integrations.md). CLI and MCP checks use neither the browser nor a model.
+The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked and local model options](docs/integrations.md). CLI and MCP checks run without a browser or a model.
 
 ## Marked on Mac
 
@@ -79,7 +79,7 @@ In these Marked prototype captures, M15 links the second “paradigm shift” to
 
 Register the local stdio MCP server with Claude Code or Codex. Append `--preset writing_quality`, `--preset all`, `--preset casual`, or `-c /path/to/config.jsonl` if you want a non-default startup rule set.
 
-Claude Code (CLI or `.mcp.json`):
+Configure Claude Code with the CLI or `.mcp.json`.
 
 ```bash
 claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
@@ -96,7 +96,7 @@ claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleut
 }
 ```
 
-Codex (CLI or `~/.codex/config.toml`):
+Configure Codex with the CLI or `~/.codex/config.toml`.
 
 ```bash
 codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
@@ -132,7 +132,7 @@ Texts under 10 words return `100` (`clean`). Longer passages score via `score = 
 
 ## MCP tools and audience profiles
 
-The MCP server exposes two read-only tools over stdio, both accepting an optional per-call `profile` argument that overrides the startup preset for that call only:
+The MCP server exposes two read-only tools over stdio. Both accept an optional per-call `profile` argument that overrides the startup preset for that call.
 
 | Tool | Signature | Behavior |
 | :--- | :--- | :--- |
@@ -141,18 +141,18 @@ The MCP server exposes two read-only tools over stdio, both accepting an optiona
 
 Keep MCP responses private. For reports without excerpts, use `--annotations`.
 
-Available presets (`--preset` in CLI/MCP/hook or `profile` per MCP call):
+Select one of six presets with `--preset` in the CLI, MCP server, or hook, or with `profile` on an MCP call.
 
 | Preset | Scope | Notes |
 | :--- | :--- | :--- |
 | `default` | Original 24 AI-slop rules | Lexical clichés, assistant tone, weasel words, Markdown overuse, rhythm, phrase reuse. |
 | `writing_quality` | Opinionated prose style rules | Flags style-only issues with explicit `category` tagging. |
 | `all` | `default` + `writing_quality` | Combined rule set with per-category counts. |
-| `casual` | Brief, warm personal drafts | `-1` pattern penalty; strips code blocks; emits semantic `review_requirements` at 50+ prose words. |
-| `professional-email` | Direct external or team emails | `-2` pattern penalty; checks clear request/next steps; emits semantic `review_requirements` at 50+ prose words. |
-| `leadership-update` | Concise status and decision updates | `-2` pattern penalty; tighter repeated-phrase threshold (2 hits of 6–8 words); checks outcome framing and evidence. |
+| `casual` | Brief, warm personal drafts | Uses a `-1` pattern penalty, strips code blocks, and emits semantic `review_requirements` at 50+ prose words. |
+| `professional-email` | Direct external or team emails | Uses a `-2` pattern penalty, checks for a clear request or next steps, and emits semantic `review_requirements` at 50+ prose words. |
+| `leadership-update` | Concise status and decision updates | Uses a `-2` pattern penalty, lowers the repeated-phrase threshold to 2 hits of 6–8 words, and checks outcome framing and evidence. |
 
-A clean numeric score under an audience profile means no configured pattern triggered; any returned `review_requirements` remain pending semantic review for the writing agent. See [docs/writing-profiles.md](./docs/writing-profiles.md) for rule details and the optional non-blocking `sg-hook` Stop-event adapter.
+A clean numeric score under an audience profile means no configured pattern triggered. Any returned `review_requirements` remain pending semantic review for the writing agent. See [docs/writing-profiles.md](./docs/writing-profiles.md) for rule details and the optional non-blocking `sg-hook` Stop-event adapter.
 
 ## CLI reference (`sg`)
 
@@ -167,13 +167,13 @@ Each `INPUT` can be a file path, `-` for stdin, or a quoted inline string. Mixed
 | `--preset NAME` | Load one of the six packaged presets (`default`, `writing_quality`, `all`, `casual`, `professional-email`, `leadership-update`). Mutually exclusive with `--config`. |
 | `-c`, `--config JSONL` | Load a custom JSONL rule configuration file. |
 | `-t`, `--threshold SCORE` | Minimum passing score (0–100). Exits `1` when any input falls below `SCORE`. |
-| `-v`, `--verbose` | Print individual violations with character offsets and advice. |
+| `-v`, `--verbose` | Print individual violations with context and advice. |
 | `-j`, `--json` | Emit JSON including `source` (raw inline/stdin string or file path). |
 | `-q`, `--quiet` | Print only inputs that fail `--threshold`. |
 | `-s`, `--score-only` | Print numeric scores only. |
 | `--counts` | Append per-rule hit counts to the summary line. |
 
-Exit codes: `0` when all inputs pass (or no threshold is set), `1` when any input scores below `--threshold`, and `2` on input/config errors.
+The command exits `0` when all inputs pass or no threshold is set, `1` when any input scores below `--threshold`, and `2` on input or config errors.
 
 <details>
 <summary><strong>CLI examples and output schema</strong></summary>
@@ -195,15 +195,15 @@ sg -q -t 60 docs/*.md
 sg -c /path/to/config.jsonl draft.md
 ```
 
-CLI `--json` output and MCP tool responses share this schema (MCP omits `source`, and `violations[].type` is always `"Violation"`):
+CLI `--json` output and MCP tool responses share this schema. MCP omits `source`, and `violations[].type` is always `"Violation"`.
 
 ```text
-source               CLI JSON only; raw inline/stdin text or full file path
+source               CLI JSON only, raw inline/stdin text or full file path
 score                0-100 integer
 band                 "clean" | "light" | "moderate" | "heavy" | "saturated"
 word_count           integer
 violations           array of {type, rule, match, context, penalty, start, end}
-counts               per-category violation counts
+counts               per-rule violation counts
 total_penalty        sum of all penalty values
 weighted_sum         after concentration multiplier
 density              weighted_sum per 1000 words
@@ -219,23 +219,23 @@ review_requirements  pending semantic criteria (empty for legacy presets)
 | Score | Band | Typical interpretation |
 | :--- | :--- | :--- |
 | 80–100 | `clean` | Minimal or zero formulaic markers detected. |
-| 60–79 | `light` | Minor tics; usually quick spot edits. |
+| 60–79 | `light` | Minor tics that usually need quick spot edits. |
 | 40–59 | `moderate` | Noticeable structural or lexical repetition. |
-| 20–39 | `heavy` | Dense formulaic phrasing; needs a focused rewrite. |
+| 20–39 | `heavy` | Dense formulaic phrasing that needs a focused rewrite. |
 | 0–19 | `saturated` | Severe AI-template markers throughout. |
 
 The default rule set checks stock hype vocabulary, boilerplate phrases, assistant tone markers, unattributed weasel phrasing, AI self-disclosure, placeholders, bullet/blockquote/horizontal-rule density, mid-sentence keyword bolding, sentence rhythm, em-dash or colon overuse, contrast and setup-resolution tells, pithy fragments, repeated 4–8 word phrases, copula chains, extreme sentence length, aphoristic closers, and uneven paragraph cadence.
 
 ## Fit custom rule configs (`sg-fit`)
 
-Fit a custom JSONL rule configuration from positive target examples (`.jsonl` rows with `{"text": "..."}` or plain `.txt`/`.md` files) and optional negative examples:
+Fit a custom JSONL rule configuration from positive target examples (`.jsonl` rows with `{"text": "..."}` or plain `.txt`/`.md` files) and optional negative examples.
 
 ```bash
 sg-fit data.jsonl rules.fitted.jsonl
-sg-fit --output rules.fitted.jsonl --negative-dataset bad.jsonl **/*.md
+sg-fit --output rules.fitted.jsonl --negative-dataset bad.jsonl -- **/*.md
 ```
 
-Supported flags: `--init JSONL` (seed from a custom config instead of packaged defaults), `--negative-dataset INPUT [...]` (repeatable; rows normalized to label `0`), `--no-calibration` (skip contrastive penalty calibration on large corpora), and `--output JSONL` (required for multiple training inputs).
+Optional flags include `--init JSONL` to start from a custom config, `--negative-dataset INPUT [...]` (repeatable, with rows normalized to label `0`), `--no-calibration` to skip contrastive penalty calibration on large corpora, and `--output JSONL` for multiple training inputs. Put `--` before positive training inputs when they follow `--negative-dataset`.
 
 ## Development and verification
 
