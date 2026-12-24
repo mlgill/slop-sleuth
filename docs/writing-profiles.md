@@ -36,10 +36,10 @@ results and checks audience authorization for personal attribution or sensitive
 business details. This profile assesses writing; it does not validate science.
 
 ```bash
-sg --preset casual -v draft.md
-sg --preset professional-email --json email.md
-sg --preset leadership-update status.md
-slop-guard --preset casual --require-absolute-paths
+slop-sleuth --preset casual -v draft.md
+slop-sleuth --preset professional-email --json email.md
+slop-sleuth --preset leadership-update status.md
+slop-sleuth-mcp --preset casual --require-absolute-paths
 ```
 
 Both MCP tools accept an optional `profile` argument with these three names or
@@ -51,7 +51,7 @@ so the server's working directory cannot select the wrong file.
 
 ## Optional report hook
 
-`sg-hook --preset casual` reads a JSON Stop event from stdin. It requires
+`slop-sleuth-hook --preset casual` reads a JSON Stop event from stdin. It requires
 `hook_event_name: "Stop"`, `stop_hook_active: false`, and a nonempty string
 `last_assistant_message`. It ignores transcript paths and unsupported events.
 When patterns match, it returns a compact `systemMessage` with the score, count,

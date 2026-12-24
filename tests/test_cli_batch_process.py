@@ -29,7 +29,7 @@ def test_cli_batch_retains_results_and_prioritizes_read_errors(
         arguments.insert(0, str(bad))
     result = subprocess.run(
         [
-            str(Path(sys.executable).parent / "sg"),
+            str(Path(sys.executable).parent / "slop-sleuth"),
             "--json",
             "-t",
             str(threshold),

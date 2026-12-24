@@ -4,7 +4,7 @@
 # [tool.uv.sources]
 # slop-sleuth = { path = ".." }
 # ///
-"""Fit all default slop-guard rules on a benchmark corpus and print config diffs.
+"""Fit all default Slop Sleuth rules on a benchmark corpus and print config diffs.
 
 Example:
     uv run benchmark/fit_rules_on_us_pd_newspapers.py --sample-size 9000
@@ -28,7 +28,7 @@ SRC_ROOT = REPO_ROOT / "src"
 if str(SRC_ROOT) not in sys.path:
     sys.path.insert(0, str(SRC_ROOT))
 
-from slop_guard.rules import build_default_rules  # noqa: E402
+from slop_sleuth.rules import build_default_rules  # noqa: E402
 
 
 def parse_args() -> argparse.Namespace:

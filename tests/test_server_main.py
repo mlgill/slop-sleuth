@@ -1,11 +1,11 @@
-"""Tests for the ``slop-guard`` MCP server launcher CLI."""
+"""Tests for the ``slop-sleuth-mcp`` MCP server launcher CLI."""
 
 from __future__ import annotations
 
 import pytest
 
-from slop_guard.apps import mcp as server
-from slop_guard.version import PACKAGE_VERSION
+from slop_sleuth.apps import mcp as server
+from slop_sleuth.version import PACKAGE_VERSION
 
 
 @pytest.fixture
@@ -18,7 +18,7 @@ def server_pipeline(patch_pipeline, recording_pipeline_cls):
 def test_main_version_flag_prints_package_version(
     capsys: pytest.CaptureFixture[str],
 ) -> None:
-    """``slop-guard --version`` should print package version and exit cleanly."""
+    """``slop-sleuth-mcp --version`` should print package version and exit cleanly."""
     with pytest.raises(SystemExit) as raised:
         server.main(["--version"])
 

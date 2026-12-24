@@ -7,20 +7,20 @@ and the analyzer aggregates per-category counts into ``category_counts``.
 
 from importlib.resources import files
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.document import AnalysisDocument
-from slop_guard.engine import analyze_text
-from slop_guard.rules import Pipeline
-from slop_guard.rules.catalog import (
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.engine import analyze_text
+from slop_sleuth.rules import Pipeline
+from slop_sleuth.rules.catalog import (
     DEFAULT_RULE_PATHS,
     WRITING_QUALITY_RULE_PATHS,
 )
-from slop_guard.rules.registry import resolve_rule_type
+from slop_sleuth.rules.registry import resolve_rule_type
 
 
 def _writing_quality_pipeline_path() -> str:
     """Return the absolute path of the packaged writing_quality.jsonl."""
-    return str(files("slop_guard.rules").joinpath("assets/writing_quality.jsonl"))
+    return str(files("slop_sleuth.rules").joinpath("assets/writing_quality.jsonl"))
 
 
 def test_default_pipeline_rules_are_tagged_ai_slop() -> None:

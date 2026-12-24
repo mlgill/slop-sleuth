@@ -12,8 +12,8 @@ from urllib.parse import unquote, urlsplit
 import pytest
 from playwright.sync_api import expect, sync_playwright
 
-from slop_guard.annotations import annotate
-from slop_guard.apps.cli import cli_main
+from slop_sleuth.annotations import annotate
+from slop_sleuth.apps.cli import cli_main
 from slop_sleuth_reader.document import Conflict, open_document
 from slop_sleuth_reader.server import session
 

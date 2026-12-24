@@ -1,6 +1,6 @@
 """Tests for reusable Markdown code-span views."""
 
-from slop_guard.markdown import MarkdownCodeView
+from slop_sleuth.markdown import MarkdownCodeView
 
 
 def test_markdown_code_view_tracks_fenced_and_inline_code_separately() -> None:

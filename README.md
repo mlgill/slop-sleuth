@@ -6,12 +6,9 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![CLI and MCP](https://img.shields.io/badge/interfaces-CLI%20%7C%20MCP%20%7C%20Hook-0A66C2)](#mcp-tools-and-audience-profiles)
 [![Hosts](https://img.shields.io/badge/hosts-Claude%20Code%20%7C%20Codex-6E56CF)](#add-to-your-agent)
-[![Upstream Docs](https://img.shields.io/badge/upstream%20docs-GitHub%20Pages-0f706f?logo=githubpages&logoColor=white)](https://eric-tramel.github.io/slop-guard/docs/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](./LICENSE)
 
 Slop Sleuth checks English prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
-
-Slop Sleuth is an independent project based on Eric W. Tramel’s slop-guard. See the [credits](#credits) for the project’s origins and contributors.
 
 - Check a file in Terminal or connect an agent over MCP.
 - Review individual findings in the [browser reader](docs/reader.md). Choose light or dark mode and opt in to editing.
@@ -23,18 +20,16 @@ Slop Sleuth is an independent project based on Eric W. Tramel’s slop-guard. Se
 
 Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). Install from Git. Slop Sleuth has no PyPI release.
 
-**Already using Slop Guard?** Both tools install the same four legacy commands.
-Follow the [side-by-side migration](docs/get-started.md#move-from-slop-guard)
-to keep your working MCP launchers. For a fresh installation, run
+If you already have an earlier installation, follow the [migration guide](docs/get-started.md#migrate-an-existing-installation) to avoid command conflicts.
 
 ```bash
 uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
 slop-sleuth README.md
-sg --preset leadership-update -v status.md
-sg -t 60 docs/*.md
+slop-sleuth --preset leadership-update -v status.md
+slop-sleuth -t 60 docs/*.md
 ```
 
-You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 sg README.md`.
+You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth README.md`.
 
 ## Local annotations and preview
 
@@ -42,7 +37,7 @@ You can also run a single command without installing persistently via `uvx --fro
 slop-sleuth --annotations --preset professional-email draft.md
 ```
 
-[Annotation JSON](docs/annotations.md) omits the draft, its path and excerpts. The revision hash covers the original bytes, including line endings. Keep reports private. Legacy `sg -j` output can include source text and paths. Existing `slop_guard` imports, `sg`, `sg-fit`, `sg-hook` and the `slop-guard` MCP command still work.
+[Annotation JSON](docs/annotations.md) omits the draft, its path and excerpts. The revision hash covers the original bytes, including line endings. Keep reports private. The standard `slop-sleuth -j` report can include source text and paths.
 
 Install the [optional local reader](docs/reader.md) in a fresh environment. Keep an older two-package installation separate. Both versions supply the same Marked command.
 
@@ -52,7 +47,7 @@ uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://githu
 .reader/bin/slop-sleuth --viz --watch draft.md
 ```
 
-The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked and local model options](docs/integrations.md). CLI and MCP checks run without a browser or a model.
+The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked setup](docs/integrations.md).
 
 ## Marked on Mac
 
@@ -78,7 +73,7 @@ We checked both versions of a synthetic draft with **All rules**. The [original]
 
 A score of 100 means only that none of the configured patterns matched. It says nothing about writing quality or authorship.
 
-To reproduce the scores from a checkout, [install the CLI](#quick-start) and run `sg --preset all examples/collaboration/before.md examples/collaboration/after.md`.
+To reproduce the scores from a checkout, [install the CLI](#quick-start) and run `slop-sleuth --preset all examples/collaboration/before.md examples/collaboration/after.md`.
 
 ### Before editing
 
@@ -105,15 +100,15 @@ Register the local stdio MCP server with Claude Code or Codex. Append `--preset 
 Configure Claude Code with the CLI or `.mcp.json`.
 
 ```bash
-claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
+claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
 ```
 
 ```json
 {
   "mcpServers": {
-    "slop-guard": {
+    "slop-sleuth": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
     }
   }
 }
@@ -122,36 +117,16 @@ claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleut
 Configure Codex with the CLI or `~/.codex/config.toml`.
 
 ```bash
-codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
+codex mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
 ```
 
 ```toml
-[mcp_servers.slop-guard]
+[mcp_servers.slop-sleuth]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
 ```
 
-To launch an installed binary directly without `uvx` on every startup, run `uv tool dir --bin` and point the client `command` at the absolute `slop-guard` path (avoid `~` in desktop client configs). For plugin launchers whose working directory differs from the caller workspace, pass `--require-absolute-paths`. See [docs/agents.md](./docs/agents.md) for dual-preset configurations.
-
-## How the pipeline works
-
-```mermaid
-flowchart TD
-    A["Input text, stdin, or file path"] --> B["Select preset or custom JSONL config"]
-    B --> C{"prose_only header set?"}
-    C -->|"Yes (audience profiles)"| D["Strip Markdown and HTML code blocks"]
-    C -->|"No (default / writing_quality / all)"| E["Tokenize full document"]
-    D --> F["Run lexical + structural + passage analyzers"]
-    E --> F
-    F --> G["Apply concentration multiplier and exp(-lambda * density) decay"]
-    G --> H{"Audience profile and >= 50 prose words?"}
-    H -->|"Yes"| I["Attach pending semantic review_requirements"]
-    H -->|"No"| J["Return score, band, violations + advice"]
-    I --> J
-    J --> K["CLI exit gate (sg) / MCP tool payload (slop-guard) / Stop hook (sg-hook)"]
-```
-
-Texts under 10 words return `100` (`clean`). Longer passages score via `score = 100 * exp(-lambda * density)`, where `density` is the weighted penalty sum per 1,000 words. Repeated tics in concentration-weighted categories (contrast pairs, setup-resolution, pithy fragments) incur a higher penalty than isolated hits.
+To launch an installed binary directly without `uvx` on every startup, run `uv tool dir --bin` and point the client `command` at the absolute `slop-sleuth-mcp` path (avoid `~` in desktop client configs). For plugin launchers whose working directory differs from the caller workspace, pass `--require-absolute-paths`. See [docs/agents.md](./docs/agents.md) for dual-preset configurations.
 
 ## MCP tools and audience profiles
 
@@ -175,12 +150,12 @@ Select one of six presets with `--preset` in the CLI, MCP server, or hook, or wi
 | `professional-email` | Direct external or team emails | Uses a `-2` pattern penalty, checks for a clear request or next steps, and emits semantic `review_requirements` at 50+ prose words. |
 | `leadership-update` | Concise status and decision updates | Uses a `-2` pattern penalty, lowers the repeated-phrase threshold to 2 hits of 6–8 words, and checks outcome framing and evidence. |
 
-A clean numeric score under an audience profile means no configured pattern triggered. Any returned `review_requirements` remain pending semantic review for the writing agent. See [docs/writing-profiles.md](./docs/writing-profiles.md) for rule details and the optional non-blocking `sg-hook` Stop-event adapter.
+A clean numeric score under an audience profile means no configured pattern triggered. Any returned `review_requirements` remain pending semantic review for the writing agent. See [docs/writing-profiles.md](./docs/writing-profiles.md) for rule details and the optional non-blocking `slop-sleuth-hook` Stop-event adapter.
 
-## CLI reference (`sg`)
+## CLI reference (`slop-sleuth`)
 
 ```text
-sg [OPTIONS] INPUT [INPUT ...]
+slop-sleuth [OPTIONS] INPUT [INPUT ...]
 ```
 
 Each `INPUT` can be a file path, `-` for stdin, or a quoted inline string. Mixed batch runs evaluate valid inputs while propagating file/read errors through the exit code.
@@ -203,19 +178,19 @@ The command exits `0` when all inputs pass or no threshold is set, `1` when any 
 
 ```bash
 # Summary line per file
-sg draft.md
+slop-sleuth draft.md
 # => draft.md: 72/100 [light] (1843 words) *
 
 # Inline text and stdin
-sg "This is some test text"
-echo "Latency dropped from 180 ms to 95 ms." | sg -
+slop-sleuth "This is some test text"
+echo "Latency dropped from 180 ms to 95 ms." | slop-sleuth -
 
 # JSON scripting and CI gate
-sg -j report.md | jq '.score'
-sg -q -t 60 docs/*.md
+slop-sleuth -j report.md | jq '.score'
+slop-sleuth -q -t 60 docs/*.md
 
 # Custom JSONL rules
-sg -c /path/to/config.jsonl draft.md
+slop-sleuth -c /path/to/config.jsonl draft.md
 ```
 
 CLI `--json` output and MCP tool responses share this schema. MCP omits `source`, and `violations[].type` is always `"Violation"`.
@@ -249,32 +224,6 @@ review_requirements  pending semantic criteria (empty for legacy presets)
 
 The default rule set checks stock hype vocabulary, boilerplate phrases, assistant tone markers, unattributed weasel phrasing, AI self-disclosure, placeholders, bullet/blockquote/horizontal-rule density, mid-sentence keyword bolding, sentence rhythm, em-dash or colon overuse, contrast and setup-resolution tells, pithy fragments, repeated 4–8 word phrases, copula chains, extreme sentence length, aphoristic closers, and uneven paragraph cadence.
 
-## Fit custom rule configs (`sg-fit`)
-
-Fit a custom JSONL rule configuration from positive target examples (`.jsonl` rows with `{"text": "..."}` or plain `.txt`/`.md` files) and optional negative examples.
-
-```bash
-sg-fit data.jsonl rules.fitted.jsonl
-sg-fit --output rules.fitted.jsonl --negative-dataset bad.jsonl -- **/*.md
-```
-
-Optional flags include `--init JSONL` to start from a custom config, `--negative-dataset INPUT [...]` (repeatable, with rows normalized to label `0`), `--no-calibration` to skip contrastive penalty calibration on large corpora, and `--output JSONL` for multiple training inputs. Put `--` before positive training inputs when they follow `--negative-dataset`.
-
-## Development and verification
-
-From a local checkout, run the tools directly via `uv run` (`uv run sg`, `uv run slop-guard`, `uv run sg-fit`). The tracked `.mcp.json` launches `uv run slop-guard` against the local checkout with no machine-specific paths.
-
-After installing or upgrading the MCP server, verify `--help` lists `--preset`, reconnect your client, and call both `check_slop` and `check_slop_file` on a short sample to confirm structured output validation.
-
-```bash
-make sync          # Install project and dev dependencies with uv
-make check         # Ruff format/lint, ty type check, pytest with >=80% branch coverage
-make docs-check    # Build Zensical docs and lint README.md + docs/*.md at threshold 60
-make verify-wheel  # Build sdist/wheel and verify slop_guard/py.typed is packaged
-```
-
-CI runs `make check` across Python 3.11, 3.12, and 3.13, `make docs-check`, and `make verify-wheel` on every pull request.
-
 ## Benchmark snapshot
 
 On December 24, 2026, we ran Slop Sleuth and Eric W. Tramel’s slop-guard on the same 9,001 public-domain newspaper pages. The default scores matched on every page, with a median of 90. Neither project showed a consistent speed advantage. The charts show Slop Sleuth’s results.
@@ -301,7 +250,7 @@ See the [issue and pull request map](HISTORY.md) for the original GitHub fork. T
 
 Slop Sleuth builds on [Eric W. Tramel’s slop-guard](https://github.com/eric-tramel/slop-guard) and its contributors. It retains the rule engine, command line, Python API, MCP server and [MIT license](LICENSE). [Third-party notices](THIRD_PARTY_NOTICES.md) trace the semantic review work to Sam Havens and the report-only hook to Eric Tramel. Tramel also designed the newspaper and per-rule benchmarks. Slop Sleuth adds audience profiles and a revision-aware annotation format.
 
-[Slop Sans by Context.dev](https://github.com/context-dot-dev/slopsans/blob/5773ac559bea48bc2d12abc88c2ef1474c092f9d/DESIGN.md) inspired the idea of keeping passage signals separate from underlined phrases. Its detector work draws on [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b) by [EcoGPT](https://ecogpt.com) ([attribution terms](https://github.com/context-dot-dev/slopsans/blob/main/dist/EcoGPT-LICENSE.txt)). Its [notices](https://github.com/context-dot-dev/slopsans/blob/main/dist/ThirdPartyNotices.txt) cover [MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) (Apache 2.0) and [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT). The [font has its own OFL](https://github.com/context-dot-dev/slopsans/blob/main/dist/OFL.txt). Slop Sleuth ships none of that code, data, model or font material. No endorsement is implied.
+[Slop Sans by Context.dev](https://github.com/context-dot-dev/slopsans/blob/5773ac559bea48bc2d12abc88c2ef1474c092f9d/DESIGN.md) inspired the idea of keeping passage signals separate from underlined phrases.
 
 ### License and acknowledgements
 

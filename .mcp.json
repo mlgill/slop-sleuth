@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "slop-guard-dev": {
+    "slop-sleuth": {
       "command": "uv",
-      "args": ["run", "slop-guard"]
+      "args": ["run", "slop-sleuth-mcp"]
     }
   }
 }

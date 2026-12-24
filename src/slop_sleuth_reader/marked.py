@@ -4,7 +4,7 @@ import os
 import sys
 from html import escape
 
-from slop_guard.annotations import annotate
+from slop_sleuth.annotations import annotate
 
 
 def render(text: str) -> str:

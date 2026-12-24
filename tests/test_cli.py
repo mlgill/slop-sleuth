@@ -1,4 +1,4 @@
-"""Tests for ``sg`` CLI argument and output behavior."""
+"""Tests for ``slop-sleuth`` CLI argument and output behavior."""
 
 from __future__ import annotations
 
@@ -9,9 +9,9 @@ from pathlib import Path
 
 import pytest
 
-from slop_guard.apps import cli
-from slop_guard.document import word_count
-from slop_guard.version import PACKAGE_VERSION
+from slop_sleuth.apps import cli
+from slop_sleuth.document import word_count
+from slop_sleuth.version import PACKAGE_VERSION
 
 
 @pytest.fixture
@@ -35,7 +35,7 @@ def _fake_result(source: str, score: int = 75) -> dict[str, object]:
 
 
 def test_requires_at_least_one_input(capsys: pytest.CaptureFixture[str]) -> None:
-    """Running ``sg`` with no args should exit with an argument error."""
+    """Running ``slop-sleuth`` with no args should exit with an argument error."""
     with pytest.raises(SystemExit) as raised:
         cli.cli_main([])
 
@@ -53,7 +53,7 @@ def test_rejects_empty_string_input(
 
     assert exit_code == cli.EXIT_ERROR
     assert captured.out == ""
-    assert "sg: input 1 is empty" in captured.err
+    assert "slop-sleuth: input 1 is empty" in captured.err
     assert "No such file" not in captured.err
     assert cli_pipeline.loaded_paths == []
 
@@ -71,7 +71,7 @@ def test_rejects_empty_string_input_after_valid_argument(
 
     assert exit_code == cli.EXIT_ERROR
     assert captured.out == ""
-    assert "sg: input 2 is empty" in captured.err
+    assert "slop-sleuth: input 2 is empty" in captured.err
     assert cli_pipeline.loaded_paths == []
 
 
@@ -168,7 +168,7 @@ def test_json_mode_rejects_empty_string_input(
 
     assert exit_code == cli.EXIT_ERROR
     assert captured.out == ""
-    assert "sg: input 1 is empty" in captured.err
+    assert "slop-sleuth: input 1 is empty" in captured.err
     assert cli_pipeline.loaded_paths == []
 
 
@@ -308,7 +308,7 @@ def test_missing_config_path_reports_clean_error(
 
     assert exit_code == cli.EXIT_ERROR
     assert captured.out == ""
-    assert captured.err.strip() == f"sg: {missing_config}: No such file"
+    assert captured.err.strip() == f"slop-sleuth: {missing_config}: No such file"
     assert "Traceback" not in captured.err
 
 
@@ -325,7 +325,7 @@ def test_directory_config_path_reports_clean_error(
 
     assert exit_code == cli.EXIT_ERROR
     assert captured.out == ""
-    assert captured.err.strip() == f"sg: {config_dir}: Is a directory"
+    assert captured.err.strip() == f"slop-sleuth: {config_dir}: Is a directory"
     assert "Traceback" not in captured.err
 
 
@@ -341,7 +341,7 @@ def test_invalid_utf8_config_path_reports_clean_error(
 
     assert exit_code == cli.EXIT_ERROR
     assert captured.out == ""
-    assert captured.err.strip() == f"sg: {config_file}: Invalid UTF-8"
+    assert captured.err.strip() == f"slop-sleuth: {config_file}: Invalid UTF-8"
     assert "Traceback" not in captured.err
 
 

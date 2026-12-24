@@ -8,7 +8,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from slop_guard.version import PACKAGE_VERSION
+from slop_sleuth.version import PACKAGE_VERSION
 
 
 def install() -> None:

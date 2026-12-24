@@ -1,8 +1,8 @@
 """Regression tests for staged contrast-pair detection."""
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules.sentence import ContrastPairRule, ContrastPairRuleConfig
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules.sentence import ContrastPairRule, ContrastPairRuleConfig
 
 
 def _build_rule() -> ContrastPairRule:

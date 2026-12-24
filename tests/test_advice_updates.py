@@ -2,8 +2,8 @@
 
 import pytest
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.engine import analyze_text
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.engine import analyze_text
 
 
 def test_slop_word_advice_uses_category_specific_templates() -> None:

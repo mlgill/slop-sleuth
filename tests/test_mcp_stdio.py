@@ -14,7 +14,7 @@ import pytest
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
-from slop_guard.rules.presets import PRESET_CHOICES
+from slop_sleuth.rules.presets import PRESET_CHOICES
 
 
 @pytest.mark.parametrize("preset", [None, "writing_quality", "all"])
@@ -31,7 +31,7 @@ def test_installed_server_returns_valid_results_over_stdio(
     target = tmp_path / "sample prose.md"
     target.write_text(text, encoding="utf-8")
     executable = Path(sysconfig.get_path("scripts")) / (
-        "slop-guard.exe" if os.name == "nt" else "slop-guard"
+        "slop-sleuth-mcp.exe" if os.name == "nt" else "slop-sleuth-mcp"
     )
     assert executable.is_file()
     args: list[str] = []
@@ -45,7 +45,7 @@ def test_installed_server_returns_valid_results_over_stdio(
         """Initialize, discover tools, and validate their wire-format results."""
         async with stdio_client(server) as (read, write):
             async with ClientSession(read, write) as session:
-                await session.initialize()
+                assert (await session.initialize()).serverInfo.name == "slop-sleuth"
                 tools = (await session.list_tools()).tools
                 assert {tool.name for tool in tools} == {
                     "check_slop",
@@ -84,7 +84,7 @@ def test_profile_selection_and_absolute_file_contract_over_stdio(
 ) -> None:
     """Validate every profile, pending guidance, and errors through installed MCP."""
     executable = Path(sysconfig.get_path("scripts")) / (
-        "slop-guard.exe" if os.name == "nt" else "slop-guard"
+        "slop-sleuth-mcp.exe" if os.name == "nt" else "slop-sleuth-mcp"
     )
     text = (
         "Bottom line: we should utilize the report in order to finish the review. "
@@ -160,7 +160,7 @@ def test_development_config_launches_from_checkout() -> None:
     """Launch the tracked developer entry with the current test environment."""
     root = Path(__file__).resolve().parents[1]
     config = json.loads((root / ".mcp.json").read_text(encoding="utf-8"))["mcpServers"][
-        "slop-guard-dev"
+        "slop-sleuth"
     ]
     server = StdioServerParameters(
         command=config["command"],

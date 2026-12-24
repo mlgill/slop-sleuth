@@ -1,11 +1,11 @@
-"""Tests for the ``sg-fit`` CLI."""
+"""Tests for the ``slop-sleuth-fit`` CLI."""
 
 from __future__ import annotations
 
 import pytest
 
-from slop_guard.apps import fit as fit_cli
-from slop_guard.version import PACKAGE_VERSION
+from slop_sleuth.apps import fit as fit_cli
+from slop_sleuth.version import PACKAGE_VERSION
 
 
 @pytest.fixture
@@ -18,7 +18,7 @@ def fit_pipeline(patch_pipeline, recording_pipeline_cls):
 def test_fit_main_version_flag_prints_package_version(
     capsys: pytest.CaptureFixture[str],
 ) -> None:
-    """``sg-fit --version`` should print package version and exit cleanly."""
+    """``slop-sleuth-fit --version`` should print package version and exit cleanly."""
     with pytest.raises(SystemExit) as raised:
         fit_cli.fit_main(["--version"])
 

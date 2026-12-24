@@ -14,13 +14,13 @@ from pathlib import Path
 
 import pytest
 
-from slop_guard.apps import cli, hook
-from slop_guard.document import AnalysisDocument
-from slop_guard.engine import analyze_text
-from slop_guard.rules.passage.substantial_prose_style import SubstantialProseStyleRule
-from slop_guard.rules.pipeline import Pipeline
-from slop_guard.rules.presets import PROFILE_NAMES, load_preset
-from slop_guard.rules.prose import ProsePipeline
+from slop_sleuth.apps import cli, hook
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.engine import analyze_text
+from slop_sleuth.rules.passage.substantial_prose_style import SubstantialProseStyleRule
+from slop_sleuth.rules.pipeline import Pipeline
+from slop_sleuth.rules.presets import PROFILE_NAMES, load_preset
+from slop_sleuth.rules.prose import ProsePipeline
 
 GOOD = (
     "The model was trained on 2,000 sequences. The report that contains the revised "
@@ -274,7 +274,7 @@ def test_prose_header_accepts_json_whitespace_and_rejects_bad_values(
 def test_installed_hook_entrypoint_is_report_only(tmp_path: Path) -> None:
     """Exercise the wheel's hook executable outside the checkout directory."""
     executable = Path(sysconfig.get_path("scripts")) / (
-        "sg-hook.exe" if os.name == "nt" else "sg-hook"
+        "slop-sleuth-hook.exe" if os.name == "nt" else "slop-sleuth-hook"
     )
     payload = json.dumps(
         {

@@ -1,7 +1,7 @@
 """Tests for Markdown-aware extreme sentence detection."""
 
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules.passage import (
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules.passage import (
     ExtremeSentenceRule,
     ExtremeSentenceRuleConfig,
 )

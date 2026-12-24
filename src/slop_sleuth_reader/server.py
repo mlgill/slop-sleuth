@@ -14,9 +14,9 @@ from typing import Any
 
 import orjson
 
-from slop_guard.annotations import annotate
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.scoring import band_for_score
+from slop_sleuth.annotations import annotate
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.scoring import band_for_score
 
 from .document import LIMIT, Conflict, open_document
 from .presentation import blocks, guidance

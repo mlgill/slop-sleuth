@@ -3,9 +3,9 @@
 import hashlib
 import json
 
-from slop_guard.annotations import annotate
-from slop_guard.engine import analyze_text
-from slop_guard.rules.presets import load_preset
+from slop_sleuth.annotations import annotate
+from slop_sleuth.engine import analyze_text
+from slop_sleuth.rules.presets import load_preset
 
 
 def test_reader_targets_prose_after_code_without_disclosing_the_draft() -> None:

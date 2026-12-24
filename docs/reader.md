@@ -39,7 +39,7 @@ The score dot follows the analyzer’s bands (green for clean, amber for light o
 
 When a profile has saved guidance, its summary appears below the profile name. Open **Full rubric** to read the criteria. Audience presets use the same guidance for every draft, even below the threshold for requesting human review. These prompts do not affect the score. The header shows the file name and whether the reader is watching, showing a snapshot or editing.
 
-The reader checks the exact UTF-8 revision and slices by Unicode code point. Markdown, code and embedded HTML remain literal text. Backtick spans and paired HTML code and pre tags have exclusion ranges. Tilde fences can receive marks. See [optional integrations](integrations.md) for Marked and the separate local model signal.
+The reader checks the exact UTF-8 revision and slices by Unicode code point. Markdown, code and embedded HTML remain literal text. Backtick spans and paired HTML code and pre tags have exclusion ranges. Tilde fences can receive marks. See [optional integrations](integrations.md) for Marked and the optional passage signal.
 
 ## Keep edits local
 
@@ -56,9 +56,3 @@ uv sync --locked --extra viz --group viewer-test
 uv run --no-sync playwright install chromium --only-shell
 uv run --no-sync pytest viewer_tests
 ```
-
-## Credits and upstream
-
-The deterministic rules and annotation contract come from Slop Sleuth, based on [Eric Tramel’s Slop Guard](https://github.com/eric-tramel/slop-guard) under MIT. [Slop Sans by Context](https://github.com/context-dot-dev/slopsans) inspired the separate underlines and passage signal. This companion ships its own browser interface and no third-party model weights or fonts. No endorsement is implied.
-
-[EcoGPT](https://ecogpt.com) supplied [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b), the teacher behind the Slop Sans passage scorer. See [credits, model limits and license links](integrations.md#local-passage-experiment).

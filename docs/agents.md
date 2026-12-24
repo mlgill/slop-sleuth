@@ -7,7 +7,7 @@ icon: lucide/bot
 Connect Claude Code or Codex to the local Slop Sleuth MCP server over stdio. Both clients can select `mlgill/slop-sleuth` directly.
 
 ```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
+uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
 ```
 
 That starts the local MCP server without any API calls or model-side judging. The tools return structured diagnostics that agents can use while they draft docs, release notes, or status updates.
@@ -19,9 +19,9 @@ The MCP surface is small on purpose. Agents can call `check_slop` when they alre
 Add this source-qualified command to `~/.codex/config.toml`.
 
 ```toml
-[mcp_servers.slop-guard]
+[mcp_servers.slop-sleuth]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
 ```
 
 ## Claude Code
@@ -31,9 +31,9 @@ Add this source-qualified command to `.mcp.json`.
 ```json
 {
   "mcpServers": {
-    "slop-guard": {
+    "slop-sleuth": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
     }
   }
 }
@@ -43,18 +43,18 @@ Add this source-qualified command to `.mcp.json`.
 
 The MCP server reads the same `--preset` flag as the CLI. The default preset checks the original rules. Pass `--preset writing_quality` for the opinionated style checks, or `--preset all` to run both. Both tools also accept a per-call `profile` selector, so one server can expose all presets. Existing separate entries remain supported.
 
-The [writing profiles](writing-profiles.md) add `casual`, `professional-email`, and `leadership-update`. Use `slop-guard --preset casual --require-absolute-paths` for a plugin whose server working directory may differ from the caller's workspace. Always send absolute paths to that server. Assess any returned `review_requirements` before claiming the draft meets the chosen profile. Deterministic scoring does not perform that review.
+The [writing profiles](writing-profiles.md) add `casual`, `professional-email`, and `leadership-update`. Use `slop-sleuth-mcp --preset casual --require-absolute-paths` for a plugin whose server working directory may differ from the caller's workspace. Always send absolute paths to that server. Assess any returned `review_requirements` before claiming the draft meets the chosen profile. Deterministic scoring does not perform that review.
 
 For Codex, add both entries to `~/.codex/config.toml`.
 
 ```toml
-[mcp_servers.slop-guard]
+[mcp_servers.slop-sleuth]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
 
-[mcp_servers.slop-guard-writing-quality]
+[mcp_servers.slop-sleuth-writing-quality]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard", "--preset", "writing_quality"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp", "--preset", "writing_quality"]
 ```
 
 For Claude Code, add both entries to `.mcp.json`.
@@ -62,13 +62,13 @@ For Claude Code, add both entries to `.mcp.json`.
 ```json
 {
   "mcpServers": {
-    "slop-guard": {
+    "slop-sleuth": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
     },
-    "slop-guard-writing-quality": {
+    "slop-sleuth-writing-quality": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard", "--preset", "writing_quality"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp", "--preset", "writing_quality"]
     }
   }
 }
@@ -81,17 +81,17 @@ When the active pipeline includes any non-default preset, each violation the MCP
 When an automation or team workflow needs a fixed revision, replace `@v0.1.0` with a full commit SHA from Slop Sleuth.
 
 ```bash
-uvx --from 'git+https://github.com/mlgill/slop-sleuth@<full-commit-sha>' slop-guard
+uvx --from 'git+https://github.com/mlgill/slop-sleuth@<full-commit-sha>' slop-sleuth-mcp
 ```
 
-An upstream PyPI release does not select Slop Sleuth. A bare `uvx slop-guard` may reuse a previously installed tool, so checking it on one machine does not establish what a fresh setup will run.
+Keep the Git source in the command so a fresh setup selects the same project.
 
 GitHub Pages is disabled. Read Markdown in the repository’s `docs/` directory or build the documentation locally with `make docs-build`.
 
 ## Use an installed executable
 
-Install Slop Sleuth with the command in [Get started](get-started.md#install-the-cli), then run `uv tool dir --bin`. Set the MCP command to the absolute `slop-guard` path in that directory. Pass no arguments for the default preset, or `["--preset", "writing_quality"]` for the writing-quality preset. This starts the executable directly, so a desktop client does not invoke `uvx` on every connection. Keep a working existing configuration unless you intend to change it.
+Install Slop Sleuth with the command in [Get started](get-started.md#install-the-cli), then run `uv tool dir --bin`. Set the MCP command to the absolute `slop-sleuth-mcp` path in that directory. Pass no arguments for the default preset, or `["--preset", "writing_quality"]` for the writing-quality preset. This starts the executable directly, so a desktop client does not invoke `uvx` on every connection. Keep a working existing configuration unless you intend to change it.
 
 After installation or an upgrade, confirm `--help` lists `--preset`, reconnect the client, list its tools, and call `check_slop` and `check_slop_file` with a prose sample. Verify successful structured results. Server startup alone does not test the output schema.
 
-The repository's tracked `.mcp.json` is a separate development entry. Start the client from the repository root to run `uv run slop-guard` against the checkout. The file contains no machine-specific absolute path.
+The repository's tracked `.mcp.json` is a separate development entry. Start the client from the repository root to run `uv run slop-sleuth-mcp` against the checkout. The file contains no machine-specific absolute path.

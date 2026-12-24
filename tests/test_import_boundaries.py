@@ -23,10 +23,10 @@ SEARCH_ROOTS = (
 DELETED_PATH_MARKERS = tuple(
     ".".join(parts)
     for parts in (
-        ("slop_guard", "analysis"),
-        ("slop_guard", "server"),
-        ("slop_guard", "cli"),
-        ("slop_guard", "fit_cli"),
+        ("slop_sleuth", "analysis"),
+        ("slop_sleuth", "server"),
+        ("slop_sleuth", "cli"),
+        ("slop_sleuth", "fit_cli"),
         ("rules", "helpers"),
         ("rules", "word_level"),
         ("rules", "sentence_level"),
@@ -74,9 +74,9 @@ def _probe_module_import(module_name: str) -> dict[str, object]:
 @pytest.mark.parametrize(
     "module_name",
     (
-        "slop_guard",
-        "slop_guard.engine",
-        "slop_guard.rules.base",
+        "slop_sleuth",
+        "slop_sleuth.engine",
+        "slop_sleuth.rules.base",
     ),
 )
 def test_import_boundary_modules_do_not_load_mcp(module_name: str) -> None:

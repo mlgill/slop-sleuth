@@ -7,13 +7,13 @@ from typing import Any
 
 import pytest
 
-from slop_guard.apps import cli as cli_app
-from slop_guard.rules.base import Rule
-from slop_guard.rules.catalog import (
+from slop_sleuth.apps import cli as cli_app
+from slop_sleuth.rules.base import Rule
+from slop_sleuth.rules.catalog import (
     DEFAULT_RULE_PATHS,
     WRITING_QUALITY_RULE_PATHS,
 )
-from slop_guard.rules.presets import (
+from slop_sleuth.rules.presets import (
     PRESET_CHOICES,
     load_preset,
     preset_jsonl_path,
@@ -73,7 +73,7 @@ def test_load_preset_rejects_unknown_name() -> None:
 def test_cli_preset_writing_quality_emits_category_field(
     monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """`sg --preset writing_quality -j` should tag every violation with the category."""
+    """`slop-sleuth --preset writing_quality -j` should tag every violation with the category."""
     monkeypatch.setattr(
         cli_app.sys,
         "stdin",
@@ -97,7 +97,7 @@ def test_cli_preset_writing_quality_emits_category_field(
 def test_cli_preset_all_emits_both_categories(
     monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """`sg --preset all` should emit both ai_slop and writing_quality categories."""
+    """`slop-sleuth --preset all` should emit both ai_slop and writing_quality categories."""
     monkeypatch.setattr(
         cli_app.sys,
         "stdin",

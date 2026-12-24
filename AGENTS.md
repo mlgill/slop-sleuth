@@ -1,6 +1,6 @@
 # Agent Instructions
 
-[Slop Sleuth](https://github.com/mlgill/slop-sleuth), based on [Slop Guard](https://github.com/eric-tramel/slop-guard), is a programmatic tool for giving linter-style feedback to an agent on English writing style.
+[Slop Sleuth](https://github.com/mlgill/slop-sleuth) is a programmatic tool for giving linter-style feedback to an agent on English writing style.
 
 ## Development
 
@@ -61,12 +61,12 @@ Use `gh` for interactions with GitHub.
 
 * **No dead code.** When a refactor makes something unused, delete it in the same commit. After any API move, grep for all callers — including `benchmark/`, tests, and imports — and update them.
 * **MCP return types.** Tools must return typed structured payloads (`dict[str, Any]`), not `str`. Error paths must raise `ToolError`, not return plain strings.
-* **`sg-fit` requires contrastive data.** Positive-only fitting drives all positive scores to zero. Always require both positives and negatives.
+* **`slop-sleuth-fit` requires contrastive data.** Positive-only fitting drives all positive scores to zero. Always require both positives and negatives.
 * **Do not commit `uv.lock` changes** unless you explicitly added or removed a dependency — `uv run` dirties it as a side effect.
 * **Each agent works in its own isolated worktree.** If a worktree is shared, never revert or overwrite another agent's uncommitted changes.
 
 ## Writing and Documentation
 
-* Always run slop-guard MCP tools (or use `sg` CLI) to ensure your documentation is high-quality.
+* Always run Slop Sleuth MCP tools (or use `slop-sleuth` CLI) to ensure your documentation is high-quality.
 * This rule applies to: README, any docs/, PRs, issues, etc. Any human-facing writing.
 

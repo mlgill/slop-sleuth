@@ -6,7 +6,7 @@
     <title>Slop Sleuth | From Slop to Signal</title>
     <meta
       name="description"
-      content="Slop Sleuth is a rule-based prose linter for formulaic AI writing. Run it with uvx, install sg, or wire it into Codex and Claude as an MCP server."
+      content="Slop Sleuth is a rule-based prose linter for formulaic AI writing. Run it with uvx, install slop-sleuth, or wire it into Codex and Claude as an MCP server."
     />
     <link rel="preload" href="./assets/fonts/Literata-Variable.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="./assets/fonts/RubikWetPaint-Regular.ttf" as="font" type="font/ttf" crossorigin />
@@ -81,25 +81,25 @@
                 <button
                   class="copy-button"
                   type="button"
-                  data-copy-text="codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard"
+                  data-copy-text="codex mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp"
                   aria-label="Copy add to Codex command"
                 >
                   <span class="copy-button__icon" aria-hidden="true"></span>
                 </button>
                 <p class="command-card__label">Add To Codex</p>
-                <pre><code>codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard</code></pre>
+                <pre><code>codex mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp</code></pre>
               </article>
               <article class="command-card">
                 <button
                   class="copy-button"
                   type="button"
-                  data-copy-text="claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard"
+                  data-copy-text="claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp"
                   aria-label="Copy add to Claude Code command"
                 >
                   <span class="copy-button__icon" aria-hidden="true"></span>
                 </button>
                 <p class="command-card__label">Add To Claude Code</p>
-                <pre><code>claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard</code></pre>
+                <pre><code>claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp</code></pre>
               </article>
             </div>
 
@@ -226,7 +226,7 @@
               <p class="feature-card__kicker">Agent Workflow</p>
               <h3>Inside Codex or Claude</h3>
               <p>
-                Add <code>slop-guard</code> as an MCP server and let the agent
+                Add <code>slop-sleuth</code> as an MCP server and let the agent
                 call <code>check_slop</code> or
                 <code>check_slop_file</code> while it drafts docs, release
                 notes, or project updates.
@@ -242,7 +242,7 @@
                   <span class="tool-pill">check_slop</span>
                   <span class="tool-pill">check_slop_file</span>
                 </div>
-                <div class="agent-visual__command">mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard</div>
+                <div class="agent-visual__command">mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp</div>
               </div>
             </div>
           </article>
@@ -252,14 +252,14 @@
               <p class="feature-card__kicker">CLI + CI</p>
               <h3>Run it locally or fail the build</h3>
               <p>
-                Use <code>sg</code> on files, inline text, or stdin. Add a
+                Use <code>slop-sleuth</code> on files, inline text, or stdin. Add a
                 threshold in CI and low-scoring prose exits non-zero before it
                 ships.
               </p>
             </div>
             <div class="feature-card__visual feature-card__visual--terminal" aria-hidden="true">
               <div class="mini-terminal">
-                <p><span>$</span> sg -t 60 docs/*.md</p>
+                <p><span>$</span> slop-sleuth -t 60 docs/*.md</p>
                 <p class="mini-terminal__pass">docs/api.md 88</p>
                 <p class="mini-terminal__fail">docs/landing.md 54</p>
                 <div class="mini-terminal__chips">
@@ -328,13 +328,13 @@
             <p class="eyebrow eyebrow--light">Start Here</p>
             <h2>Keep the draft. Lose the filler.</h2>
             <p class="lede lede--light">
-              Wire <code>slop-guard</code> into Codex or Claude Code, then let
+              Wire <code>slop-sleuth</code> into Codex or Claude Code, then let
               the agent lint the writing before it ships.
             </p>
           </div>
           <div class="cta-card__actions">
-            <pre><code>codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
-claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard</code></pre>
+            <pre><code>codex mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
+claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp</code></pre>
             <a class="cta-link" href="https://github.com/mlgill/slop-sleuth">
               View the repository
             </a>

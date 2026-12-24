@@ -1,8 +1,8 @@
 """Tests for setup-resolution rule deduplication behavior."""
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules.sentence import (
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules.sentence import (
     SetupResolutionRule,
     SetupResolutionRuleConfig,
 )

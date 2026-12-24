@@ -7,60 +7,60 @@ cap enforcement, density thresholds, the passive-voice tier-two gate, and the
 fit paths.
 """
 
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules.paragraph.narrative_heading import (
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules.paragraph.narrative_heading import (
     NarrativeHeadingRule,
     NarrativeHeadingRuleConfig,
 )
-from slop_guard.rules.passage.emoji_in_prose import (
+from slop_sleuth.rules.passage.emoji_in_prose import (
     EmojiInProseRule,
     EmojiInProseRuleConfig,
 )
-from slop_guard.rules.passage.exclamation_density import (
+from slop_sleuth.rules.passage.exclamation_density import (
     ExclamationDensityRule,
     ExclamationDensityRuleConfig,
 )
-from slop_guard.rules.passage.long_sentence import (
+from slop_sleuth.rules.passage.long_sentence import (
     LongSentenceRule,
     LongSentenceRuleConfig,
 )
-from slop_guard.rules.sentence.cliche_phrase import (
+from slop_sleuth.rules.sentence.cliche_phrase import (
     ClichePhraseRule,
     ClichePhraseRuleConfig,
 )
-from slop_guard.rules.sentence.foreign_phrase import (
+from slop_sleuth.rules.sentence.foreign_phrase import (
     ForeignPhraseRule,
     ForeignPhraseRuleConfig,
 )
-from slop_guard.rules.sentence.over_explanation import (
+from slop_sleuth.rules.sentence.over_explanation import (
     OverExplanationRule,
     OverExplanationRuleConfig,
 )
-from slop_guard.rules.sentence.passive_voice import (
+from slop_sleuth.rules.sentence.passive_voice import (
     PassiveVoiceRule,
     PassiveVoiceRuleConfig,
 )
-from slop_guard.rules.sentence.redundant_pair import (
+from slop_sleuth.rules.sentence.redundant_pair import (
     RedundantPairRule,
     RedundantPairRuleConfig,
 )
-from slop_guard.rules.sentence.throat_clearing import (
+from slop_sleuth.rules.sentence.throat_clearing import (
     ThroatClearingRule,
     ThroatClearingRuleConfig,
 )
-from slop_guard.rules.sentence.verbose_phrase import (
+from slop_sleuth.rules.sentence.verbose_phrase import (
     VerbosePhraseRule,
     VerbosePhraseRuleConfig,
 )
-from slop_guard.rules.word.ecstatic_adjective import (
+from slop_sleuth.rules.word.ecstatic_adjective import (
     EcstaticAdjectiveRule,
     EcstaticAdjectiveRuleConfig,
 )
-from slop_guard.rules.word.pretentious_word import (
+from slop_sleuth.rules.word.pretentious_word import (
     PretentiousWordRule,
     PretentiousWordRuleConfig,
 )
-from slop_guard.rules.word.qualifier_word import (
+from slop_sleuth.rules.word.qualifier_word import (
     QualifierWordRule,
     QualifierWordRuleConfig,
 )

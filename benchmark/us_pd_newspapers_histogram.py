@@ -4,7 +4,7 @@
 # [tool.uv.sources]
 # slop-sleuth = { path = ".." }
 # ///
-"""Benchmark slop-guard on Hugging Face corpora.
+"""Benchmark Slop Sleuth on Hugging Face corpora.
 
 Example:
     uv run benchmark/us_pd_newspapers_histogram.py --sample-size 100000
@@ -39,7 +39,7 @@ SRC_ROOT = REPO_ROOT / "src"
 if str(SRC_ROOT) not in sys.path:
     sys.path.insert(0, str(SRC_ROOT))
 
-from slop_guard import DEFAULT_HYPERPARAMETERS, analyze_text  # noqa: E402
+from slop_sleuth import DEFAULT_HYPERPARAMETERS, analyze_text  # noqa: E402
 
 
 def parse_args() -> argparse.Namespace:
@@ -48,7 +48,7 @@ def parse_args() -> argparse.Namespace:
 
     parser = argparse.ArgumentParser(
         description=(
-            "Sample texts from a Hugging Face dataset, score them with slop-guard, "
+            "Sample texts from a Hugging Face dataset, score them with Slop Sleuth, "
             "and write a histogram."
         )
     )
@@ -179,7 +179,7 @@ def build_histogram_title(
 ) -> str:
     """Build a standard histogram title string."""
     normalized_split = split.capitalize()
-    headline = "Slop-Guard Score Distribution"
+    headline = "Slop Sleuth Score Distribution"
     if sample_size_scored is None:
         return f"{headline}\n{dataset} ({normalized_split})"
     return (
@@ -561,7 +561,7 @@ def main() -> None:
         remove_columns=dataset.column_names,
         num_proc=map_num_proc,
         load_from_cache_file=False,
-        desc="Scoring rows with slop-guard",
+        desc="Scoring rows with Slop Sleuth",
     )
 
     scores: list[int] = []

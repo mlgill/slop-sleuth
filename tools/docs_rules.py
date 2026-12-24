@@ -1,7 +1,7 @@
 """Generate the rule library docs — one page per rule plus an index.
 
 This helper introspects each rule class listed in
-:mod:`slop_guard.rules.catalog`, parses its module docstring for the
+:mod:`slop_sleuth.rules.catalog`, parses its module docstring for the
 common ``Objective`` / ``Example Rule Violations`` / ``Example
 Non-Violations`` / ``Severity`` sections, pulls default config values out
 of ``assets/default.jsonl``, and writes one Markdown page per rule under
@@ -22,12 +22,13 @@ from importlib.resources import files
 from pathlib import Path
 from typing import Any, TypeAlias
 
-from slop_guard.rules.base import Rule
-from slop_guard.rules.catalog import (
+from slop_sleuth.rules.base import Rule
+from slop_sleuth.rules.catalog import (
     ALL_RULE_PATHS,
     DEFAULT_RULE_PATHS,
     WRITING_QUALITY_RULE_PATHS,
 )
+from slop_sleuth.rules.registry import resolve_rule_type, rule_type_name
 
 RulePath: TypeAlias = str
 ConfigMap: TypeAlias = dict[str, Any]
@@ -147,7 +148,7 @@ def _load_default_configs() -> dict[str, ConfigMap]:
     configs: dict[str, ConfigMap] = {}
     for asset_name in ("casual.jsonl", "default.jsonl", "writing_quality.jsonl"):
         raw_text = (
-            files("slop_guard.rules")
+            files("slop_sleuth.rules")
             .joinpath(f"assets/{asset_name}")
             .read_text(encoding="utf-8")
         )
@@ -158,7 +159,9 @@ def _load_default_configs() -> dict[str, ConfigMap]:
             payload = json.loads(stripped)
             if payload == {"prose_only": True}:
                 continue
-            configs[payload["rule_type"]] = dict(payload["config"])
+            configs[rule_type_name(resolve_rule_type(payload["rule_type"]))] = dict(
+                payload["config"]
+            )
     return configs
 
 

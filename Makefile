@@ -3,7 +3,7 @@
 UV ?= uv
 UV_RUN ?= $(UV) run --group dev
 UV_DOCS_RUN ?= $(UV) run --group docs
-PACKAGE ?= slop_guard
+PACKAGE ?= slop_sleuth
 
 .PHONY: help sync fix format format-check lint typecheck test coverage check docs-rules docs-serve docs-build docs-check build verify-wheel clean
 
@@ -21,7 +21,7 @@ help:
 	@printf "  make docs-rules    Regenerate the rule library page from the rule catalog\n"
 	@printf "  make docs-serve    Preview the Zensical docs locally\n"
 	@printf "  make docs-build    Build the Zensical docs site\n"
-	@printf "  make docs-check    Build docs and lint README/docs prose with slop-guard\n"
+	@printf "  make docs-check    Build docs and lint README/docs prose with Slop Sleuth\n"
 	@printf "  make build         Build source and wheel distributions\n"
 	@printf "  make verify-wheel  Assert built wheel assets and sdist hygiene\n"
 	@printf "  make clean         Remove local build and tool caches\n"
@@ -63,13 +63,13 @@ docs-build: docs-rules
 	$(UV_DOCS_RUN) python -m tools.docs_site build
 
 docs-check: docs-build
-	$(UV_DOCS_RUN) sg -t 60 README.md $$(find docs -type f -name '*.md' -not -path 'docs/rules/*' | sort)
+	$(UV_DOCS_RUN) slop-sleuth -t 60 README.md $$(find docs -type f -name '*.md' -not -path 'docs/rules/*' | sort)
 
 build:
 	$(UV) build
 
 verify-wheel: build
-	$(UV_RUN) python -c 'from pathlib import Path; import zipfile; wheels = sorted(Path("dist").glob("*.whl"), key=lambda p: (p.stat().st_mtime, p.name)); assert wheels, "No wheel found in dist/"; wheel = wheels[-1]; zf = zipfile.ZipFile(wheel); names = set(zf.namelist()); zf.close(); required = {"slop_guard/py.typed", "slop_sleuth_reader/Launcher.swift", "slop_sleuth_reader/panel.css", "slop_sleuth_reader/ui/reader.js"}; assert required <= names, required - names; print(f"verified reader assets in {wheel.name}")'
+	$(UV_RUN) python -c 'from pathlib import Path; import zipfile; wheels = sorted(Path("dist").glob("*.whl"), key=lambda p: (p.stat().st_mtime, p.name)); assert wheels, "No wheel found in dist/"; wheel = wheels[-1]; zf = zipfile.ZipFile(wheel); names = set(zf.namelist()); zf.close(); required = {"slop_sleuth/py.typed", "slop_sleuth_reader/Launcher.swift", "slop_sleuth_reader/panel.css", "slop_sleuth_reader/ui/reader.js"}; assert required <= names, required - names; print(f"verified reader assets in {wheel.name}")'
 	$(UV_RUN) python -c 'from pathlib import Path; import tarfile; sdists = sorted(Path("dist").glob("slop_sleuth-*.tar.gz"), key=lambda p: (p.stat().st_mtime, p.name)); assert sdists, "No sdist found in dist/"; sdist = sdists[-1]; tf = tarfile.open(sdist, "r:gz"); members = tf.getnames(); tf.close(); forbidden = {".cache", ".gitconfig", ".mcp.json", "landing", "benchmark", ".devcontainer", ".claude", ".codex", ".git", ".zsh_state_devcontainer", ".bash_history_devcontainer", "pr_body.md"}; bad = sorted(m for m in members if any(part in forbidden for part in (Path(m).parts[1:] if len(Path(m).parts) > 1 else Path(m).parts))); assert not bad, f"Forbidden entries in {sdist.name}: {bad}"; print(f"verified sdist hygiene for {sdist.name}")'
 
 clean:

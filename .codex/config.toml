@@ -1,3 +1,3 @@
-[mcp_servers.slop-guard-dev]
+[mcp_servers.slop-sleuth]
 command = "uv"
-args = ["run", "slop-guard"]
+args = ["run", "slop-sleuth-mcp"]

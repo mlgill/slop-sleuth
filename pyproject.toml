@@ -42,11 +42,19 @@ viz = ["orjson>=3.11.5,<4"]
 [project.scripts]
 slop-sleuth-marked = "slop_sleuth_reader.marked:main"
 slop-sleuth-pair = "slop_sleuth_reader.pair:main"
-slop-sleuth = "slop_guard.apps.cli:main"
-slop-guard = "slop_guard.apps.mcp:main"
-sg = "slop_guard.apps.cli:main"
-sg-fit = "slop_guard.apps.fit:main"
-sg-hook = "slop_guard.apps.hook:main"
+slop-sleuth = "slop_sleuth.apps.cli:main"
+slop-sleuth-mcp = "slop_sleuth.apps.mcp:main"
+slop-sleuth-fit = "slop_sleuth.apps.fit:main"
+slop-sleuth-hook = "slop_sleuth.apps.hook:main"
+
+# Deprecated alias for slop-sleuth-mcp.
+slop-guard = "slop_sleuth.apps.mcp:main"
+# Deprecated alias for slop-sleuth.
+sg = "slop_sleuth.apps.cli:main"
+# Deprecated alias for slop-sleuth-fit.
+sg-fit = "slop_sleuth.apps.fit:main"
+# Deprecated alias for slop-sleuth-hook.
+sg-hook = "slop_sleuth.apps.hook:main"
 
 [dependency-groups]
 viewer-test = ["playwright==1.63.0"]
@@ -66,7 +74,7 @@ include = ["/src", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/pyproj
 exclude = ["**/__pycache__/**", "**/*.pyc", "**/.DS_Store", "**/.cache/**"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/slop_guard", "src/slop_sleuth_reader"]
+packages = ["src/slop_guard", "src/slop_sleuth", "src/slop_sleuth_reader"]
 
 [tool.hatch.version]
 source = "vcs"
@@ -82,7 +90,7 @@ testpaths = ["tests"]
 
 [tool.coverage.run]
 branch = true
-source = ["slop_guard"]
+source = ["slop_sleuth"]
 
 [tool.coverage.report]
 fail_under = 80
@@ -99,4 +107,4 @@ ignore = ["E501"]
 select = ["E", "F", "I", "UP"]
 
 [tool.ty.src]
-include = ["src/slop_guard", "tests"]
+include = ["src/slop_sleuth", "tests"]

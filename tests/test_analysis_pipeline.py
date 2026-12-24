@@ -1,8 +1,8 @@
 """Integration tests for rule-pipeline based analysis output."""
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.document import AnalysisDocument, word_count
-from slop_guard.engine import analyze_text
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.document import AnalysisDocument, word_count
+from slop_sleuth.engine import analyze_text
 
 
 def test_analyze_runs_instantiated_rule_pipeline() -> None:

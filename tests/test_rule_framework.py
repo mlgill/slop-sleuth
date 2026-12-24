@@ -4,10 +4,10 @@ from typing import Any, cast
 
 import pytest
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules import Pipeline, Rule, RuleConfig, RuleLevel
-from slop_guard.rules.word import SlopWordRule, SlopWordRuleConfig
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules import Pipeline, Rule, RuleConfig, RuleLevel
+from slop_sleuth.rules.word import SlopWordRule, SlopWordRuleConfig
 
 
 def test_default_pipeline_covers_all_levels() -> None:

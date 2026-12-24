@@ -1,4 +1,4 @@
-"""Behavior tests for the report-only ``sg-hook`` adapter."""
+"""Behavior tests for the report-only ``slop-sleuth-hook`` adapter."""
 
 from __future__ import annotations
 
@@ -9,8 +9,8 @@ from pathlib import Path
 import pytest
 from _pytest.capture import CaptureResult
 
-from slop_guard.apps import hook
-from slop_guard.version import PACKAGE_VERSION
+from slop_sleuth.apps import hook
+from slop_sleuth.version import PACKAGE_VERSION
 
 FIXTURE_ROOT = Path(__file__).parent / "fixtures" / "hooks"
 VIOLATING_TEXT = (
@@ -86,7 +86,7 @@ def test_exact_client_stop_fixtures_emit_one_compact_report(
     assert captured.out == (
         json.dumps(response, ensure_ascii=False, separators=(",", ":")) + "\n"
     )
-    assert "Slop-Guard score" in response["systemMessage"]
+    assert "Slop Sleuth score" in response["systemMessage"]
     assert "slop_word" in response["systemMessage"]
     assert VIOLATING_TEXT not in captured.out
 
@@ -244,8 +244,8 @@ def test_violating_message_emits_only_the_compact_system_message(
     assert exit_code == hook.EXIT_OK
     assert captured.err == ""
     assert captured.out == (
-        '{"systemMessage":"Slop-Guard score 37/100; 2 violations; rules: '
-        'slop_word, triadic. Call the Slop-Guard MCP tools for details and advice."}\n'
+        '{"systemMessage":"Slop Sleuth score 37/100; 2 violations; rules: '
+        'slop_word, triadic. Call the Slop Sleuth MCP tools for details and advice."}\n'
     )
 
 
@@ -343,7 +343,7 @@ def test_malformed_json_exits_one_with_zero_stdout(
     assert exit_code == hook.EXIT_ERROR
     assert exit_code != 2
     assert captured.out == ""
-    assert captured.err == "sg-hook: invalid JSON input\n"
+    assert captured.err == "slop-sleuth-hook: invalid JSON input\n"
 
 
 def test_analyzer_failure_exits_one_without_leaking_details_or_stdout(
@@ -369,7 +369,7 @@ def test_analyzer_failure_exits_one_without_leaking_details_or_stdout(
     assert exit_code == hook.EXIT_ERROR
     assert exit_code != 2
     assert captured.out == ""
-    assert captured.err == "sg-hook: analysis failed (RuntimeError)\n"
+    assert captured.err == "slop-sleuth-hook: analysis failed (RuntimeError)\n"
     assert "PRIVATE_ANALYZER_FAILURE_DETAIL" not in captured.err
 
 
@@ -385,7 +385,7 @@ def test_argument_errors_exit_one_with_zero_stdout(
     assert exit_code == hook.EXIT_ERROR
     assert exit_code != 2
     assert captured.out == ""
-    assert captured.err.startswith("sg-hook: invalid arguments: ")
+    assert captured.err.startswith("slop-sleuth-hook: invalid arguments: ")
 
 
 def test_help_prints_usage_and_exits_zero(
@@ -397,7 +397,7 @@ def test_help_prints_usage_and_exits_zero(
 
     assert raised.value.code == hook.EXIT_OK
     captured = capsys.readouterr()
-    assert captured.out.startswith("usage: sg-hook ")
+    assert captured.out.startswith("usage: slop-sleuth-hook ")
     assert "Stop hook event from stdin" in captured.out
     assert captured.err == ""
 

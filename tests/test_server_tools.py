@@ -1,4 +1,4 @@
-"""Tests for MCP tool behavior exposed by the slop-guard server."""
+"""Tests for MCP tool behavior exposed by the Slop Sleuth server."""
 
 from __future__ import annotations
 
@@ -8,8 +8,8 @@ from pathlib import Path
 import pytest
 from mcp.server.fastmcp.exceptions import ToolError
 
-from slop_guard.apps import mcp as server
-from slop_guard.document import word_count
+from slop_sleuth.apps import mcp as server
+from slop_sleuth.document import word_count
 
 
 def test_check_slop_tool_returns_structured_output(mcp_tool, run_mcp_tool) -> None:
@@ -112,8 +112,8 @@ def test_check_slop_file_tool_returns_structured_output(
     [
         ("", "File path must not be empty."),
         (
-            "/tmp/does-not-exist-slop-guard.txt",
-            "File not found: /tmp/does-not-exist-slop-guard.txt",
+            "/tmp/does-not-exist-slop-sleuth.txt",
+            "File not found: /tmp/does-not-exist-slop-sleuth.txt",
         ),
     ],
 )
@@ -179,7 +179,7 @@ def test_default_preset_tool_result_passes_output_validation():
 
     import jsonschema
 
-    from slop_guard.apps.mcp import mcp_server
+    from slop_sleuth.apps.mcp import mcp_server
 
     text = "This comprehensive solution leverages best practices and delivers robust value at scale."
 

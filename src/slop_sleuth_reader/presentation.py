@@ -4,9 +4,9 @@ import re
 from collections.abc import Iterator
 from typing import Any
 
-from slop_guard.document import word_count
-from slop_guard.rules.passage.substantial_prose_style import SubstantialProseStyleRule
-from slop_guard.rules.presets import load_preset
+from slop_sleuth.document import word_count
+from slop_sleuth.rules.passage.substantial_prose_style import SubstantialProseStyleRule
+from slop_sleuth.rules.presets import load_preset
 
 _SHARED = {
     "plain_language": "Use familiar words and keep useful technical terms.",

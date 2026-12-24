@@ -1,12 +1,12 @@
 # Read a draft with annotations
 
-Use `slop_guard.annotations.annotate` to turn a draft into a list of suggested
+Use `slop_sleuth.annotations.annotate` to turn a draft into a list of suggested
 edits. Pass the original text, including any carriage returns. For a file,
 `read_bytes` keeps the original line endings.
 
 ```python
 from pathlib import Path
-from slop_guard.annotations import annotate
+from slop_sleuth.annotations import annotate
 
 text = Path("draft.md").read_bytes().decode("utf-8")
 report = annotate(text, preset="professional-email")

@@ -18,8 +18,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
-from slop_guard.annotations import annotate
-from slop_guard.rules.presets import PRESET_CHOICES
+from slop_sleuth.annotations import annotate
+from slop_sleuth.rules.presets import PRESET_CHOICES
 from slop_sleuth_reader.document import Conflict, open_document
 
 HERE = Path(__file__).parent
@@ -221,8 +221,8 @@ def summary(title, block):
 
 
 def panel(caption, target, text, report, groups, notes, revision):
-    from slop_guard.config import DEFAULT_HYPERPARAMETERS
-    from slop_guard.scoring import band_for_score
+    from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+    from slop_sleuth.scoring import band_for_score
 
     findings = report["findings"]
     words = report["word_count"]

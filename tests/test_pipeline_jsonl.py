@@ -3,16 +3,17 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from importlib import import_module
 from pathlib import Path
 
-from slop_guard.config import DEFAULT_HYPERPARAMETERS
-from slop_guard.document import AnalysisDocument
-from slop_guard.models import RuleResult, Violation
-from slop_guard.rules import Pipeline, Rule, RuleConfig, run_rule_pipeline
-from slop_guard.rules.base import Label
-from slop_guard.rules.catalog import DEFAULT_RULE_PATHS
-from slop_guard.rules.registry import rule_type_name
-from slop_guard.scoring import compute_weighted_sum
+from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.models import RuleResult, Violation
+from slop_sleuth.rules import Pipeline, Rule, RuleConfig, run_rule_pipeline
+from slop_sleuth.rules.base import Label
+from slop_sleuth.rules.catalog import DEFAULT_RULE_PATHS
+from slop_sleuth.rules.registry import rule_type_name
+from slop_sleuth.scoring import compute_weighted_sum
 
 
 def test_pipeline_jsonl_round_trip_preserves_rules_and_configs(
@@ -207,3 +208,26 @@ def test_pipeline_fit_can_skip_contrastive_calibration() -> None:
 
     assert positive_rule.config.penalty == -5
     assert negative_rule.config.penalty == -5
+
+
+def test_legacy_rule_files_and_imports_share_the_same_classes(tmp_path: Path) -> None:
+    """Existing callers can load and re-export old rules without mixing classes."""
+
+    from slop_guard import analyze_text as old_analyze
+    from slop_sleuth import analyze_text
+    from slop_sleuth.rules.pipeline import Pipeline
+    from slop_sleuth.rules.word.slop_word import SlopWordRule
+
+    config = tmp_path / "old.jsonl"
+    config.write_text(
+        '{"rule_type":"slop_guard.rules.word.slop_word.SlopWordRule","config":{"context_window_chars":60,"penalty":-2}}\n',
+        encoding="utf-8",
+    )
+    OldPipeline = import_module("slop_guard.rules.pipeline").Pipeline
+    OldRule = import_module("slop_guard.rules.word.slop_word").SlopWordRule
+    pipeline = OldPipeline.from_jsonl(config)
+    assert old_analyze is analyze_text
+    assert OldPipeline is Pipeline
+    assert type(pipeline.rules[0]) is OldRule is SlopWordRule
+    pipeline.to_jsonl(config)
+    assert "slop_sleuth.rules.word.slop_word.SlopWordRule" in config.read_text()

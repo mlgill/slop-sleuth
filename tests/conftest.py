@@ -1,4 +1,4 @@
-"""Shared pytest fixtures for slop-guard test modules."""
+"""Shared pytest fixtures for Slop Sleuth test modules."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from typing import Any, ClassVar, TypeAlias
 
 import pytest
 
-from slop_guard.apps import mcp as server
+from slop_sleuth.apps import mcp as server
 
 ToolGetter: TypeAlias = Callable[[str], Any]
 ToolRunner: TypeAlias = Callable[

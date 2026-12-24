@@ -70,13 +70,8 @@ and [custom styles](https://marked2app.com/help/Custom_Styles.html).
 
 ## Local passage experiment
 
-**Credit to [EcoGPT](https://ecogpt.com) for [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b)**,
-the teacher behind the [Slop Sans design](https://github.com/context-dot-dev/slopsans/blob/5773ac559bea48bc2d12abc88c2ef1474c092f9d/DESIGN.md).
-Read the [attribution license](https://github.com/context-dot-dev/slopsans/blob/5773ac559bea48bc2d12abc88c2ef1474c092f9d/dist/EcoGPT-LICENSE.txt)
-and retain applicable notices. Nobody named here endorses this reader.
-
 The adapter accepts a user-supplied, authorized local JSON file compatible
-with the [ss03 rank format](https://github.com/context-dot-dev/slopsans/blob/5773ac559bea48bc2d12abc88c2ef1474c092f9d/source/rank.json).
+with the ss03 rank format. Use only data you have permission to use and follow its license.
 It reads a numeric `threshold` and a `weights` map from case-sensitive character
 sequences of lengths one through six to finite numbers. Use regular files you own, without symlinks, up
 to 1 MiB. Place the independently verified lowercase SHA-256 digest in
@@ -87,18 +82,10 @@ It cannot establish origin or rights.
 slop-sleuth --viz --model /absolute/path/rank.json draft.md
 ```
 
-No weights, models, fonts, scoring scripts, training or automatic downloads are
-included. We could not establish a separate grant for Context's rank weights.
-The EcoGPT terms cover its own model. The [font license](https://github.com/context-dot-dev/slopsans/blob/main/dist/OFL.txt)
-and [MiniLM and ONNX notices](https://github.com/context-dot-dev/slopsans/blob/main/dist/ThirdPartyNotices.txt)
-cover other artifacts. The combined classifier and neural bundle do not run here.
-
 The first 160 whitespace-separated words include Markdown and code. The
 adapter skips passages with fewer than 45 words containing ASCII letters.
 Use English only. It converts digit runs to zero, limits punctuation, pads
-the text and adds each matching character weight at each position. Larger
-values point toward the model's machine-text class. The original objective
-concerns provenance. It cannot establish authorship or predict which changes
+the text and adds each matching character weight at each position. The result depends on the supplied file. It cannot establish authorship or predict which changes
 will improve an email or technical report. A short sample, a different genre
 or a code-heavy file can make the comparison misleading. No finding,
 paragraph penalty, semantic review, lint score or exit status uses the value.

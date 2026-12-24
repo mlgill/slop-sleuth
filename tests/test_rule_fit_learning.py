@@ -5,22 +5,22 @@ from typing import TypeAlias
 
 import pytest
 
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules import Rule, build_default_rules
-from slop_guard.rules.paragraph import (
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules import Rule, build_default_rules
+from slop_sleuth.rules.paragraph import (
     BlockquoteDensityRule,
     BoldTermBulletRunRule,
     BulletDensityRule,
     HorizontalRuleOveruseRule,
     StructuralPatternRule,
 )
-from slop_guard.rules.passage import (
+from slop_sleuth.rules.passage import (
     ColonDensityRule,
     EmDashDensityRule,
     PhraseReuseRule,
     RhythmRule,
 )
-from slop_guard.rules.sentence import (
+from slop_sleuth.rules.sentence import (
     AIDisclosureRule,
     ContrastPairRule,
     PithyFragmentRule,
@@ -30,7 +30,7 @@ from slop_guard.rules.sentence import (
     ToneMarkerRule,
     WeaselPhraseRule,
 )
-from slop_guard.rules.word import SlopWordRule
+from slop_sleuth.rules.word import SlopWordRule
 
 RuleType: TypeAlias = type[Rule]
 FitCase: TypeAlias = tuple[RuleType, str, list[str]]
