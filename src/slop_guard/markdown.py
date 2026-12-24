@@ -57,7 +57,11 @@ def _looks_like_fenced_code_opener(text: str, index: int, backtick_count: int) -
         return False
     line_start = _line_start_index(text, index)
     indent = text[line_start:index]
-    return len(indent) <= 3 and indent.strip() == ""
+    if len(indent) > 3 or indent.strip():
+        return False
+    # A backtick in the info string rules out a fence, even in column zero.
+    end = text.find("\n", index)
+    return "`" not in text[index + backtick_count : len(text) if end < 0 else end]
 
 
 def _find_fenced_code_block_end(
