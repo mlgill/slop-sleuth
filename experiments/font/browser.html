@@ -23,6 +23,7 @@ header label { display:flex; align-items:center; gap:12px }
 select,button { color:var(--ink); background:var(--paper); font:550 15px system-ui; cursor:pointer }
 select { padding:7px 12px; border:1px solid var(--line); border-radius:7px; min-width:215px }
 button { font-size:13px; padding:4px 10px; border-radius:16px; border:1px solid var(--line) }
+button:disabled { opacity:.5; cursor:default }
 nav p { flex:1 1 280px; margin:0; font-size:14px }
 main { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4vw; margin:24px 0 }
 @media(max-width:860px) { main { grid-template-columns:100% } }
@@ -116,34 +117,36 @@ function draft(name) {
     }
     const value = document.createElement('strong');
     value.textContent = score + '/100';
-    const rate = words < 20 ? 'Rate starts at 20 words' : (-100 * penalty / words).toFixed(1) + ' pts / 100 words';
+    const points = Math.abs(penalty);
+    const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
     stats.replaceChildren(value);
-    for (const text of ['Penalty ' + penalty, rate, words + ' words']) {
+    for (const text of [words + ' words', points + (points === 1 ? ' penalty point' : ' penalty points'), rate]) {
       const item = document.createElement('span');
       item.textContent = text;
       stats.append(item);
     }
     const count = violations.length;
-    details.hidden = false;
+    const guidance = review_requirements.flatMap(review => review.criteria);
+    details.hidden = !count && !guidance.length;
     article.querySelector('summary').textContent =
-      count + (count === 1 ? ' finding' : ' findings') + (review_requirements.length ? ' · Context review pending' : '');
+      count + (count === 1 ? ' finding' : ' findings') + (guidance.length ? ' · Style guidance' : '');
     list.replaceChildren();
     function add(text) {
       const item = document.createElement('li');
       item.textContent = text;
       list.append(item);
     }
-    if (!count) add('No configured patterns found.');
     for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
-    for (const review of review_requirements) {
-      add('Review these points separately. They do not affect the score.');
-      for (const c of review.criteria) add(c.instruction);
+    if (guidance.length) {
+      add('Style guidance does not affect the score.');
+      for (const c of guidance) add(c.instruction);
     }
   }
 
   // Let a single request finish, discarding results superseded by edits.
   let busy = false;
   async function update() {
+    reset.disabled = editor.value === original;
     if (busy) return;
     busy = true;
     stats.textContent = 'Scoring…';
