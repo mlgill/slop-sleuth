@@ -16,7 +16,6 @@ import inspect
 import json
 import re
 import shutil
-import subprocess
 from dataclasses import dataclass
 from importlib import import_module
 from importlib.resources import files
@@ -35,7 +34,6 @@ ConfigMap: TypeAlias = dict[str, Any]
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _DEFAULT_OUTPUT_DIR = _REPO_ROOT / "docs" / "rules"
-_REPO_SOURCE_REPO = "eric-tramel/slop-guard"
 _REPO_SOURCE_URL = "https://github.com/mlgill/slop-sleuth/blob/main"
 _KNOWN_SECTIONS: frozenset[str] = frozenset(
     {
@@ -45,9 +43,6 @@ _KNOWN_SECTIONS: frozenset[str] = frozenset(
         "Example Rule Violations",
         "Example Non-Violations",
     }
-)
-_BOT_LOGINS: frozenset[str] = frozenset(
-    {"web-flow", "github-actions[bot]", "dependabot[bot]"}
 )
 _GH_ICON_SVG = (
     '<svg class="sg-source-chip__icon" viewBox="0 0 24 24" width="14" '
@@ -110,7 +105,7 @@ class ExtraSection:
 
 @dataclass(frozen=True)
 class Contributor:
-    """A rule-file contributor resolved from ``git log`` + ``gh api``."""
+    """A rule-file contributor from the original rule documentation."""
 
     login: str
     name: str
@@ -269,70 +264,18 @@ def _rule_slug(rule_type: type[Rule[Any]]) -> str:
     return _slug(_CAMEL_SPLIT_RE.sub("-", trimmed))
 
 
-_LOGIN_CACHE: dict[str, str | None] = {}
+# Credits recorded in the last pre-import rule pages (85a4130). A shallow
+# checkout and the snapshot importer cannot identify upstream rule authors.
+_UPSTREAM: dict[str, list[str]] = json.loads(
+    Path(__file__).with_name("upstream_contributors.json").read_text(encoding="utf-8")
+)
 
 
-def _resolve_github_login(commit_sha: str, email: str) -> str | None:
-    """Return the GitHub login for a commit author, cached by email."""
-    if email in _LOGIN_CACHE:
-        return _LOGIN_CACHE[email]
-    try:
-        proc = subprocess.run(
-            [
-                "gh",
-                "api",
-                f"/repos/{_REPO_SOURCE_REPO}/commits/{commit_sha}",
-                "--jq",
-                ".author.login",
-            ],
-            cwd=_REPO_ROOT,
-            capture_output=True,
-            text=True,
-            check=True,
-        )
-        login = proc.stdout.strip() or None
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        login = None
-    _LOGIN_CACHE[email] = login
-    return login
-
-
-def _load_contributors(relative_path: Path) -> tuple[Contributor, ...]:
-    """Aggregate unique GitHub contributors to a source file via ``git log``."""
-    try:
-        proc = subprocess.run(
-            [
-                "git",
-                "log",
-                "--follow",
-                "--format=%an|%ae|%H",
-                "--",
-                str(relative_path),
-            ],
-            cwd=_REPO_ROOT,
-            capture_output=True,
-            text=True,
-            check=True,
-        )
-    except (subprocess.CalledProcessError, FileNotFoundError):
+def _load_contributors(path: str) -> tuple[Contributor, ...]:
+    """Preserve recorded upstream attribution even when building offline."""
+    if path not in _UPSTREAM:
         return ()
-
-    first_seen: dict[str, tuple[str, str]] = {}
-    for line in reversed(proc.stdout.splitlines()):
-        if not line.strip():
-            continue
-        name, email, sha = line.split("|", 2)
-        first_seen.setdefault(email, (name, sha))
-
-    contributors: list[Contributor] = []
-    seen_logins: set[str] = set()
-    for email, (name, sha) in first_seen.items():
-        login = _resolve_github_login(sha, email)
-        if not login or login in _BOT_LOGINS or login in seen_logins:
-            continue
-        seen_logins.add(login)
-        contributors.append(Contributor(login=login, name=name))
-    return tuple(contributors)
+    return tuple(Contributor(login=login, name=login) for login in _UPSTREAM[path])
 
 
 def _load_rule_doc(dotted_path: str, defaults: dict[str, ConfigMap]) -> RuleDoc:
@@ -352,7 +295,7 @@ def _load_rule_doc(dotted_path: str, defaults: dict[str, ConfigMap]) -> RuleDoc:
         defaults=defaults.get(dotted_path, {}),
         slug=_rule_slug(rule_type),
         title=_rule_title(rule_type),
-        contributors=_load_contributors(relative_source_path),
+        contributors=_load_contributors(_rule_slug(rule_type)),
     )
 
 
@@ -462,7 +405,7 @@ def _render_defaults(defaults: ConfigMap) -> str:
 
 
 def _render_contributors(contributors: tuple[Contributor, ...]) -> str:
-    """Render the blame-derived contributor chips."""
+    """Render the upstream contributor chips."""
     if not contributors:
         return "_No contributors detected._"
     parts = ['<div class="sg-contributors">']

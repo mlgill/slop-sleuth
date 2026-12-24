@@ -20,3 +20,4 @@ RELEASE_NOTES_*.md
 .bash_history_devcontainer
 .claude/plans/
 pr_body.md
+.devcontainer/

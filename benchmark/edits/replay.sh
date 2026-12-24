@@ -14,7 +14,7 @@ for project in upstream sleuth; do
     repo=eric-tramel/slop-guard
     rev=7ef2113c52f1b4765287f90ac0741b2051d66fcb
   else
-    repo=mlgill/slop-sleuth
+    repo=mlgill/slop-sleuth-history-2026-12-24
     rev=fa0d18e15f5ecc8f4a66a978c4b8d9ee52aa63d1
   fi
   git init -q "$project"

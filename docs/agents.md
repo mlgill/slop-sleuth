@@ -7,7 +7,7 @@ icon: lucide/bot
 Both supported clients can select `mlgill/slop-sleuth` explicitly:
 
 ```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth@main slop-guard
+uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
 ```
 
 That starts the local MCP server without any API calls or model-side judging. The tools return structured diagnostics that agents can use while they draft docs, release notes, or status updates.
@@ -21,7 +21,7 @@ Add this source-qualified command to `~/.codex/config.toml`:
 ```toml
 [mcp_servers.slop-guard]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
 ```
 
 ## Claude Code
@@ -33,7 +33,7 @@ Add this source-qualified command to `.mcp.json`:
   "mcpServers": {
     "slop-guard": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
     }
   }
 }
@@ -50,11 +50,11 @@ Codex `~/.codex/config.toml`:
 ```toml
 [mcp_servers.slop-guard]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
 
 [mcp_servers.slop-guard-writing-quality]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard", "--preset", "writing_quality"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard", "--preset", "writing_quality"]
 ```
 
 Claude Code `.mcp.json`:
@@ -64,11 +64,11 @@ Claude Code `.mcp.json`:
   "mcpServers": {
     "slop-guard": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
     },
     "slop-guard-writing-quality": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard", "--preset", "writing_quality"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard", "--preset", "writing_quality"]
     }
   }
 }
@@ -78,7 +78,7 @@ When the active pipeline includes any non-default preset, each violation the MCP
 
 ## Pin a revision
 
-If an automation or team workflow needs a fixed revision, replace `@main` with a full commit SHA from Slop Sleuth:
+If an automation or team workflow needs a fixed revision, replace `@v0.1.0` with a full commit SHA from Slop Sleuth:
 
 ```bash
 uvx --from 'git+https://github.com/mlgill/slop-sleuth@<full-commit-sha>' slop-guard

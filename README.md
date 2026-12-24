@@ -13,6 +13,16 @@ Slop Sleuth checks English prose locally. It points to phrases worth a second lo
 
 Slop Sleuth is an independent project based on Eric W. Tramel’s slop-guard. See the [credits](#credits) for the project’s origins and contributors.
 
+- Check a file in Terminal or connect an agent over MCP.
+- Review individual findings in the [browser reader](docs/reader.md). Choose light or dark mode and opt in to editing.
+- On a Mac, [open two linked Marked windows](docs/integrations.md) and keep writing in your editor.
+
+| Browser in light mode | Browser in dark mode |
+| --- | --- |
+| ![Light reader](docs/assets/webkit-light.png) | ![Dark reader](docs/assets/webkit-dark.png) |
+
+The screenshots use a synthetic draft in macOS WebKit.
+
 ## Quick start
 
 Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). Install from Git. Slop Sleuth has no PyPI release.
@@ -22,13 +32,13 @@ Follow the [side-by-side migration](docs/get-started.md#move-from-slop-guard)
 to keep your working MCP launchers. For a fresh installation, run
 
 ```bash
-uv tool install --from git+https://github.com/mlgill/slop-sleuth@main slop-sleuth
+uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
 slop-sleuth README.md
 sg --preset leadership-update -v status.md
 sg -t 60 docs/*.md
 ```
 
-For repeatable setups, replace `@main` with `@<full-commit-sha>`. You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth@main sg README.md`.
+You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 sg README.md`.
 
 ## Local annotations and preview
 
@@ -42,11 +52,28 @@ Install the [optional local reader](docs/reader.md) in a fresh environment. Keep
 
 ```sh
 uv venv --python 3.13 .reader
-uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://github.com/mlgill/slop-sleuth@main'
+uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://github.com/mlgill/slop-sleuth@v0.1.0'
 .reader/bin/slop-sleuth --viz --watch draft.md
 ```
 
 The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked and local model options](docs/integrations.md). CLI and MCP checks use neither the browser nor a model.
+
+## Marked on Mac
+
+With Marked 3 and Pandoc installed, use the base installation above. The second command builds an optional app with Apple’s Command Line Tools.
+
+```sh
+slop-sleuth-pair --watch "My draft.md"
+slop-sleuth-pair --install-app
+```
+
+Drop one Markdown or text file on **Slop Sleuth Marked** in your home Applications folder, or double-click the app to choose a file. [Setup and cleanup](docs/integrations.md) cover the private copies and the separate preprocessor.
+
+| Preview | Score |
+| --- | --- |
+| ![M15 in a synthetic draft](docs/assets/marked-preview.jpg) | ![Two M15 findings on line 37](docs/assets/marked-score.jpg) |
+
+In these Marked prototype captures, M15 links the second “paradigm shift” to two findings after a save.
 
 ## Add to your agent
 
@@ -55,7 +82,7 @@ Register the local stdio MCP server with Claude Code or Codex. Append `--preset 
 Claude Code (CLI or `.mcp.json`):
 
 ```bash
-claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@main slop-guard
+claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
 ```
 
 ```json
@@ -63,7 +90,7 @@ claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleut
   "mcpServers": {
     "slop-guard": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
     }
   }
 }
@@ -72,13 +99,13 @@ claude mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleut
 Codex (CLI or `~/.codex/config.toml`):
 
 ```bash
-codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@main slop-guard
+codex mcp add slop-guard -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-guard
 ```
 
 ```toml
 [mcp_servers.slop-guard]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@main", "slop-guard"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-guard"]
 ```
 
 To launch an installed binary directly without `uvx` on every startup, run `uv tool dir --bin` and point the client `command` at the absolute `slop-guard` path (avoid `~` in desktop client configs). For plugin launchers whose working directory differs from the caller workspace, pass `--require-absolute-paths`. See [docs/agents.md](./docs/agents.md) for dual-preset configurations.
@@ -245,7 +272,7 @@ The [paired editing benchmark](benchmark/edits/README.md) uses 24 clear syntheti
 
 ## Repository history
 
-See the [issue and pull request map](HISTORY.md) for the original GitHub fork. Code history and license notices remain here.
+See the [issue and pull request map](HISTORY.md) for the original GitHub fork. The map links both archives and records the import boundary.
 
 ## Credits
 

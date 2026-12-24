@@ -21,5 +21,8 @@ draft are distributed under the MIT license in LICENSE. The public snapshot
 includes the local browser reader and Marked processor. The UI draws inspiration
 from [Slop Sans by Context](https://github.com/context-dot-dev/slopsans).
 [EcoGPT](https://ecogpt.com) supplied DualDet-v3-9B, the teacher behind
-the Slop Sans passage scorer. No third-party fonts, weights or model bundles
-are included. See [integration credits](docs/integrations.md).
+the Slop Sans passage scorer. The reader includes no third-party fonts, weights or model bundles. See [integration credits](docs/integrations.md).
+
+## Repository artwork and fonts
+
+The inherited landing and benchmark trees contain Literata and Rubik Wet Paint under the [SIL Open Font License](FONT-LICENSE.txt). Neither ships in the Python packages. The documentation icon comes from the upstream MIT repository.

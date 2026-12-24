@@ -2,6 +2,12 @@
 
 Review a local Markdown draft in your browser. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
 
+![Light reader with findings grouped by paragraph](assets/webkit-light.png)
+
+![Dark reader showing the same synthetic draft](assets/webkit-dark.png)
+
+Both screenshots show the local reader in macOS WebKit.
+
 ## Install from source
 
 Use a fresh environment in a checkout of this repository. The base wheel includes the UI files. The `viz` extra installs orjson for encoding local responses. The CLI and MCP server load no reader code during ordinary linting. Playwright is only for development.
@@ -27,7 +33,7 @@ Choose **System**, **Light** or **Dark** in the header. System follows live OS c
 
 **Overall** shows the analyzer’s rule score for the whole draft. Higher is better. Raw penalty points add the magnitudes of all findings, including document-wide checks and findings without an exact location. The raw rate divides those points by the draft word count and multiplies by 100. Lower is better for both. The score uses the analyzer’s own weighting. The reader omits rates below 20 words because they vary too much in short passages.
 
-Each colored summary shows the word count, penalty points and rate. Open it to see the findings. Blocks stay in draft order, including those with no matches. Headings, paragraphs, lists, quotes and pipe tables each have their own numbering. Nested or ambiguous markup can group differently from a Markdown renderer. Each block counts penalties that start there. These display groups leave the analyzer’s original ranges and score intact.
+Each colored summary shows the word count, penalty points and rate. Open it to see the findings. Document-wide findings come first. Only blocks with matches appear, in draft order. Clean blocks still count toward the numbering. Headings, paragraphs, lists, quotes and pipe tables each have their own numbering. Nested or ambiguous markup can group differently from a Markdown renderer. Each block counts penalties that start there. These display groups leave the analyzer’s original ranges and score intact.
 
 The score dot follows the analyzer’s bands (green for clean, amber for light or moderate, red for heavy or saturated). Raw points use green for zero and amber for any penalty. The rate uses green for zero, amber below 10 and red from 10 points per 100 words. Gray indicates an unavailable value. Each dot has a text description.
 

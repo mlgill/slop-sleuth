@@ -18,7 +18,7 @@ for project in eric sleuth; do
         repo=eric-tramel/slop-guard
         pin=7ef2113c52f1b4765287f90ac0741b2051d66fcb
     else
-        repo=mlgill/slop-sleuth
+        repo=mlgill/slop-sleuth-history-2026-12-24
         pin=643f56a6e36773c63d12ec1d59616eb9c8c0ec32
     fi
     (

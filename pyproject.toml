@@ -41,6 +41,7 @@ viz = ["orjson>=3.11.5,<4"]
 
 [project.scripts]
 slop-sleuth-marked = "slop_sleuth_reader.marked:main"
+slop-sleuth-pair = "slop_sleuth_reader.pair:main"
 slop-sleuth = "slop_guard.apps.cli:main"
 slop-guard = "slop_guard.apps.mcp:main"
 sg = "slop_guard.apps.cli:main"
@@ -61,29 +62,8 @@ docs = [
 ]
 
 [tool.hatch.build.targets.sdist]
-exclude = [
-  "benchmark",
-  "benchmark/**",
-  ".claude",
-  ".claude/**",
-  ".codex",
-  ".codex/**",
-  ".devcontainer",
-  ".devcontainer/**",
-  ".git",
-  ".hf-cache",
-  ".hf-cache/**",
-  ".mplconfig",
-  ".mplconfig/**",
-  ".uv-cache",
-  ".uv-cache/**",
-  ".venv*",
-  ".venv*/**",
-  ".zsh_state_devcontainer",
-  ".zsh_state_devcontainer/**",
-  ".bash_history_devcontainer",
-  "pr_body.md",
-]
+include = ["/src", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/pyproject.toml"]
+exclude = ["**/__pycache__/**", "**/*.pyc", "**/.DS_Store", "**/.cache/**"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/slop_guard", "src/slop_sleuth_reader"]

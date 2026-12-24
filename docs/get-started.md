@@ -9,10 +9,10 @@ Slop Sleuth works as a command-line linter and as an MCP server for coding agent
 ## Run once
 
 ```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth@main sg README.md
+uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 sg README.md
 ```
 
-That command selects `mlgill/slop-sleuth`, runs the linter, and exits without installing a long-lived tool. Install Slop Sleuth from Git. It has no PyPI release. Replace `@main` with a full commit SHA for a fixed revision.
+That command selects `mlgill/slop-sleuth`, runs the linter, and exits without installing a long-lived tool. Install Slop Sleuth from Git. It has no PyPI release. Replace `@v0.1.0` with a full commit SHA for a fixed revision.
 
 ## Install the CLI
 
@@ -20,7 +20,7 @@ For a fresh install, use a `uv` tool. If you have Slop Guard, skip to
 [Move from Slop Guard](#move-from-slop-guard).
 
 ```bash
-uv tool install --from git+https://github.com/mlgill/slop-sleuth@main slop-sleuth
+uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
 sg README.md
 ```
 
@@ -41,7 +41,7 @@ commands. On macOS or Linux, stage the new tool separately.
 ```sh
 root="$HOME/.local/share/slop-sleuth"
 UV_TOOL_DIR="$root/tools" UV_TOOL_BIN_DIR="$root/bin" \
-  uv tool install --from git+https://github.com/mlgill/slop-sleuth@main slop-sleuth
+  uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
 "$root/bin/slop-sleuth" --version
 "$root/bin/slop-guard" --version
 export PATH="$root/bin:$PATH"
