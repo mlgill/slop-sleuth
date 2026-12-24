@@ -2,19 +2,13 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Slop Sleuth · Example 02</title>
+<title>Slop Sleuth</title>
 <style>
 @font-face { font-family:"Slop Sleuth - Select"; src:url("/select.ttf") }
 :root {
-  color-scheme:light dark;
-  --paper:#faf8f1; --ink:#173734; --muted:#526661; --line:#b2bfb6;
-  --wash:#eeeee5; --rust:#9a4026; --jade:#116657;
-}
-@media (prefers-color-scheme:dark) {
-  :root {
-    --paper:#122321; --ink:#f1eddf; --muted:#b3c5bf; --line:#46615b;
-    --wash:#1d3330; --rust:#ffae83; --jade:#89debf;
-  }
+  color-scheme:only light;
+  --paper:#fff; --ink:#20242a; --muted:#505862; --line:#b9c0c8;
+  --wash:#f6f7f8; --rust:#9a4026; --jade:#116657;
 }
 * { box-sizing:border-box }
 body { margin:auto; max-width:1380px; padding:28px 4vw; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui }
@@ -25,6 +19,7 @@ header { padding-bottom:12px; border-bottom:2px solid }
 h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth - Select",serif; margin:20px 0; letter-spacing:-.025em }
 nav { gap:14px 36px; padding:16px 20px; background:var(--wash); border-left:3px solid var(--jade) }
 label { display:grid; gap:5px; color:var(--muted) }
+header label { display:flex; align-items:center; gap:12px }
 select,button { color:var(--ink); background:var(--paper); font:550 15px system-ui; cursor:pointer }
 select { padding:7px 12px; border:1px solid var(--line); border-radius:7px; min-width:215px }
 button { font-size:13px; padding:4px 10px; border-radius:16px; border:1px solid var(--line) }
@@ -47,7 +42,15 @@ textarea { display:block; background:transparent; color:inherit; width:100%; bor
 footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
 a { color:inherit }
 </style>
-<header><span>Slop Sleuth</span><span>Example 02 &nbsp; / &nbsp; Synthetic draft</span></header>
+<header>
+  <span>Slop Sleuth</span>
+  <label>Sample
+    <select id="sample">
+      <option>Library workshop</option>
+      <option>Example 02 · Collaboration</option>
+    </select>
+  </label>
+</header>
 <h1></h1>
 <nav aria-label="Review settings">
   <label>Font marks
@@ -73,7 +76,7 @@ a { color:inherit }
 </template>
 <footer>
   Reloading restores both samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
-  Example by Michelle Gill · Slop Sleuth derives its font from Literata · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a>
+  Synthetic samples · Example 02 by Michelle Gill · Slop Sleuth derives its font from Literata · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a>
 </footer>
 <script type="module">
 const font = document.querySelector('#font');
@@ -84,14 +87,17 @@ function marks() {
 font.onchange = marks;
 marks();
 
-function draft(source, name) {
+const sample = document.querySelector('#sample');
+let heading;
+function draft(name) {
   const article = document.querySelector('template').content.firstElementChild.cloneNode(true);
   const editor = article.querySelector('textarea');
   const stats = article.querySelector('.stats');
   const details = article.querySelector('details');
   const list = article.querySelector('ul');
   const reset = article.querySelector('button');
-  const heading = source.slice(0, source.indexOf('\n\n') + 2);
+  const edits = new Map();
+  let original;
   document.querySelector('main').append(article);
   article.querySelector('h2').textContent = name;
   reset.setAttribute('aria-label', 'Reset ' + name);
@@ -144,10 +150,10 @@ function draft(source, name) {
     details.style.visibility = 'hidden';
     try {
       while (true) {
-        const choice = scoring.value, text = editor.value;
-        const response = await fetch('/score/' + choice, {method:'POST', body:heading + text});
+        const choice = scoring.value, text = heading + editor.value;
+        const response = await fetch('/score/' + choice, {method:'POST', body:text});
         const report = response.ok ? await response.json() : null;
-        if (choice !== scoring.value || text !== editor.value) continue;
+        if (choice !== scoring.value || text !== heading + editor.value) continue;
         if (!response.ok) throw new Error(response.status);
         show(report);
         break;
@@ -160,17 +166,69 @@ function draft(source, name) {
       busy = false;
     }
   }
-  editor.oninput = () => { fit(); update(); };
+  editor.oninput = () => { edits.set(heading, editor.value); fit(); update(); };
   scoring.addEventListener('change', update);
-  reset.onclick = () => { editor.value = source.slice(heading.length); fit(); update(); };
-  reset.onclick();
+  reset.onclick = () => { editor.value = original; editor.oninput(); };
   window.addEventListener('resize', fit);
   document.fonts.ready.then(fit);
+  return source => {
+    original = source.slice(heading.length);
+    editor.value = edits.get(heading) ?? original;
+    details.open = false;
+    fit();
+    update();
+  };
 }
 
-const [before, after] = await (await fetch('/samples')).json();
-document.querySelector("h1").textContent = before.slice(2, before.indexOf("\n"));
-draft(before, 'Original');
-draft(after, 'Revised');
+const library = [
+`# The night the library stayed open
+
+At six on Thursday, I went downstairs in order to lock the front door of the library. A girl in a green coat stood on the steps with a shoebox under one arm. She wanted to know whether or not she had time to finish her bridge. The glue was still wet.
+
+We had spent three weeks advertising a hands-on workshop for families. The poster promised a chance to unlock the secrets of bridge design. In smaller print, under a picture of the Brooklyn Bridge, we had printed the hours, four to six.
+
+The last bus from the mill gets to the library at five forty.
+
+I called June, who runs the desk on Thursdays. We carried the long table into the lobby and found two more chairs. By half past six we had nine children, four parents and a grandfather who built a robust suspension bridge out of drinking straws and dental floss.
+
+Each bridge had to span the gap between two stacks of books. We put a paper cup in the middle and dropped pennies into it until the bridge gave way. The girl in the green coat asked us to count out loud. Her first bridge held eleven pennies.
+
+On the second try she folded the cardboard like a fan, and we ran out of pennies.
+
+The end result was a small change to our schedule. On the first Thursday of each month, we now stay open until eight. June starts two hours later on those days and I take the desk until she arrives. We carried the long table into the lobby again last week for a lesson on bicycle repair.
+
+This morning I found the shoebox in the book drop. Inside were three rolls of pennies and a note in pencil. The girl wants to know how much weight the bridge will hold if she folds the cardboard twice as many times.
+`,
+`# The night the library stayed open
+
+At six on Thursday, I went downstairs to lock the front door of the library. A girl in a green coat stood on the steps with a shoebox under one arm. She wanted to know whether she had time to finish her bridge. The glue was still wet.
+
+We had spent three weeks advertising a hands-on workshop for families. The poster promised a chance to build a model bridge. In smaller print, under a picture of the Brooklyn Bridge, we had printed the hours, four to six.
+
+The last bus from the mill gets to the library at five forty.
+
+I called June, who runs the desk on Thursdays. We carried the long table into the lobby and found two more chairs. By half past six we had nine children, four parents and a grandfather who built a sturdy suspension bridge out of drinking straws and dental floss.
+
+Each bridge had to span the gap between two stacks of books. We put a paper cup in the middle and dropped pennies into it until the bridge gave way. The girl in the green coat asked us to count out loud. Her first bridge held eleven pennies.
+
+On the second try she folded the cardboard like a fan, and we ran out of pennies.
+
+We made a small change to our schedule. On the first Thursday of each month, we now stay open until eight. June starts two hours later on those days and I take the desk until she arrives. Last week we brought the table back out for a lesson on bicycle repair.
+
+This morning I found the shoebox in the book drop. Inside were three rolls of pennies and a note in pencil. The girl wants to know how much weight the bridge will hold if she folds the cardboard twice as many times.
+`
+];
+const samples = [library, await (await fetch('/samples')).json()];
+const original = draft('Original'), revised = draft('Revised');
+sample.onchange = () => {
+  const [before, after] = samples[sample.selectedIndex];
+  heading = before.slice(0, before.indexOf('\n\n') + 2);
+  const title = heading.slice(2).trim();
+  document.querySelector('h1').textContent = title;
+  document.title = 'Slop Sleuth · ' + title;
+  original(before);
+  revised(after);
+};
+sample.onchange();
 </script>
 </html>
