@@ -17,11 +17,7 @@ Slop Sleuth is an independent project based on Eric W. Tramel’s slop-guard. Se
 - Review individual findings in the [browser reader](docs/reader.md). Choose light or dark mode and opt in to editing.
 - On a Mac, [open two linked Marked windows](docs/integrations.md) and keep writing in your editor.
 
-| Browser in light mode | Browser in dark mode |
-| --- | --- |
-| ![Light reader](docs/assets/webkit-light.png) | ![Dark reader](docs/assets/webkit-dark.png) |
-
-The screenshots use a synthetic draft in macOS WebKit.
+[See the same draft before and after editing](#visualization).
 
 ## Quick start
 
@@ -69,11 +65,38 @@ slop-sleuth-pair --install-app
 
 Drop one Markdown or text file on **Slop Sleuth Marked** in your home Applications folder, or double-click the app to choose a file. [Setup and cleanup](docs/integrations.md) cover the private copies and the separate preprocessor.
 
-| Preview | Score |
-| --- | --- |
-| ![M15 in a synthetic draft](docs/assets/marked-preview.jpg) | ![Two M15 findings on line 37](docs/assets/marked-score.jpg) |
+## Visualization
 
-In these Marked prototype captures, M15 links the second “paradigm shift” to two findings after a save.
+We checked both versions of a synthetic draft with **All rules**. The [original](examples/collaboration/before.md) has six paragraphs. The [revision](examples/collaboration/after.md) keeps most of the wording, replaces flagged phrases and varies the rhythm with one shorter sentence and one extra paragraph break.
+
+| Measure | Before | After |
+| --- | ---: | ---: |
+| Words | 347 | 328 (5.5% shorter) |
+| Findings | 25 | 0 |
+| Raw penalty points | 51 | 0 |
+| Rule score | 0/100 | 100/100 |
+
+A score of 100 means only that none of the configured patterns matched. It says nothing about writing quality or authorship.
+
+To reproduce the scores from a checkout, [install the CLI](#quick-start) and run `sg --preset all examples/collaboration/before.md examples/collaboration/after.md`.
+
+### Before editing
+
+In the [browser reader](docs/reader.md), expand Paragraph 2 to see which rule flagged each phrase.
+
+![Full draft with highlights on the left and four findings for paragraph 2 on the right](docs/assets/example-02-browser-before.png)
+
+### After editing
+
+The first sentence of paragraph 4 now stands alone as a five-word paragraph.
+
+![Full revised draft without highlights and a browser sidebar showing no findings](docs/assets/example-02-browser-after-minimal.png)
+
+### Original draft in Marked
+
+In [Marked on Mac](#marked-on-mac), select M1 in Score to jump to the first highlight in Preview. The two native windows were captured separately and placed side by side.
+
+![Marked preview with 20 numbered highlights beside the score window reporting 25 findings](docs/assets/example-02-marked-before.png)
 
 ## Add to your agent
 
