@@ -1,6 +1,8 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["datasets", "huggingface_hub", "mcp"]
+# dependencies = ["datasets", "huggingface_hub", "slop-sleuth"]
+# [tool.uv.sources]
+# slop-sleuth = { path = ".." }
 # ///
 """Fit all default slop-guard rules on a benchmark corpus and print config diffs.
 

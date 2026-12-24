@@ -7,6 +7,8 @@ import subprocess
 from pathlib import Path
 from urllib.parse import quote
 
+from playwright.sync_api import sync_playwright
+
 
 def test_save_retargets_both_marks_without_changing_the_original(
     tmp_path: Path,
@@ -64,5 +66,14 @@ def test_save_retargets_both_marks_without_changing_the_original(
         finally:
             if process.poll() is None:
                 process.send_signal(signal.SIGINT)
+    # Flattened CSS used to run each mark into its line number.
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        panel = browser.new_page()
+        panel.set_content(rows)
+        assert panel.locator("td a").first.evaluate(
+            "a => a.getBoundingClientRect().bottom <= a.nextElementSibling.getBoundingClientRect().top"
+        )
+        browser.close()
     subprocess.run(["slop-sleuth-pair", "--clean", key], env=env, check=True)
     assert not folder.exists() and draft.read_text() == text

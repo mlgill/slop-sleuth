@@ -1,10 +1,14 @@
 """Typed payloads and result models for slop-guard."""
 
+import sys
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from typing import Literal, NotRequired, TypeAlias
 
-from typing_extensions import TypedDict
+if sys.version_info >= (3, 12):
+    from typing import TypedDict
+else:
+    from typing_extensions import TypedDict
 
 Counts: TypeAlias = dict[str, int]
 BandLabel: TypeAlias = Literal["clean", "light", "moderate", "heavy", "saturated"]

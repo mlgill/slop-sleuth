@@ -25,9 +25,9 @@ Drag Preview and Score side by side if needed. Choose a green mark in Score to j
 
 ![Two findings share M15 in the score panel](assets/marked-score.jpg)
 
-These cropped screenshots show the native prototype with a synthetic draft on macOS 27.2.1, Marked 3.2.48 (Setapp, Swiss style). The local build used Pandoc 3.15. Other versions and sandboxed editions may handle external file links differently.
+These cropped screenshots show the native prototype with a synthetic draft on macOS 27.2.1, Marked 3.2.48 (Setapp, Swiss style). The CLI passed the same two-window save and link checks with Pandoc 3.15. Other versions and sandboxed editions may handle external file links differently.
 
-The watcher checks once a second and waits for two equal reads. Each save replaces two files in sequence. If the windows disagree, wait for both to refresh. Links use revision-specific targets. Relaunch if you move the file or either view stays stale. Code, embedded HTML and complicated markup may lack highlights. Remote images and web links are disabled. Some local images and links inside the draft folder remain active. Use trusted drafts and review Marked’s own processor and network settings.
+The watcher checks once a second and waits for two equal reads. Each save replaces two files in sequence. If the windows disagree, wait for both to refresh. Links use revision-specific targets. While a save is unreadable, the last good pair stays on screen. Relaunch if you move the file or either view stays stale. Code, embedded HTML and complicated markup may lack highlights. Remote images and web links are disabled. Some local images and links inside the draft folder remain active. Use trusted drafts and review Marked’s own processor and network settings.
 
 ### Stop and remove private copies
 

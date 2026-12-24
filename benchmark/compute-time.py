@@ -1,6 +1,8 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["mcp"]
+# dependencies = ["slop-sleuth"]
+# [tool.uv.sources]
+# slop-sleuth = { path = ".." }
 # ///
 """Benchmark per-rule compute time across synthetic text lengths.
 

@@ -249,7 +249,12 @@ def _parse_rules_from_jsonl(lines: Iterable[str]) -> RuleList:
         if not isinstance(config_raw, Mapping):
             raise TypeError(f"Line {line_number} must contain object '{_CONFIG_FIELD}'")
 
-        rule_type = resolve_rule_type(rule_type_raw)
+        try:
+            rule_type = resolve_rule_type(rule_type_raw)
+        except KeyError as exc:
+            raise ValueError(
+                f"Unknown rule type on line {line_number}: {rule_type_raw}"
+            ) from exc
         rules.append(rule_type.from_dict(config_raw))
 
     return rules

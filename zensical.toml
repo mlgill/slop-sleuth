@@ -21,6 +21,9 @@ nav = [
     { "Overview" = "rules/index.md" },
     { "Word rules" = [
       { "Slop Word" = "rules/slop-word.md" },
+      { "Qualifier Word" = "rules/qualifier-word.md" },
+      { "Pretentious Word" = "rules/pretentious-word.md" },
+      { "Ecstatic Adjective" = "rules/ecstatic-adjective.md" },
     ] },
     { "Sentence rules" = [
       { "Slop Phrase" = "rules/slop-phrase.md" },
@@ -32,6 +35,13 @@ nav = [
       { "Intrasentence Keyword Bold" = "rules/intrasentence-keyword-bold.md" },
       { "Setup Resolution" = "rules/setup-resolution.md" },
       { "Pithy Fragment" = "rules/pithy-fragment.md" },
+      { "Verbose Phrase" = "rules/verbose-phrase.md" },
+      { "Throat Clearing" = "rules/throat-clearing.md" },
+      { "Over Explanation" = "rules/over-explanation.md" },
+      { "Redundant Pair" = "rules/redundant-pair.md" },
+      { "Cliche Phrase" = "rules/cliche-phrase.md" },
+      { "Foreign Phrase" = "rules/foreign-phrase.md" },
+      { "Passive Voice" = "rules/passive-voice.md" },
     ] },
     { "Paragraph rules" = [
       { "Structural Pattern" = "rules/structural-pattern.md" },
@@ -39,6 +49,7 @@ nav = [
       { "Blockquote Density" = "rules/blockquote-density.md" },
       { "Bold Term Bullet Run" = "rules/bold-term-bullet-run.md" },
       { "Horizontal Rule Overuse" = "rules/horizontal-rule-overuse.md" },
+      { "Narrative Heading" = "rules/narrative-heading.md" },
     ] },
     { "Passage rules" = [
       { "Rhythm" = "rules/rhythm.md" },
@@ -50,6 +61,9 @@ nav = [
       { "Closing Aphorism" = "rules/closing-aphorism.md" },
       { "Paragraph Balance" = "rules/paragraph-balance.md" },
       { "Paragraph CV" = "rules/paragraph-cv.md" },
+      { "Long Sentence" = "rules/long-sentence.md" },
+      { "Exclamation Density" = "rules/exclamation-density.md" },
+      { "Emoji In Prose" = "rules/emoji-in-prose.md" },
       { "Substantial Prose Style" = "rules/substantial-prose-style.md" },
     ] },
   ] },

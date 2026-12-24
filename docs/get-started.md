@@ -66,7 +66,7 @@ Add `-v` to inspect individual hits, or `-j` when you want JSON output for scrip
 
 ## Pick a rule preset
 
-Slop Sleuth ships three named presets. The default (`ai_slop`) targets model-generated tells. Pass `--preset writing_quality` for opinionated style checks, or `--preset all` to run both pipelines together.
+Slop Sleuth has six presets. Three [audience profiles](writing-profiles.md) cover casual writing, professional email and leadership updates. The default (`ai_slop`) targets model-generated tells. Pass `--preset writing_quality` for opinionated style checks, or `--preset all` to run both pipelines together.
 
 Run the default `ai_slop` preset:
 

@@ -1,6 +1,8 @@
 # /// script
-# requires-python = ">=3.10"
-# dependencies = ["datasets", "huggingface_hub", "matplotlib", "mcp", "seaborn"]
+# requires-python = ">=3.11"
+# dependencies = ["datasets", "huggingface_hub", "matplotlib", "slop-sleuth", "seaborn"]
+# [tool.uv.sources]
+# slop-sleuth = { path = ".." }
 # ///
 """Benchmark slop-guard on Hugging Face corpora.
 

@@ -16,7 +16,7 @@ Launch parallel subagents per testing angle. File genuine issues with `gh issue 
 2. If `mcp__slop_guard__*` tools are available, fetch their schemas via tool search.
 3. Fetch open issues to avoid duplicates:
    ```bash
-   gh issue list --repo eric-tramel/slop-guard --limit 100 --state open --json number,title,body,labels
+   gh issue list --repo mlgill/slop-sleuth --limit 100 --state open --json number,title,body,labels
    ```
 4. Prefer local QA fixtures if present. Otherwise create temp files under `/tmp/slop-guard-qa`. Do not write throwaway files into the repo.
 
@@ -67,7 +67,7 @@ Issue prefix: `fit: `
 
 Do install flows and docs match actual behavior?
 
-- Install paths: `uvx slop-guard`, `uv tool install slop-guard`, `uv run sg`
+- Install paths: `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 sg`, `uv tool install git+https://github.com/mlgill/slop-sleuth@v0.1.0`, `uv run sg`
 - MCP setup snippets for Claude and Codex
 - Custom config examples
 - Whether documented commands, flags, and tool names match reality

@@ -1,6 +1,6 @@
 # Agent Instructions
 
-[Slop-Guard](https://github.com/eric-tramel/slop-guard) is a programmatic tool for giving linter-style feedback to an agent on English writing style.
+[Slop Sleuth](https://github.com/mlgill/slop-sleuth), based on [Slop Guard](https://github.com/eric-tramel/slop-guard), is a programmatic tool for giving linter-style feedback to an agent on English writing style.
 
 ## Development
 

@@ -235,8 +235,7 @@ def panel(caption, target, text, report, groups, notes, revision):
         score, band = "—", "Skipped"
     css = (HERE / "panel.css").read_text()
     parts = [
-        f"""<style>{css}</style>
-<div id="sleuth">
+        f"""<div id="sleuth">
 <div class="top"><div><h1>Slop Sleuth</h1><small>{escape(caption)}</small></div>
 <div><div class="score">{score}/100</div><span class="band {band}">{band.title()}</span></div></div>
 <div class="stats"><div><small>Penalty points</small><strong>{points}</strong></div>
@@ -310,7 +309,10 @@ def panel(caption, target, text, report, groups, notes, revision):
     )
     # One continuous HTML block keeps Markdown processors out of the table.
     return (
-        "".join(parts)
+        "<style>"
+        + css.replace("\n", " ")
+        + "</style>"
+        + "".join(parts)
         .replace("\n", " ")
         .replace("[", "&#91;")
         .replace("]", "&#93;")
@@ -500,19 +502,25 @@ def generate(source, path, data, preset, key, initial):
                 raise FileExistsError()
             Path(tmp).rename(preview.parent)
         else:
-            paths = checked_pair(key)
+            paths = checked_pair(key, removing=False)
             # Each replacement is atomic. The two-file change is not.
             for target in paths:
                 os.replace(Path(tmp) / target.name, target)
 
 
-def checked_pair(key):
+def checked_pair(key, *, removing: bool):
     if not re.fullmatch("[0-9a-f]{16}", key):
         raise ValueError("Use the 16-character pair ID printed on launch.")
     private_store()
     paths = files(key)
     folder = STORE / key
-    if folder.is_symlink() or set(folder.iterdir()) != set(paths):
+    info = folder.lstat()
+    if (
+        not stat.S_ISDIR(info.st_mode)
+        or info.st_uid != os.getuid()
+        or info.st_mode & 0o077
+        or (removing and set(folder.iterdir()) != set(paths))
+    ):
         raise ValueError("Unexpected pair contents. Nothing removed.")
     for path in paths:
         info = path.lstat()
@@ -526,7 +534,7 @@ def checked_pair(key):
 
 
 def remove_pair(key):
-    for path in checked_pair(key):
+    for path in checked_pair(key, removing=True):
         path.unlink()
     (STORE / key).rmdir()
 
@@ -548,7 +556,7 @@ def watch(source, path, data, preset, key, parent):
             time.sleep(1)
             if source.read().text != candidate:
                 continue
-        except (FileNotFoundError, Conflict):
+        except (FileNotFoundError, Conflict, ValueError):
             continue
         try:
             generate(source, path, candidate, preset, key, initial=False)
