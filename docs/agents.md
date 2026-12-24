@@ -94,4 +94,4 @@ Install Slop Sleuth with the command in [Get started](get-started.md#install-the
 
 After installation or an upgrade, confirm `--help` lists `--preset`, reconnect the client, list its tools, and call `check_slop` and `check_slop_file` with a prose sample. Verify successful structured results. Server startup alone does not test the output schema.
 
-The repository's tracked `.mcp.json` is a separate development entry. Start the client from the repository root to run `uv run slop-sleuth-mcp` against the checkout. The file contains no machine-specific absolute path.
+The tracked `.mcp.json` and `.codex/config.toml` use the same server name for development. Check which command your client selects if you also registered it globally. Start the client from the repository root to run `uv run slop-sleuth-mcp` against the checkout. The file contains no machine-specific absolute path.

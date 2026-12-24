@@ -74,6 +74,7 @@ include = ["/src", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/pyproj
 exclude = ["**/__pycache__/**", "**/*.pyc", "**/.DS_Store", "**/.cache/**"]
 
 [tool.hatch.build.targets.wheel]
+# Deprecated slop_guard import shim for callers migrating to slop_sleuth.
 packages = ["src/slop_guard", "src/slop_sleuth", "src/slop_sleuth_reader"]
 
 [tool.hatch.version]

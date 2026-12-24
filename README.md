@@ -20,7 +20,7 @@ Slop Sleuth checks English prose locally. It points to phrases worth a second lo
 
 Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). Install from Git. Slop Sleuth has no PyPI release.
 
-If you already have an earlier installation, follow the [migration guide](docs/get-started.md#migrate-an-existing-installation) to avoid command conflicts.
+If you already have an earlier installation, follow the [migration guide](docs/get-started.md#migrate-an-existing-installation) to avoid command conflicts. For a fresh installation, run the following commands.
 
 ```bash
 uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
@@ -241,6 +241,8 @@ See the [results and reproduction steps](benchmark/README.md) for the comparison
 ### How often do the rules catch a style edit?
 
 The [paired editing benchmark](benchmark/edits/README.md) uses 24 clear synthetic edits and six debatable ones. Both defaults flagged wording in two clear edits. The broader `all` preset flagged five and missed nineteen. Each flagged one clean counterpart. The audience profiles caught none of the clear edits. See the examples and limits before choosing a preset.
+
+For more detail, see [fitting custom rules](docs/fitting.md) and the [developer guide](docs/development.md).
 
 ## Repository history
 

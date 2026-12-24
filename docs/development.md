@@ -6,7 +6,7 @@ After installing or upgrading the MCP server, verify `--help` lists `--preset`, 
 
 ```bash
 make sync          # Install project and dev dependencies with uv
-make check         # Ruff format/lint, ty type check, pytest with at least 80% combined coverage with branches
+make check         # Ruff format/lint, ty type check, pytest (80% coverage minimum, including branches)
 make docs-check    # Build Zensical docs and lint README.md + docs/*.md at threshold 60
 make verify-wheel  # Build sdist/wheel and verify slop_sleuth/py.typed is packaged
 ```
