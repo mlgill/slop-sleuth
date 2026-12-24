@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.uv-cache/
+.hf-cache/
+.mplconfig/
+*.egg-info/
+dist/
+build/
+site/
+.eggs/
+benchmark/shards/
+benchmark/output/*.csv
+benchmark/output/*.json
+RELEASE_NOTES_*.md
+.DS_Store
