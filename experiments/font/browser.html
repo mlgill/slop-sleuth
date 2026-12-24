@@ -170,7 +170,7 @@ function draft(name) {
   scoring.addEventListener('change', update);
   reset.onclick = () => { editor.value = original; editor.oninput(); };
   window.addEventListener('resize', fit);
-  document.fonts.ready.then(fit);
+  document.fonts.load('20px "Slop Sleuth - Select"').then(fit);
   return source => {
     original = source.slice(heading.length);
     editor.value = edits.get(heading) ?? original;
