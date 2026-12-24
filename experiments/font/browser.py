@@ -4,7 +4,7 @@
 # [tool.uv.sources]
 # slop-sleuth = { path = "../..", editable = true }
 # ///
-"""Serve an editable Example 02 with independent font and scoring controls."""
+"""Serve editable examples with independent font and scoring controls."""
 
 import json
 import os
