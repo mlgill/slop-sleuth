@@ -10,7 +10,7 @@ from typing import TypeAlias
 
 Span: TypeAlias = tuple[int, int]
 
-_NON_NEWLINE_RE = re.compile(r"[^\n]")
+_NON_NEWLINE_RE = re.compile(r"[^\r\n]")
 
 
 def _line_start_index(text: str, index: int) -> int:
@@ -217,21 +217,23 @@ class MarkdownCodeView:
         fenced_spans: list[Span] = []
         cursor = 0
 
-        while cursor < len(text):
-            if text[cursor] != "`":
+        # Keep offsets while recognizing lone carriage returns as line breaks.
+        scan = re.sub(r"\r(?!\n)", "\n", text)
+        while cursor < len(scan):
+            if scan[cursor] != "`":
                 cursor += 1
                 continue
 
             backtick_count = _backtick_run_length(text, cursor)
-            if _looks_like_fenced_code_opener(text, cursor, backtick_count):
-                block_end = _find_fenced_code_block_end(text, cursor, backtick_count)
+            if _looks_like_fenced_code_opener(scan, cursor, backtick_count):
+                block_end = _find_fenced_code_block_end(scan, cursor, backtick_count)
                 span = (cursor, block_end)
                 fenced_spans.append(span)
                 all_spans.append(span)
                 cursor = block_end
                 continue
 
-            inline_end = _find_inline_code_span_end(text, cursor, backtick_count)
+            inline_end = _find_inline_code_span_end(scan, cursor, backtick_count)
             if inline_end is not None:
                 all_spans.append((cursor, inline_end))
                 cursor = inline_end

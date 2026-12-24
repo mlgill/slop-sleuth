@@ -39,7 +39,6 @@ def pandoc(data, fmt, output):
             "-t",
             output,
             "--wrap=none",
-            "--syntax-highlighting=none",
         ],
         input=data,
         capture_output=True,
@@ -232,7 +231,7 @@ def panel(caption, target, text, report, groups, notes, revision):
     score = report["score"]
     band = escape(band_for_score(score, DEFAULT_HYPERPARAMETERS))
     if report["skipped"]:
-        score, band = "—", "Skipped"
+        score, band = "—", "skipped"
     css = (HERE / "panel.css").read_text()
     parts = [
         f"""<div id="sleuth">

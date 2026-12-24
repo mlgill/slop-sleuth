@@ -1,11 +1,14 @@
 """Build the optional Mac droplet against this installation."""
 
 import plistlib
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
+
+from slop_guard.version import PACKAGE_VERSION
 
 
 def install() -> None:
@@ -24,12 +27,15 @@ def install() -> None:
         bundle = Path(tmp) / target.name
         binaries = bundle / "Contents/MacOS"
         binaries.mkdir(parents=True)
+        version = re.match(r"\d+(?:\.\d+){0,2}", PACKAGE_VERSION)
+        if not version:
+            raise ValueError("Expected a numeric package version.")
         info = {
             "CFBundleName": target.stem,
             "CFBundleIdentifier": "io.github.mlgill.slop-sleuth.marked",
             "CFBundleExecutable": "Sleuth",
             "CFBundlePackageType": "APPL",
-            "CFBundleShortVersionString": "0.1.0",
+            "CFBundleShortVersionString": version.group(),
             "CFBundleVersion": "1",
             "CFBundleDocumentTypes": [
                 {

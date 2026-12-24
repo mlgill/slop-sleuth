@@ -50,3 +50,4 @@
 #sleuth .summary {background:var(--wash);color:var(--muted);font-size:.89em;padding:8px 10px;border-radius:6px}
 #sleuth .summary strong {color:var(--ink);font-size:1.08em}
 #sleuth .group table {margin-top:2px}
+#sleuth .skipped {--tone:var(--muted);--tint:var(--wash)}

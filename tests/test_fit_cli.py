@@ -343,3 +343,16 @@ def test_fit_main_returns_error_for_invalid_dataset(
     assert exit_code == fit_cli.EXIT_ERROR
     captured = capsys.readouterr()
     assert "missing string 'text' field" in captured.err
+
+
+def test_ambiguous_training_files_do_not_overwrite_fitted_rules(
+    write_text_file,
+) -> None:
+    """An expanded positive glob must never train as negative examples."""
+    output = write_text_file("rules.jsonl", "keep my previous settings")
+    negative = write_text_file("bad.txt", "A robust and seamless approach.")
+    first = write_text_file("north.md", "We counted ten books.")
+    second = write_text_file("south.md", "The last box held two more.")
+    args = ["--output", str(output), "--negative-dataset", str(negative)]
+    assert fit_cli.fit_main([*args, str(first), str(second)]) == 2
+    assert output.read_text() == "keep my previous settings"

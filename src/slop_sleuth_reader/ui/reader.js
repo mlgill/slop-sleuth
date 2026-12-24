@@ -256,7 +256,7 @@ function render(snapshot) {
   const rate = report.word_count < 20 ? null : 100 * raw / report.word_count;
   $("rate").textContent = report.skipped ? "Skipped" : rate?.toFixed(1) ?? "Fewer than 20 words*";
   $("threshold").hidden = (report.skipped || report.word_count >= 20) &&
-    snapshot.blocks.every(item => item.density !== null);
+    !$("findings").querySelector('[aria-describedby="threshold"]');
   $("score").textContent = report.skipped ? "Skipped" : report.score + "/100";
   $("count").textContent = "Findings · " + report.findings.length;
   $("signal").hidden = signal === null;

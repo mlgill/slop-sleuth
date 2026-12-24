@@ -67,7 +67,7 @@ def _build_parser() -> argparse.ArgumentParser:
         metavar="INPUT",
         help=(
             "Optional negative dataset input(s) (.jsonl/.txt/.md). Can be repeated. "
-            "All negative rows are normalized to label 0."
+            "All negative rows are normalized to label 0. Use -- before trailing training inputs."
         ),
     )
     parser.add_argument(
@@ -232,6 +232,11 @@ def _normalize_negative_dataset_argv(argv: list[str] | None) -> list[str]:
     if final_group_size <= missing_inputs:
         return raw_argv
 
+    if required_inputs == 1 and final_group_size > 2:
+        raise ValueError(
+            "Ambiguous --negative-dataset arguments. Put -- before the positive "
+            "training inputs or list them before --negative-dataset."
+        )
     separator_index = final_group_start + final_group_size - missing_inputs
     return raw_argv[:separator_index] + ["--"] + raw_argv[separator_index:]
 
@@ -344,9 +349,8 @@ def _load_examples_from_paths(
 def fit_main(argv: list[str] | None = None) -> int:
     """Run ``sg-fit`` and return a process exit code."""
     parser = _build_parser()
-    args = parser.parse_args(_normalize_negative_dataset_argv(argv))
-
     try:
+        args = parser.parse_args(_normalize_negative_dataset_argv(argv))
         train_inputs, output_path = _resolve_train_inputs_and_output(args)
         train_paths = _expand_input_paths(train_inputs, role="target dataset")
         negative_inputs = _flatten_inputs(args.negative_dataset)
