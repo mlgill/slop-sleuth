@@ -196,6 +196,14 @@ def substitutions(rules: Rules) -> list[str]:
 
 def build(out: Path, name: str, features: dict[str, Rules]) -> None:
     """Write one face, sharing lookups across equivalent stylistic sets."""
+    family = "Sleuth " + name
+    font = compile_face(family, features)
+    font.save(out / (family.replace(" ", "") + ".ttf"))
+    print(name, len(font["GSUB"].table.LookupList.Lookup) - 1, "distinct lookup(s)")
+
+
+def compile_face(family: str, features: dict[str, Rules]) -> TTFont:
+    """Compile a named Literata derivative without writing any kit files."""
     chars = "".join(
         sorted(
             set(
@@ -207,7 +215,6 @@ def build(out: Path, name: str, features: dict[str, Rules]) -> None:
     )
     both = "".join(sorted(set(chars + chars.upper())))
     font = base_face(both)
-    family = "Sleuth " + name
     ps = family.replace(" ", "") + "-Regular"
     for key, value in {
         1: family,
@@ -253,8 +260,7 @@ def build(out: Path, name: str, features: dict[str, Rules]) -> None:
             f"feature {tag} {{ lookup Review{unique.index(rules) + 1}; }} {tag};"
         )
     addOpenTypeFeaturesFromString(font, "\n".join(lines), tables=["GSUB"])
-    font.save(out / (family.replace(" ", "") + ".ttf"))
-    print(name, len(unique), "distinct lookup(s)")
+    return font
 
 
 NAMES = {

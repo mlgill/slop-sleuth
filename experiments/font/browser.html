@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slop Sleuth · Example 02</title>
+<style>
+@font-face { font-family:"Slop Sleuth - Select"; src:url("/select.ttf") }
+:root {
+  color-scheme:light dark;
+  --paper:#faf8f1; --ink:#173734; --muted:#526661; --line:#b2bfb6;
+  --wash:#eeeee5; --rust:#9a4026; --jade:#116657;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --paper:#122321; --ink:#f1eddf; --muted:#b3c5bf; --line:#46615b;
+    --wash:#1d3330; --rust:#ffae83; --jade:#89debf;
+  }
+}
+* { box-sizing:border-box }
+body { margin:auto; max-width:1380px; padding:28px 4vw; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui }
+header,nav,section,.stats { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px }
+header,section { justify-content:space-between }
+header,h2,label { font:bold 12px/1.5 system-ui; letter-spacing:.12em; text-transform:uppercase }
+header { padding-bottom:12px; border-bottom:2px solid }
+h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth - Select",serif; margin:20px 0; letter-spacing:-.025em }
+nav { gap:14px 36px; padding:16px 20px; background:var(--wash); border-left:3px solid var(--jade) }
+label { display:grid; gap:5px; color:var(--muted) }
+select,button { color:var(--ink); background:var(--paper); font:550 15px system-ui; cursor:pointer }
+select { padding:7px 12px; border:1px solid var(--line); border-radius:7px; min-width:215px }
+button { font-size:13px; padding:4px 10px; border-radius:16px; border:1px solid var(--line) }
+nav p { flex:1 1 280px; margin:0; font-size:14px }
+main { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4vw; margin:24px 0 }
+@media(max-width:860px) { main { grid-template-columns:100% } }
+article { --accent:var(--rust); border-top:2px solid var(--accent); min-width:0 }
+article + article { --accent:var(--jade) }
+section { padding:12px 0 4px }
+h2 { color:var(--accent); font-size:14px; margin:0 }
+.stats { font-size:14px; font-variant-numeric:tabular-nums; min-height:38px }
+.stats strong { font-size:22px; font-weight:620 }
+details { border-bottom:1px solid var(--line); padding:4px 0 12px; margin-bottom:14px; font-size:14px }
+summary { cursor:pointer; color:var(--muted) }
+ul { padding-left:20px; max-height:250px; overflow:auto }
+li { margin:5px 0; overflow-wrap:anywhere }
+textarea { display:block; background:transparent; color:inherit; width:100%; border:none; resize:none; padding:0;
+  font:20px/1.78 "Slop Sleuth - Select",serif; font-feature-settings:var(--marks); overflow:hidden }
+:focus-visible { outline:2px solid var(--jade); outline-offset:4px }
+footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
+a { color:inherit }
+</style>
+<header><span>Slop Sleuth</span><span>Example 02 &nbsp; / &nbsp; Synthetic draft</span></header>
+<h1></h1>
+<nav aria-label="Review settings">
+  <label>Font marks
+    <select id="font">
+      <option value="ss01">Slop Sleuth - Default</option>
+      <option value="ss02">Slop Sleuth - Quality</option>
+      <option value="ss03" selected>Slop Sleuth - All</option>
+    </select>
+  </label>
+  <label>Full-document scoring
+    <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
+  </label>
+  <p>Edit either draft. The font underlines selected patterns. Scoring always checks all 39 rules across the title and body.</p>
+</nav>
+<main></main>
+<template>
+  <article>
+    <section><h2></h2><button>Reset</button></section>
+    <div class="stats" role="status"></div>
+    <details><summary></summary><ul></ul></details>
+    <textarea spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+  </article>
+</template>
+<footer>
+  Reloading restores both samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
+  Example by Michelle Gill · Slop Sleuth derives its font from Literata · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a>
+</footer>
+<script type="module">
+const font = document.querySelector('#font');
+const scoring = document.querySelector('#scoring');
+function marks() {
+  document.body.style.setProperty('--marks', '"' + font.value + '" 1');
+}
+font.onchange = marks;
+marks();
+
+function draft(source, name) {
+  const article = document.querySelector('template').content.firstElementChild.cloneNode(true);
+  const editor = article.querySelector('textarea');
+  const stats = article.querySelector('.stats');
+  const details = article.querySelector('details');
+  const list = article.querySelector('ul');
+  const reset = article.querySelector('button');
+  const heading = source.slice(0, source.indexOf('\n\n') + 2);
+  document.querySelector('main').append(article);
+  article.querySelector('h2').textContent = name;
+  reset.setAttribute('aria-label', 'Reset ' + name);
+  editor.setAttribute('aria-label', name + ' body');
+
+  function fit() {
+    editor.style.height = 'auto';
+    editor.style.height = editor.scrollHeight + 'px';
+  }
+  function show(report) {
+    const {score, word_count: words, total_penalty: penalty, violations, review_requirements} = report;
+    if (words < 10) {
+      stats.textContent = 'Scoring starts at 10 words · ' + words + ' words';
+      details.hidden = true;
+      return;
+    }
+    const value = document.createElement('strong');
+    value.textContent = score + '/100';
+    const rate = words < 20 ? 'Rate starts at 20 words' : (-100 * penalty / words).toFixed(1) + ' pts / 100 words';
+    stats.replaceChildren(value);
+    for (const text of ['Penalty ' + penalty, rate, words + ' words']) {
+      const item = document.createElement('span');
+      item.textContent = text;
+      stats.append(item);
+    }
+    const count = violations.length;
+    details.hidden = false;
+    article.querySelector('summary').textContent =
+      count + (count === 1 ? ' finding' : ' findings') + (review_requirements.length ? ' · Context review pending' : '');
+    list.replaceChildren();
+    function add(text) {
+      const item = document.createElement('li');
+      item.textContent = text;
+      list.append(item);
+    }
+    if (!count) add('No configured patterns found.');
+    for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
+    for (const review of review_requirements) {
+      add('Review these points separately. They do not affect the score.');
+      for (const c of review.criteria) add(c.instruction);
+    }
+  }
+
+  // Let a single request finish, discarding results superseded by edits.
+  let busy = false;
+  async function update() {
+    if (busy) return;
+    busy = true;
+    stats.textContent = 'Scoring…';
+    details.style.visibility = 'hidden';
+    try {
+      while (true) {
+        const choice = scoring.value, text = editor.value;
+        const response = await fetch('/score/' + choice, {method:'POST', body:heading + text});
+        const report = response.ok ? await response.json() : null;
+        if (choice !== scoring.value || text !== editor.value) continue;
+        if (!response.ok) throw new Error(response.status);
+        show(report);
+        break;
+      }
+    } catch (error) {
+      details.hidden = true;
+      stats.textContent = error.message === '413' ? 'Draft exceeds 100,000 bytes.' : 'Score unavailable. Check the local server.';
+    } finally {
+      details.style.visibility = '';
+      busy = false;
+    }
+  }
+  editor.oninput = () => { fit(); update(); };
+  scoring.addEventListener('change', update);
+  reset.onclick = () => { editor.value = source.slice(heading.length); fit(); update(); };
+  reset.onclick();
+  window.addEventListener('resize', fit);
+  document.fonts.ready.then(fit);
+}
+
+const [before, after] = await (await fetch('/samples')).json();
+document.querySelector("h1").textContent = before.slice(2, before.indexOf("\n"));
+draft(before, 'Original');
+draft(after, 'Revised');
+</script>
+</html>
