@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slop Sleuth · Default review font</title>
+<style>
+@font-face { font-family: "Sleuth Default"; src: url("SleuthDefault.ttf") format("truetype"); }
+* { box-sizing: border-box }
+body { margin: 0 auto; padding: 42px 5vw; max-width: 1320px; color: #182f2c; background: #faf8f1; font: 16px/1.5 system-ui }
+header, aside { display: flex; align-items: center; justify-content: space-between; gap: 1em; flex-wrap: wrap }
+header, h2 { font: bold 13px/1.5 system-ui; letter-spacing: .1em; text-transform: uppercase }
+header { border-bottom: 2px solid; padding-bottom: 16px }
+h1 { font: 400 clamp(32px,4vw,56px)/1.2 "Sleuth Default", Georgia, serif; margin: 30px 0 12px; letter-spacing: -.025em }
+label { display: inline-flex; gap: .5em; align-items: center; cursor: pointer; font-weight: 600 }
+input { width: 18px; height: 18px; accent-color: #135e51 }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,360px),1fr)); gap: 5vw; margin-top: 32px }
+h2 { color: #9f391f; padding-top: 14px; border-top: 2px solid }
+article + article h2 { color: #126456 }
+p, output { font: 20px/1.8 "Sleuth Default", Georgia, serif; font-feature-settings: "calt" 1 }
+body:has(input:not(:checked)) :is(p,output) { font-feature-settings: "calt" 0 }
+footer { padding-top: 20px; border-top: 1px solid; margin-top: 24px }
+output { display: block; margin: 10px 0 24px }
+a { color: inherit }
+</style>
+<header><span>Slop Sleuth &nbsp; / &nbsp; Default</span><span>02 &nbsp; · &nbsp; Synthetic draft</span></header>
+<h1>A new era of collaboration</h1>
+<aside>Short bars flag words and phrases for review. Try copying a sentence.
+<label><input type="checkbox" checked> Show font marks</label></aside>
+<main>
+<article><h2>Original</h2>
+<p>In an increasingly dynamic research landscape, organizations face a complex array of opportunities and challenges. It is more important than ever to embrace a holistic approach that leverages cutting-edge technologies to unlock meaningful insights. Our vision is to empower teams to navigate complexity with confidence while fostering a culture of innovation and continuous improvement.</p>
+<p>At the heart of this initiative lies a fundamental shift in how we approach collaboration. This is not simply about implementing a new tool; it is about reimagining the way we work. By breaking down silos and creating a seamless ecosystem of shared knowledge, we aim to accelerate discovery, drive impactful outcomes, and pave the way for transformative change across the organization.</p>
+<p>From a technical perspective, the proposed framework brings together a diverse range of capabilities into a robust and scalable solution. By harnessing the power of advanced analytics and machine learning, we can uncover hidden patterns, identify emerging trends, and deliver unprecedented value to our stakeholders. Furthermore, our flexible architecture ensures that the solution remains adaptable in the face of evolving requirements.</p>
+<p>It is worth noting that effective implementation will require a multifaceted approach. First and foremost, we must establish a strong foundation of clear communication. Next, we must foster cross-functional alignment, ensuring that every stakeholder has a voice in the process. Finally, we must embrace an iterative mindset that supports continuous learning and refinement.</p>
+<p>The implications of this initiative extend far beyond the immediate project. By championing innovation and collaboration, we can position ourselves at the forefront of a rapidly evolving field. This represents a significant step forward, not merely an incremental improvement, but a paradigm shift in how we deliver results. Ultimately, the journey ahead will be as rewarding as it is challenging, and we are excited to embark on it together.</p>
+<p>By staying focused on our shared goals, leveraging our collective strengths, and remaining committed to excellence, we can transform today's challenges into tomorrow's opportunities. The time has come to unlock the full potential of our research ecosystem and create a lasting impact.</p>
+</article>
+<article><h2>Revision</h2>
+<p>In an increasingly dynamic research environment, organizations face a complex array of opportunities and challenges. It is more important than ever to adopt an approach that spans disciplines and uses recent technologies to gain meaningful insights. Our vision is to empower teams to handle complexity with confidence while fostering a culture of innovation and continuous improvement.</p>
+<p>At the heart of this initiative lies a fundamental shift in how we approach collaboration. Implementing a new tool is part of reimagining the way we work. By breaking down silos and creating a system for sharing knowledge, we aim to accelerate discovery, drive better outcomes, and pave the way for transformative change across the organization.</p>
+<p>From a technical perspective, the proposed framework brings together a diverse range of capabilities into a reliable and scalable solution. By harnessing the power of advanced analytics and machine learning, we can uncover hidden patterns, identify emerging trends, and deliver unprecedented value to our stakeholders. Furthermore, our flexible architecture ensures that the solution remains adaptable in the face of evolving requirements.</p>
+<p>Implementation will take several steps.</p>
+<p>First and foremost, we must establish a strong foundation of clear communication. Next, we must coordinate work across functions so that every stakeholder has a voice in the process. Finally, we must adopt an iterative mindset that supports continuous learning and refinement.</p>
+<p>The implications of this initiative extend far beyond the immediate project. By championing innovation and collaboration, we can position ourselves at the forefront of a rapidly evolving field. This represents a significant step forward in how we deliver results. Ultimately, the work ahead will be as rewarding as it is challenging, and we are excited to take it on together.</p>
+<p>By staying focused on our shared goals, leveraging our collective strengths, and remaining committed to excellence, we can transform today's challenges into tomorrow's opportunities. The time has come to realize the full potential of our research organization and create a lasting impact.</p>
+</article>
+</main>
+<footer>
+<strong>Try your own text</strong> · Edit the line below. Only the font draws marks.
+<output contenteditable="plaintext-only" spellcheck="false">In summary, robust! ROBUST. Robustness takes practice.</output>
+Sample by Michelle Gill · Sleuth Default derives from Literata · <a href="OFL.txt">SIL OFL 1.1</a>
+</footer>
+</html>

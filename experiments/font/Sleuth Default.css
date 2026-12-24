@@ -1,0 +1,8 @@
+/* Sleuth Default — install SleuthDefault.ttf locally before importing. */
+body, #wrapper, p, li, blockquote, td, th, h1, h2, h3, h4, h5, h6 {
+  font-family: "Sleuth Default", Georgia, serif;
+  font-feature-settings: "calt" 1;
+  line-height: 1.75;
+}
+body { max-width: 42em; margin: 2em auto; padding: 0 1.5em; }
+pre, code, kbd, samp { font-family: monospace; font-feature-settings: "calt" 0; }
