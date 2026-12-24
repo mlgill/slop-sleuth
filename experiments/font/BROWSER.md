@@ -6,7 +6,7 @@ From the root of this checkout with its existing uv environment, run
 uv run --offline --no-sync python -m experiments.font.browser
 ```
 
-Open <http://127.0.0.1:48739/>. Start with the library workshop or choose Example 02 under **Sample**. Edit either body. The shared title stays fixed. Switching samples preserves edits until you reload the page. Reset restores one draft. The server keeps edits in memory during analysis and writes no drafts. Stop it with Control-C.
+Open <http://127.0.0.1:48739/>. Start with the library workshop or choose Research collaboration under **Sample**. Edit either body. The shared title stays fixed. Switching samples preserves edits until you reload the page. Reset restores one draft. The server keeps edits in memory during analysis and writes no drafts. Stop it with Control-C.
 
 ## What the controls change
 

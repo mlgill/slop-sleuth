@@ -4,7 +4,7 @@ Open `demo.html` in the generated kit. Switch profiles, edit the sentence or cho
 
 ## Try Marked later
 
-Install `SleuthSelect.ttf` in Font Book for your user. Import `Sleuth Select - Default.css` into Marked and select that style for the two sample 02 files. If the app ignores the selected feature, install `SleuthExpanded.ttf` and try `Sleuth Expanded - Default.css`. Each CSS file names its required face. Restore your previous style afterward. Marked itself remains untested.
+Install `SleuthSelect.ttf` in Font Book for your user. Import `Sleuth Select - Default.css` into Marked and select that style for the two Research collaboration files. If the app ignores the selected feature, install `SleuthExpanded.ttf` and try `Sleuth Expanded - Default.css`. Each CSS file names its required face. Restore your previous style afterward. Marked itself remains untested.
 
 Use one feature at a time. Replacing the CSS declaration clears the previous choice. The demo uses radio buttons. Manually enabling multiple sets can combine their marks.
 
@@ -38,9 +38,9 @@ The 647 extras include 157 matches outside the old literal list. The name check 
 
 ## Six presets, four distinct faces
 
-Local totals include the implemented rule families, including all opener positions, and exclude document metrics. Full totals include every unique span for that preset. The last column gives original and revised mark counts for Michelle Gill’s sample 02.
+Local totals include the implemented rule families, including all opener positions, and exclude document metrics. Full totals include every unique span for that preset. The last column gives original and revised mark counts for Michelle Gill’s Research collaboration sample.
 
-| Preset | Set | Fallback | Spellings | Matched / local | Extra | Full total | 02 |
+| Preset | Set | Fallback | Spellings | Matched / local | Extra | Full total | Collaboration |
 |---|---|---|---:|---:|---:|---:|---:|
 | default | ss01 | Expanded | 204 | 7,580 / 7,987 | 490 | 39,946 | 19 / 0 |
 | writing_quality | ss02 | Quality | 125 | 32,953 / 32,995 | 0 | 66,637 | 1 / 0 |

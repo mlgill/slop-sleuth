@@ -2,7 +2,7 @@
 
 Open [demo.html](demo.html) beside [SleuthDefault.ttf](SleuthDefault.ttf). Toggle “Show font marks” or edit the last line. Plain text copies without the bars. The demo and font work offline without scripts or a processor.
 
-Default has 19 word hits in the original [example 02](../../examples/collaboration/before.md) and a shared benchmark with Eric W. Tramel’s slop-guard. The build reads [80 words](../../src/slop_sleuth/rules/word/slop_word.py) and [98 literal phrases](../../src/slop_sleuth/rules/sentence/slop_phrase.py) directly from the two Sleuth rules. It skips 22 of 24 default rules and the phrase rule’s regex template.
+Default has 19 word hits in the original [Research collaboration](../../examples/collaboration/before.md) and a shared benchmark with Eric W. Tramel’s slop-guard. The build reads [80 words](../../src/slop_sleuth/rules/word/slop_word.py) and [98 literal phrases](../../src/slop_sleuth/rules/sentence/slop_phrase.py) directly from the two Sleuth rules. It skips 22 of 24 default rules and the phrase rule’s regex template.
 
 ## Try Marked later
 
