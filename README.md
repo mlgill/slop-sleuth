@@ -193,6 +193,8 @@ slop-sleuth -q -t 60 docs/*.md
 slop-sleuth -c /path/to/config.jsonl draft.md
 ```
 
+See [fitting custom rules](docs/fitting.md) and the [developer guide](docs/development.md).
+
 CLI `--json` output and MCP tool responses share this schema. MCP omits `source`, and `violations[].type` is always `"Violation"`.
 
 ```text
@@ -241,8 +243,6 @@ See the [results and reproduction steps](benchmark/README.md) for the comparison
 ### How often do the rules catch a style edit?
 
 The [paired editing benchmark](benchmark/edits/README.md) uses 24 clear synthetic edits and six debatable ones. Both defaults flagged wording in two clear edits. The broader `all` preset flagged five and missed nineteen. Each flagged one clean counterpart. The audience profiles caught none of the clear edits. See the examples and limits before choosing a preset.
-
-For more detail, see [fitting custom rules](docs/fitting.md) and the [developer guide](docs/development.md).
 
 ## Repository history
 
