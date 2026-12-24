@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleuth Select · Sample 02</title>
+<style>
+@font-face { font-family: "Sleuth Select"; src: url("SleuthSelect.ttf") }
+* { box-sizing: border-box }
+body { margin: auto; padding: 30px 4vw; max-width: 1380px; background: #faf8f1; color: #163734; font: 15px/1.5 system-ui }
+header,nav { display: flex; align-items: center; flex-wrap: wrap; gap: .6em }
+header { justify-content: space-between; border-bottom: 2px solid; padding-bottom: 13px }
+header,h2 { font: bold 13px/1.5 system-ui; letter-spacing: .11em; text-transform: uppercase }
+h1 { font: 400 clamp(32px,4vw,56px)/1.25 "Sleuth Select",serif; margin: 20px 0; letter-spacing: -.025em }
+label { border-radius: 20px; border: 1px solid #a4b7b1; padding: 6px 14px; cursor: pointer; font-weight: 550 }
+label:has(:checked) { background: #15594f; border-color: #15594f; color: white }
+label:focus-within { outline: 2px solid #aa5230; outline-offset: 2px }
+input { position:absolute; opacity:0 }
+aside { margin: 20px 0; background: #eeece1; padding: 13px 20px; border-left: 3px solid #ba6536 }
+main { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,400px),1fr)); gap: 4vw }
+h2 { border-top: 2px solid; padding-top: 12px; color: #a03e22 }
+article + article h2 { color: #126456 }
+p, output { font: 20px/1.8 "Sleuth Select",serif; font-feature-settings: var(--review,normal) }
+output { display:block; margin-top: 6px }
+footer { padding: 20px 0; border-top: 1px solid }
+a { color:inherit }
+<!--features-->
+</style>
+<header><span>Slop Sleuth &nbsp; / &nbsp; Select</span><span>02 &nbsp; · &nbsp; Synthetic draft</span></header>
+<h1>A new era of collaboration</h1>
+<nav aria-label="Review profile"><!--choices--><label><input type="radio" name="review">Off</label></nav>
+<aside><strong>Try a sentence</strong> &nbsp; Edit the line or switch profiles. The three audience profiles share the same phrases.
+<output contenteditable="plaintext-only" spellcheck="false">Studies show a robust result. In order to verify it, utilize a very small sample.</output></aside>
+<main><!--samples--></main>
+<footer>Sample by Michelle Gill · Sleuth Select derives from Literata · <a href="OFL.txt">SIL OFL 1.1</a> · <a href="LICENSE">MIT</a></footer>
+</html>
