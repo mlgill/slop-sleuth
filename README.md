@@ -54,7 +54,7 @@ Omit the filename to try the [library workshop](examples/library-workshop/before
 
 ## Marked on Mac
 
-Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/). The live preview embeds the font and styles. Use a built-in Marked style. The live preview needs no separate Apex, Pandoc, Style Manager or Font Book setup. Install the standalone font only for use in other apps.
+Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/) with a built-in Marked style. The live preview embeds its font and stylesheet. You don’t need to install Apex or Pandoc, add a custom style or use Font Book. Install the standalone font only for other apps.
 
 1. Run these commands from the repository root. Keep the clone in place. The last command prints two lines for Marked.
 

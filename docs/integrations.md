@@ -2,9 +2,9 @@
 
 ## Marked on macOS
 
-For marks and scores in one window, follow the [live preview setup](../README.md#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font. The JavaScript file keeps your selections across saves.
+For marks and scores in one window, follow the [live preview setup](../README.md#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font, and the JavaScript file keeps your selections across saves.
 
-**Font marks** changes the red underlines. **Scoring** changes the penalties. In the [workshop draft](../examples/library-workshop/before.md), hover over “in order to” and switch from Baseline to Casual. The penalty drops from two points to one. These WebKit captures use Marked’s Apex renderer and built-in GitHub style.
+The **Font marks** setting controls the red underlines, while **Scoring** controls the penalties. In the [workshop draft](../examples/library-workshop/before.md), hover over “in order to” and switch from Baseline to Casual. The penalty drops from two points to one. These WebKit captures use Marked’s Apex renderer and built-in GitHub style.
 
 ![The same red underline with a two-point penalty under Baseline and a one-point penalty under Casual](assets/marked-penalties.png)
 
