@@ -95,17 +95,19 @@ Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](doc
 
 ## How closely the font matches Python
 
+![Share of Python findings marked across each full rule set](benchmark/font/results/font-comparison.png)
+
+The sample covers [9,001 newspaper pages](benchmark/README.md#inputs-and-limits) from one collection of uncorrected OCR (1898–1918). Default reproduced 19.0% of the distinct spans Python flagged with 24 rules, Quality 49.5% with 15 and All 39.9% with 39. Quality adds the stock-phrase rule (`substantial_prose_style`) to the 14 rules in `writing_quality`. The engine also evaluates context and document-wide patterns.
+
 ![Exact matches, missed findings and extra font marks](benchmark/font/results/font-compiled-coverage.png)
 
-The sample covers [9,001 newspaper pages](benchmark/README.md#inputs-and-limits) from one collection of uncorrected OCR (1898–1918). The left panel shows the fraction of Python findings the font marked for patterns encoded in that setting. The right panel shows the fraction of font marks that matched a Python finding. Extra marks are disagreements with Python.
-
-[Across all rules](benchmark/font/results/font-comparison.png), Default reproduced 19.0% of findings from 24 rules, Quality 49.5% from 15 and All 39.9% from 39. Quality includes the stock-phrase rule alongside the 14 writing quality rules. All matched 40,536 of 101,594 distinct spans. The engine also evaluates context and document-wide patterns.
+Restricting the comparison to spellings encoded in each setting changes the denominator. For All, the font matched 40,536 of 40,989 Python findings on the left. On the right, those same matches account for 40,536 of 41,026 font marks. The 490 extra marks are disagreements with Python.
 
 ![Median processing time per page in milliseconds](benchmark/font/results/font-parity-timing.png)
 
-Each bar summarizes four rounds on the same 128 pages on an Apple M4. Python ran the corresponding 5, 10 or 15 rule families, including scoring and filtering to the spellings in the font. HarfBuzz shaped each page as one text run using the selectable marking font. With mark extraction, the median time was lower than Python’s for Quality, similar for All and higher for Default.
+Each bar shows the median for four rounds on the same 128 pages on an Apple M4. Python ran the corresponding 5, 10 or 15 rule families, including scoring and filtering to the spellings in the font. HarfBuzz shaped each page as one text run using `SlopSleuthSelect.ttf`. The chart measures processing, excluding browser layout and painting. With mark extraction, the median time was lower than Python’s for Quality, similar for All and higher for Default.
 
-The weighted font matched Python’s raw penalties for encoded patterns on 182 of 200 sampled pages in each profile. The same 18 pages differed each time, with 42 points of absolute error per profile. Those patterns accounted for 20.5% to 22.2% of total Python penalty points. See [measurements, font credits and reproduction](benchmark/font/BENCHMARKS.md) and the [editing benchmark](benchmark/edits/README.md).
+In a separate HarfBuzz test, the weighted font matched Python’s raw penalties for encoded patterns on 182 of 200 sampled pages in each profile. The same 18 pages differed each time, with 42 points of absolute error per profile. Those patterns accounted for 20.5% to 22.2% of total Python penalty points. See [measurements, font credits and reproduction](benchmark/font/BENCHMARKS.md) and the [editing benchmark](benchmark/edits/README.md).
 
 ## Limitations
 

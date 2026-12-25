@@ -63,7 +63,7 @@ def agreement(folder, full=False):
             "engine" if full else "compiled_reference",
             "Python findings marked by the font",
             "missed",
-            "#99afbf",
+            "#57748d",
         ),
         (axes[1], "marks", "Font marks matching Python findings", "extra", ORANGE),
     ):
@@ -76,13 +76,13 @@ def agreement(folder, full=False):
             pct = 100 * matched / total
             ax.barh(y, pct, height=0.29, color=TEAL)
             ax.barh(y, 100 - pct, left=pct, height=0.29, color=color)
-            ax.text(0, y - 0.25, f"{matched:,} matched", fontsize=11, va="bottom")
+            ax.text(0, y - 0.25, f"{matched:,} matched", color=TEAL, fontsize=11, va="bottom")
             ax.text(
                 49,
                 y - 0.25,
                 f"{total - matched:,} {gap}",
                 fontsize=11,
-                color=INK,
+                color=color,
                 va="bottom",
             )
             ax.text(
