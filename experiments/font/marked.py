@@ -75,14 +75,32 @@ def grouped(report: AnalysisPayload, source: str) -> dict:
 def hover_spans(reports, source, offset):
     """Only wrap literal prose. Keep uncertain Markdown and overlaps in Findings."""
     spans = {}
-    code = code_spans(AnalysisDocument.from_text(source))
+    protected = list(code_spans(AnalysisDocument.from_text(source)))
+    # Raw blocks can span blank lines. A link title can follow its reference.
+    protected.extend(
+        match.span()
+        for match in re.finditer(
+            r"<!--.*?(?:-->|\Z)|<(pre|script|style|textarea)\b.*?(?:</\1\s*>|\Z)"
+            r"|<[a-z][^>]*(?:>|\Z)",
+            source,
+            re.I | re.S,
+        )
+    )
     for name, report in reports.items():
         for hit in report["violations"]:
             marks = mark_features(source, hit)
             if not marks:
                 continue
             a, b = hit["start"], hit["end"]
-            if a < offset or any(a < end and b > start for start, end in code):
+            if a < offset or any(a < end and b > start for start, end in protected):
+                continue
+            block_end = source.find("\n\n", b)
+            block = source[
+                source.rfind("\n\n", 0, a) + 1 : block_end
+                if block_end >= 0
+                else len(source)
+            ]
+            if "[" in block or "]" in block:
                 continue
             line_end = source.find("\n", b)
             line = source[
@@ -92,7 +110,7 @@ def hover_spans(reports, source, offset):
             ]
             if (
                 line.startswith(("    ", "\t"))
-                or any(c in line for c in "<>[]`*_\\|")
+                or any(c in line for c in "<>`*_\\|")
                 or "://" in line
             ):
                 continue
