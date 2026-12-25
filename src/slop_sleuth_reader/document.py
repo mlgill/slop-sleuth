@@ -222,7 +222,7 @@ def open_document(path: Path, edit: bool) -> Iterator[Document]:
         raise ValueError("The browser companion requires macOS or Linux.")
     path = path.resolve(strict=True)
     flags = os.O_DIRECTORY | os.O_NOFOLLOW
-    if hasattr(os, "O_SEARCH"):
+    if sys.platform == "darwin" and hasattr(os, "O_SEARCH"):
         flags |= os.O_SEARCH
     directory = os.open(path.anchor, flags)
     try:
