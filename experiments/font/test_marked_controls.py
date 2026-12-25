@@ -76,6 +76,7 @@ def test_marked_keeps_code_links_and_repeated_matches_intact():
     protected += b'\n\n<!-- hidden\nrobust\n-->\n\n[ref]: /page\n  "robust"'
     protected += b"\n\n<pre>\n\nrobust\n\n</pre>"
     protected += b"\n\n$$\nA robust bridge\n$$\n\nwww.robust.com\n\nrobust@example.org"
+    protected += b"\n\nHello. Absolutely the glue was still wet."
     result = preview(prose + b"\n\n" + protected)
     assert result.endswith(protected)
     assert b">robust</span> bridge" in result

@@ -14,6 +14,7 @@ from slop_sleuth.rules.prose import code_spans, prose_text
 from slop_sleuth_reader.pair import LABELS, WIDE, sections, summary
 
 from .browser import HERE, PIPELINES, mark_features
+from .profiles import OPENERS
 
 # Leave the BOM, leading comments and metadata in front of the HTML block.
 PREFIX = re.compile(
@@ -92,6 +93,9 @@ def hover_spans(reports, source, offset):
             if not marks:
                 continue
             a, b = hit["start"], hit["end"]
+            # An inline span separates these words from required punctuation in WebKit.
+            if source[a:b].lower() in OPENERS:
+                continue
             if a < offset or any(a < end and b > start for start, end in protected):
                 continue
             block_end = source.find("\n\n", b)
