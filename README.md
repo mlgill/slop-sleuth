@@ -93,6 +93,40 @@ In [Marked on Mac](#marked-on-mac), select M1 in Score to jump to the first high
 
 ![Marked preview with 20 numbered highlights beside the score window reporting 25 findings](docs/assets/example-02-marked-before.png)
 
+## Optional review font
+
+From a checkout, run `uv run experiments/font/browser.py` and open [the local preview](http://127.0.0.1:48739/). No font installation is needed. Edit the [library workshop draft](examples/library-workshop/before.md) beside its [revision](examples/library-workshop/after.md), or switch to [Research collaboration](examples/collaboration/before.md) and its [revision](examples/collaboration/after.md).
+
+Choose **Default**, **Quality** or **All** for underlines. Choose **Baseline**, **Casual**, **Professional** or **Leadership** for scoring. Changing the marks leaves the score alone. The engine checks the title and body with all 39 rules. Only the engine assigns a score out of 100.
+
+Try Leadership on the workshop draft. The engine counts 12 penalty points and scores it 23/100. The font counts 10 points from the patterns it knows. The revision scores 100/100 because no configured rule fired.
+
+### What the font catches
+
+On [9,001 newspaper pages](benchmark/README.md#inputs-and-limits), we compared exact character spans. Recall asks how many eligible engine findings the font marked. Agreement asks how many marks matched an eligible finding. The reference is Slop Sleuth. No human graded these pages.
+
+![Recall and agreement for patterns compiled into each font](experiments/font/results/font-compiled-coverage.png)
+
+| Marks | Rule families in font | Eligible recall | Mark agreement | Coverage of corresponding engine findings |
+| --- | ---: | ---: | ---: | ---: |
+| Default | 5 | 94.90% | 93.93% | 19.0% |
+| Quality | 10 | 99.87% | 100% | 49.5% |
+| All | 15 | 98.89% | 98.81% | 39.9% |
+
+The last column uses 24 Default rules, 15 Quality rules and 39 Baseline rules respectively. All matched 40,536 of 101,594 distinct engine spans. Its 490 extra marks are disagreements. For example, the font marked “Foster” in “Senator Foster” after a line break on page 135 (counting from zero). A space in place of that break suppressed the mark.
+
+On page 18, the font missed “Absolutely” after a period and a line break. Replacing the break with a space restored the mark. On page 22, the font underlined “in close proximity to” in full. The engine also flagged “close proximity” inside it, so the shorter span counted as a miss. Counting repeated phrases across a document takes the full engine.
+
+![Median time per page for matching rule families, shaping and extracting marked spans](experiments/font/results/font-parity-timing.png)
+
+On 128 sampled pages, median milliseconds per page on an Apple M4 for the engine, HarfBuzz shaping alone and shaping plus span extraction were 2.74 / 9.20 / 10.09 for Default, 9.82 / 3.43 / 4.30 for Quality and 11.68 / 11.41 / 12.48 for All. Only Quality was faster with extraction. Engine timings include parsing, context checks and scoring. Shaping omits explanations and browser layout.
+
+### Measuring font points
+
+In macOS WebKit, a hidden HTML span lost the penalty for “in order to”. Canvas measured the same line with scoring off and on and returned 2, 1, 2 and 2 points across the four profiles. Canvas, CoreText, native HarfBuzz and WebAssembly HarfBuzz agreed in all 56 checks (14 texts × 4 profiles). The preview uses Canvas and reports unavailable when its phrase check fails.
+
+On a separate 200-page sample, the font matched the engine’s raw penalties for compiled spellings on 182 pages per profile (91%). That comparison excludes other spellings and document-wide rules. See the [measurements, font credits and reproduction steps](experiments/font/BENCHMARKS.md).
+
 ## Add to your agent
 
 Register the local stdio MCP server with Claude Code or Codex. Append `--preset writing_quality`, `--preset all`, `--preset casual`, or `-c /path/to/config.jsonl` if you want a non-default startup rule set.

@@ -1,0 +1,5121 @@
+round,row,mode,ns
+1,950,Engine Default,5027792
+1,8313,Engine Default,9884708
+1,3517,Engine Default,16845500
+1,614,Engine Default,6454458
+1,1408,Engine Default,4735792
+1,7104,Engine Default,12177458
+1,6851,Engine Default,10408458
+1,1144,Engine Default,4959750
+1,3943,Engine Default,7902750
+1,1486,Engine Default,5131583
+1,6955,Engine Default,12510208
+1,968,Engine Default,7027333
+1,2028,Engine Default,7600667
+1,3657,Engine Default,11153708
+1,1013,Engine Default,7271500
+1,6499,Engine Default,9075000
+1,812,Engine Default,9450125
+1,3622,Engine Default,8699708
+1,763,Engine Default,6959917
+1,2181,Engine Default,8817708
+1,4744,Engine Default,8737291
+1,6867,Engine Default,8082250
+1,2363,Engine Default,7904083
+1,8858,Engine Default,6391833
+1,1929,Engine Default,456416
+1,5054,Engine Default,12434083
+1,2961,Engine Default,4106583
+1,1688,Engine Default,3645167
+1,3078,Engine Default,5694666
+1,6101,Engine Default,8963667
+1,1596,Engine Default,5576208
+1,8974,Engine Default,8251000
+1,1028,Engine Default,9204958
+1,976,Engine Default,7796792
+1,3374,Engine Default,9022334
+1,8133,Engine Default,6045416
+1,8711,Engine Default,6850000
+1,7005,Engine Default,11586792
+1,5146,Engine Default,9088000
+1,7628,Engine Default,15104750
+1,7424,Engine Default,7431417
+1,5924,Engine Default,12293333
+1,4911,Engine Default,19372333
+1,4070,Engine Default,13029292
+1,2945,Engine Default,5294709
+1,3999,Engine Default,11699750
+1,1341,Engine Default,5728292
+1,4919,Engine Default,7081250
+1,8604,Engine Default,13905125
+1,8111,Engine Default,8302917
+1,5627,Engine Default,16119250
+1,7353,Engine Default,8538250
+1,4717,Engine Default,12092084
+1,1199,Engine Default,6460041
+1,1934,Engine Default,1988584
+1,8387,Engine Default,8492917
+1,6850,Engine Default,7650708
+1,2702,Engine Default,10096625
+1,5604,Engine Default,12023959
+1,2490,Engine Default,7314000
+1,8011,Engine Default,10168167
+1,6909,Engine Default,10641833
+1,642,Engine Default,5565792
+1,1271,Engine Default,8220459
+1,5140,Engine Default,7745625
+1,5572,Engine Default,11137042
+1,5737,Engine Default,9666125
+1,8137,Engine Default,7488458
+1,7474,Engine Default,7416208
+1,1126,Engine Default,5733834
+1,1533,Engine Default,7231500
+1,4422,Engine Default,8680250
+1,7767,Engine Default,6841042
+1,1064,Engine Default,2914750
+1,994,Engine Default,4249375
+1,5072,Engine Default,7111500
+1,7301,Engine Default,13131084
+1,4662,Engine Default,9055125
+1,6320,Engine Default,7792250
+1,5685,Engine Default,13221250
+1,369,Engine Default,8503792
+1,7564,Engine Default,14849416
+1,5823,Engine Default,17432875
+1,2753,Engine Default,13581500
+1,1918,Engine Default,1653291
+1,8088,Engine Default,5700833
+1,965,Engine Default,8170625
+1,3575,Engine Default,13842167
+1,4709,Engine Default,12464833
+1,2119,Engine Default,7476792
+1,4056,Engine Default,7250542
+1,6519,Engine Default,10550958
+1,6405,Engine Default,10983708
+1,8134,Engine Default,7308792
+1,1320,Engine Default,4960125
+1,2725,Engine Default,12627083
+1,7359,Engine Default,9862375
+1,6580,Engine Default,12260041
+1,4552,Engine Default,11842917
+1,2243,Engine Default,7657250
+1,7053,Engine Default,8086000
+1,4561,Engine Default,10254375
+1,6804,Engine Default,7001833
+1,5878,Engine Default,8487834
+1,6233,Engine Default,2347042
+1,3780,Engine Default,8331458
+1,2472,Engine Default,13673167
+1,1359,Engine Default,7793875
+1,2887,Engine Default,7746875
+1,2478,Engine Default,7380167
+1,3800,Engine Default,10052208
+1,3822,Engine Default,9656125
+1,197,Engine Default,6351083
+1,7945,Engine Default,10718459
+1,2987,Engine Default,14936750
+1,4304,Engine Default,7195667
+1,4619,Engine Default,9530333
+1,67,Engine Default,4576584
+1,2386,Engine Default,6726125
+1,6864,Engine Default,12506542
+1,8758,Engine Default,13408625
+1,6049,Engine Default,13834208
+1,5220,Engine Default,18371708
+1,2056,Engine Default,11840541
+1,8445,Engine Default,18421625
+1,884,Engine Default,3011792
+1,7481,Engine Default,9821750
+1,6428,Engine Default,11626667
+1,950,Engine Quality,6444792
+1,8313,Engine Quality,14067625
+1,3517,Engine Quality,21904125
+1,614,Engine Quality,8627750
+1,1408,Engine Quality,7592083
+1,7104,Engine Quality,12476083
+1,6851,Engine Quality,13453708
+1,1144,Engine Quality,6888750
+1,3943,Engine Quality,8933084
+1,1486,Engine Quality,6987541
+1,6955,Engine Quality,13195459
+1,968,Engine Quality,7493459
+1,2028,Engine Quality,10309333
+1,3657,Engine Quality,11473250
+1,1013,Engine Quality,9688000
+1,6499,Engine Quality,12660333
+1,812,Engine Quality,13083375
+1,3622,Engine Quality,11398000
+1,763,Engine Quality,9936667
+1,2181,Engine Quality,11332042
+1,4744,Engine Quality,11776708
+1,6867,Engine Quality,11797000
+1,2363,Engine Quality,9625458
+1,8858,Engine Quality,8686333
+1,1929,Engine Quality,817666
+1,5054,Engine Quality,12758875
+1,2961,Engine Quality,6449375
+1,1688,Engine Quality,6849292
+1,3078,Engine Quality,7892834
+1,6101,Engine Quality,11722958
+1,1596,Engine Quality,8023708
+1,8974,Engine Quality,11292875
+1,1028,Engine Quality,11201125
+1,976,Engine Quality,8060292
+1,3374,Engine Quality,11940958
+1,8133,Engine Quality,9014500
+1,8711,Engine Quality,8205375
+1,7005,Engine Quality,11714333
+1,5146,Engine Quality,12201292
+1,7628,Engine Quality,15370875
+1,7424,Engine Quality,8109125
+1,5924,Engine Quality,13367500
+1,4911,Engine Quality,16472625
+1,4070,Engine Quality,13981459
+1,2945,Engine Quality,7122708
+1,3999,Engine Quality,12011833
+1,1341,Engine Quality,8603041
+1,4919,Engine Quality,9437667
+1,8604,Engine Quality,14671458
+1,8111,Engine Quality,8874500
+1,5627,Engine Quality,16852958
+1,7353,Engine Quality,11945417
+1,4717,Engine Quality,16195833
+1,1199,Engine Quality,9674834
+1,1934,Engine Quality,2720584
+1,8387,Engine Quality,9257666
+1,6850,Engine Quality,10812583
+1,2702,Engine Quality,10714916
+1,5604,Engine Quality,17595625
+1,2490,Engine Quality,10297375
+1,8011,Engine Quality,10597750
+1,6909,Engine Quality,11432541
+1,642,Engine Quality,8327125
+1,1271,Engine Quality,9202416
+1,5140,Engine Quality,10718500
+1,5572,Engine Quality,12178208
+1,5737,Engine Quality,10396208
+1,8137,Engine Quality,10863916
+1,7474,Engine Quality,8262375
+1,1126,Engine Quality,8422459
+1,1533,Engine Quality,7959667
+1,4422,Engine Quality,11357334
+1,7767,Engine Quality,9736292
+1,1064,Engine Quality,4153292
+1,994,Engine Quality,6307250
+1,5072,Engine Quality,10216834
+1,7301,Engine Quality,14146959
+1,4662,Engine Quality,12947709
+1,6320,Engine Quality,11683625
+1,5685,Engine Quality,18454292
+1,369,Engine Quality,9582875
+1,7564,Engine Quality,15711500
+1,5823,Engine Quality,17616042
+1,2753,Engine Quality,13007250
+1,1918,Engine Quality,2225250
+1,8088,Engine Quality,6134042
+1,965,Engine Quality,8810834
+1,3575,Engine Quality,15000333
+1,4709,Engine Quality,13982792
+1,2119,Engine Quality,9323250
+1,4056,Engine Quality,10383666
+1,6519,Engine Quality,14457500
+1,6405,Engine Quality,14100125
+1,8134,Engine Quality,10351083
+1,1320,Engine Quality,7598667
+1,2725,Engine Quality,12244417
+1,7359,Engine Quality,11152750
+1,6580,Engine Quality,13388000
+1,4552,Engine Quality,12731625
+1,2243,Engine Quality,9635666
+1,7053,Engine Quality,8548125
+1,4561,Engine Quality,13467834
+1,6804,Engine Quality,9004208
+1,5878,Engine Quality,12206875
+1,6233,Engine Quality,3560875
+1,3780,Engine Quality,11482625
+1,2472,Engine Quality,14504500
+1,1359,Engine Quality,8852500
+1,2887,Engine Quality,10383167
+1,2478,Engine Quality,9692250
+1,3800,Engine Quality,13771542
+1,3822,Engine Quality,10468958
+1,197,Engine Quality,9110667
+1,7945,Engine Quality,13863083
+1,2987,Engine Quality,16358083
+1,4304,Engine Quality,9979375
+1,4619,Engine Quality,13221542
+1,67,Engine Quality,6475917
+1,2386,Engine Quality,8889958
+1,6864,Engine Quality,17149792
+1,8758,Engine Quality,14324125
+1,6049,Engine Quality,20133417
+1,5220,Engine Quality,18534583
+1,2056,Engine Quality,12228875
+1,8445,Engine Quality,18132625
+1,884,Engine Quality,5679833
+1,7481,Engine Quality,13649125
+1,6428,Engine Quality,12119875
+1,950,Engine Baseline,10695417
+1,8313,Engine Baseline,22561958
+1,3517,Engine Baseline,36870416
+1,614,Engine Baseline,14366333
+1,1408,Engine Baseline,11643667
+1,7104,Engine Baseline,23476375
+1,6851,Engine Baseline,22719708
+1,1144,Engine Baseline,11114334
+1,3943,Engine Baseline,16138958
+1,1486,Engine Baseline,11527333
+1,6955,Engine Baseline,24545125
+1,968,Engine Baseline,13804166
+1,2028,Engine Baseline,17336500
+1,3657,Engine Baseline,22290291
+1,1013,Engine Baseline,16204791
+1,6499,Engine Baseline,21466750
+1,812,Engine Baseline,21509625
+1,3622,Engine Baseline,19097584
+1,763,Engine Baseline,15764458
+1,2181,Engine Baseline,19050708
+1,4744,Engine Baseline,19139417
+1,6867,Engine Baseline,19125625
+1,2363,Engine Baseline,16832542
+1,8858,Engine Baseline,14036459
+1,1929,Engine Baseline,1188250
+1,5054,Engine Baseline,24594042
+1,2961,Engine Baseline,10209875
+1,1688,Engine Baseline,9922042
+1,3078,Engine Baseline,12858917
+1,6101,Engine Baseline,19805458
+1,1596,Engine Baseline,13086667
+1,8974,Engine Baseline,18369916
+1,1028,Engine Baseline,19594208
+1,976,Engine Baseline,15254542
+1,3374,Engine Baseline,20440709
+1,8133,Engine Baseline,14242750
+1,8711,Engine Baseline,14607875
+1,7005,Engine Baseline,22172833
+1,5146,Engine Baseline,20056167
+1,7628,Engine Baseline,29245875
+1,7424,Engine Baseline,15011833
+1,5924,Engine Baseline,24818959
+1,4911,Engine Baseline,30114000
+1,4070,Engine Baseline,25689916
+1,2945,Engine Baseline,11686458
+1,3999,Engine Baseline,23039834
+1,1341,Engine Baseline,13476041
+1,4919,Engine Baseline,15486708
+1,8604,Engine Baseline,27247416
+1,8111,Engine Baseline,16631458
+1,5627,Engine Baseline,32195875
+1,7353,Engine Baseline,19888375
+1,4717,Engine Baseline,26401875
+1,1199,Engine Baseline,15480791
+1,1934,Engine Baseline,4492000
+1,8387,Engine Baseline,17490167
+1,6850,Engine Baseline,17564459
+1,2702,Engine Baseline,19914250
+1,5604,Engine Baseline,27611875
+1,2490,Engine Baseline,16590625
+1,8011,Engine Baseline,19662375
+1,6909,Engine Baseline,21448250
+1,642,Engine Baseline,13083791
+1,1271,Engine Baseline,16869667
+1,5140,Engine Baseline,17546791
+1,5572,Engine Baseline,22178958
+1,5737,Engine Baseline,19416292
+1,8137,Engine Baseline,17526792
+1,7474,Engine Baseline,14675334
+1,1126,Engine Baseline,13618250
+1,1533,Engine Baseline,14566583
+1,4422,Engine Baseline,18324084
+1,7767,Engine Baseline,15736708
+1,1064,Engine Baseline,6591875
+1,994,Engine Baseline,9914833
+1,5072,Engine Baseline,16255500
+1,7301,Engine Baseline,26101459
+1,4662,Engine Baseline,20865916
+1,6320,Engine Baseline,18640917
+1,5685,Engine Baseline,30391875
+1,369,Engine Baseline,17871916
+1,7564,Engine Baseline,28950417
+1,5823,Engine Baseline,33851667
+1,2753,Engine Baseline,25906750
+1,1918,Engine Baseline,3596209
+1,8088,Engine Baseline,11298000
+1,965,Engine Baseline,15889458
+1,3575,Engine Baseline,27087291
+1,4709,Engine Baseline,25956750
+1,2119,Engine Baseline,15933875
+1,4056,Engine Baseline,16916292
+1,6519,Engine Baseline,23790709
+1,6405,Engine Baseline,23952042
+1,8134,Engine Baseline,16803042
+1,1320,Engine Baseline,11952667
+1,2725,Engine Baseline,23438375
+1,7359,Engine Baseline,20194875
+1,6580,Engine Baseline,24639459
+1,4552,Engine Baseline,23569458
+1,2243,Engine Baseline,16572708
+1,7053,Engine Baseline,15782250
+1,4561,Engine Baseline,22896584
+1,6804,Engine Baseline,15198000
+1,5878,Engine Baseline,19835000
+1,6233,Engine Baseline,5633584
+1,3780,Engine Baseline,18793125
+1,2472,Engine Baseline,27659916
+1,1359,Engine Baseline,15716375
+1,2887,Engine Baseline,16872791
+1,2478,Engine Baseline,16355375
+1,3800,Engine Baseline,22512708
+1,3822,Engine Baseline,19117750
+1,197,Engine Baseline,14811333
+1,7945,Engine Baseline,23569000
+1,2987,Engine Baseline,30031542
+1,4304,Engine Baseline,16534750
+1,4619,Engine Baseline,21605208
+1,67,Engine Baseline,10729708
+1,2386,Engine Baseline,14823500
+1,6864,Engine Baseline,28584000
+1,8758,Engine Baseline,26335542
+1,6049,Engine Baseline,31987166
+1,5220,Engine Baseline,35302875
+1,2056,Engine Baseline,23412625
+1,8445,Engine Baseline,34413084
+1,884,Engine Baseline,8316875
+1,7481,Engine Baseline,21764459
+1,6428,Engine Baseline,23151333
+1,950,Font Off,492625
+1,8313,Font Off,1084917
+1,3517,Font Off,1973750
+1,614,Font Off,690167
+1,1408,Font Off,579083
+1,7104,Font Off,1038625
+1,6851,Font Off,1051209
+1,1144,Font Off,555666
+1,3943,Font Off,686166
+1,1486,Font Off,577584
+1,6955,Font Off,1013167
+1,968,Font Off,606292
+1,2028,Font Off,843000
+1,3657,Font Off,961958
+1,1013,Font Off,783541
+1,6499,Font Off,1035917
+1,812,Font Off,1079334
+1,3622,Font Off,925250
+1,763,Font Off,755042
+1,2181,Font Off,947792
+1,4744,Font Off,945333
+1,6867,Font Off,957625
+1,2363,Font Off,768375
+1,8858,Font Off,717666
+1,1929,Font Off,67291
+1,5054,Font Off,1046916
+1,2961,Font Off,526709
+1,1688,Font Off,561417
+1,3078,Font Off,630458
+1,6101,Font Off,941625
+1,1596,Font Off,667500
+1,8974,Font Off,918500
+1,1028,Font Off,924625
+1,976,Font Off,653708
+1,3374,Font Off,970333
+1,8133,Font Off,726458
+1,8711,Font Off,651542
+1,7005,Font Off,931542
+1,5146,Font Off,1005833
+1,7628,Font Off,1263375
+1,7424,Font Off,674167
+1,5924,Font Off,1219083
+1,4911,Font Off,1343375
+1,4070,Font Off,1128167
+1,2945,Font Off,554625
+1,3999,Font Off,980209
+1,1341,Font Off,691917
+1,4919,Font Off,757667
+1,8604,Font Off,1205125
+1,8111,Font Off,733667
+1,5627,Font Off,1382833
+1,7353,Font Off,982708
+1,4717,Font Off,1273167
+1,1199,Font Off,781875
+1,1934,Font Off,224667
+1,8387,Font Off,750875
+1,6850,Font Off,852625
+1,2702,Font Off,831833
+1,5604,Font Off,1368375
+1,2490,Font Off,883209
+1,8011,Font Off,921792
+1,6909,Font Off,882708
+1,642,Font Off,642500
+1,1271,Font Off,734208
+1,5140,Font Off,856625
+1,5572,Font Off,973292
+1,5737,Font Off,855584
+1,8137,Font Off,863000
+1,7474,Font Off,713042
+1,1126,Font Off,701458
+1,1533,Font Off,631916
+1,4422,Font Off,876125
+1,7767,Font Off,784875
+1,1064,Font Off,322167
+1,994,Font Off,503750
+1,5072,Font Off,806667
+1,7301,Font Off,1160042
+1,4662,Font Off,1052542
+1,6320,Font Off,946333
+1,5685,Font Off,1536250
+1,369,Font Off,741583
+1,7564,Font Off,1291125
+1,5823,Font Off,1435958
+1,2753,Font Off,1026666
+1,1918,Font Off,182750
+1,8088,Font Off,499541
+1,965,Font Off,715208
+1,3575,Font Off,1222625
+1,4709,Font Off,1145458
+1,2119,Font Off,736833
+1,4056,Font Off,853667
+1,6519,Font Off,1161041
+1,6405,Font Off,1138709
+1,8134,Font Off,783208
+1,1320,Font Off,624625
+1,2725,Font Off,977416
+1,7359,Font Off,890583
+1,6580,Font Off,1219417
+1,4552,Font Off,1037583
+1,2243,Font Off,769625
+1,7053,Font Off,655375
+1,4561,Font Off,1084250
+1,6804,Font Off,726542
+1,5878,Font Off,958000
+1,6233,Font Off,309625
+1,3780,Font Off,942041
+1,2472,Font Off,1223833
+1,1359,Font Off,714916
+1,2887,Font Off,826459
+1,2478,Font Off,787250
+1,3800,Font Off,1065209
+1,3822,Font Off,859500
+1,197,Font Off,757791
+1,7945,Font Off,1150542
+1,2987,Font Off,1320167
+1,4304,Font Off,840667
+1,4619,Font Off,1109750
+1,67,Font Off,540375
+1,2386,Font Off,713166
+1,6864,Font Off,1428125
+1,8758,Font Off,1068042
+1,6049,Font Off,1609250
+1,5220,Font Off,1486000
+1,2056,Font Off,971667
+1,8445,Font Off,1386750
+1,884,Font Off,433375
+1,7481,Font Off,1099416
+1,6428,Font Off,989875
+1,950,Font Default,4991084
+1,8313,Font Default,11184625
+1,3517,Font Default,18269958
+1,614,Font Default,6930083
+1,1408,Font Default,5849625
+1,7104,Font Default,11463625
+1,6851,Font Default,11688167
+1,1144,Font Default,5382084
+1,3943,Font Default,7377625
+1,1486,Font Default,5339500
+1,6955,Font Default,10870250
+1,968,Font Default,5955666
+1,2028,Font Default,9304125
+1,3657,Font Default,9171500
+1,1013,Font Default,7505250
+1,6499,Font Default,9716917
+1,812,Font Default,9032792
+1,3622,Font Default,9557209
+1,763,Font Default,6543833
+1,2181,Font Default,8905916
+1,4744,Font Default,9694541
+1,6867,Font Default,9424917
+1,2363,Font Default,9938833
+1,8858,Font Default,6641166
+1,1929,Font Default,515084
+1,5054,Font Default,10131792
+1,2961,Font Default,5956542
+1,1688,Font Default,5742584
+1,3078,Font Default,6985667
+1,6101,Font Default,10229750
+1,1596,Font Default,6819750
+1,8974,Font Default,9136208
+1,1028,Font Default,7841042
+1,976,Font Default,6520917
+1,3374,Font Default,10564208
+1,8133,Font Default,7734333
+1,8711,Font Default,6604500
+1,7005,Font Default,9803416
+1,5146,Font Default,9541583
+1,7628,Font Default,11987625
+1,7424,Font Default,6373375
+1,5924,Font Default,10814958
+1,4911,Font Default,12626875
+1,4070,Font Default,12298167
+1,2945,Font Default,6407042
+1,3999,Font Default,10048333
+1,1341,Font Default,6990834
+1,4919,Font Default,7572958
+1,8604,Font Default,11122166
+1,8111,Font Default,7633459
+1,5627,Font Default,13064667
+1,7353,Font Default,9958833
+1,4717,Font Default,12040625
+1,1199,Font Default,7468125
+1,1934,Font Default,1758166
+1,8387,Font Default,7895000
+1,6850,Font Default,8908750
+1,2702,Font Default,8450209
+1,5604,Font Default,13625708
+1,2490,Font Default,7965250
+1,8011,Font Default,8677333
+1,6909,Font Default,9333667
+1,642,Font Default,6642042
+1,1271,Font Default,7264750
+1,5140,Font Default,8701334
+1,5572,Font Default,10602125
+1,5737,Font Default,9309291
+1,8137,Font Default,9176459
+1,7474,Font Default,6420125
+1,1126,Font Default,5748583
+1,1533,Font Default,6582959
+1,4422,Font Default,8564792
+1,7767,Font Default,8302208
+1,1064,Font Default,3780667
+1,994,Font Default,5080542
+1,5072,Font Default,8421416
+1,7301,Font Default,11595708
+1,4662,Font Default,9646875
+1,6320,Font Default,9290667
+1,5685,Font Default,13670750
+1,369,Font Default,7287584
+1,7564,Font Default,12274000
+1,5823,Font Default,14381792
+1,2753,Font Default,10816125
+1,1918,Font Default,1759625
+1,8088,Font Default,4741917
+1,965,Font Default,7811167
+1,3575,Font Default,11768833
+1,4709,Font Default,11064750
+1,2119,Font Default,8511083
+1,4056,Font Default,8967083
+1,6519,Font Default,11553875
+1,6405,Font Default,11622166
+1,8134,Font Default,8514959
+1,1320,Font Default,6144500
+1,2725,Font Default,10091166
+1,7359,Font Default,9733000
+1,6580,Font Default,10119917
+1,4552,Font Default,9797625
+1,2243,Font Default,9149375
+1,7053,Font Default,6726625
+1,4561,Font Default,10469708
+1,6804,Font Default,7849291
+1,5878,Font Default,9208542
+1,6233,Font Default,2732042
+1,3780,Font Default,8663125
+1,2472,Font Default,10887500
+1,1359,Font Default,7086750
+1,2887,Font Default,9669292
+1,2478,Font Default,7381167
+1,3800,Font Default,12421125
+1,3822,Font Default,7793291
+1,197,Font Default,7122583
+1,7945,Font Default,11995875
+1,2987,Font Default,13457625
+1,4304,Font Default,8504833
+1,4619,Font Default,10097917
+1,67,Font Default,5625250
+1,2386,Font Default,7366750
+1,6864,Font Default,13131792
+1,8758,Font Default,11367542
+1,6049,Font Default,15589333
+1,5220,Font Default,14807625
+1,2056,Font Default,10151500
+1,8445,Font Default,12997625
+1,884,Font Default,4354833
+1,7481,Font Default,11013416
+1,6428,Font Default,9363625
+1,950,Font Quality,1910709
+1,8313,Font Quality,4295167
+1,3517,Font Quality,6782416
+1,614,Font Quality,2723334
+1,1408,Font Quality,2340833
+1,7104,Font Quality,3945333
+1,6851,Font Quality,3995917
+1,1144,Font Quality,2020042
+1,3943,Font Quality,2710375
+1,1486,Font Quality,2219125
+1,6955,Font Quality,3747542
+1,968,Font Quality,2233125
+1,2028,Font Quality,3268833
+1,3657,Font Quality,3466291
+1,1013,Font Quality,3042041
+1,6499,Font Quality,3957541
+1,812,Font Quality,3963500
+1,3622,Font Quality,3492834
+1,763,Font Quality,2753416
+1,2181,Font Quality,3534000
+1,4744,Font Quality,3487541
+1,6867,Font Quality,3549250
+1,2363,Font Quality,2901959
+1,8858,Font Quality,2663625
+1,1929,Font Quality,247041
+1,5054,Font Quality,3906416
+1,2961,Font Quality,2015209
+1,1688,Font Quality,2051834
+1,3078,Font Quality,2446625
+1,6101,Font Quality,3560917
+1,1596,Font Quality,2422834
+1,8974,Font Quality,3441333
+1,1028,Font Quality,3285334
+1,976,Font Quality,2451333
+1,3374,Font Quality,3397250
+1,8133,Font Quality,2656417
+1,8711,Font Quality,2377583
+1,7005,Font Quality,3527792
+1,5146,Font Quality,3744958
+1,7628,Font Quality,4804750
+1,7424,Font Quality,2548750
+1,5924,Font Quality,4050833
+1,4911,Font Quality,4950958
+1,4070,Font Quality,4214709
+1,2945,Font Quality,2144375
+1,3999,Font Quality,3760625
+1,1341,Font Quality,2756000
+1,4919,Font Quality,2926000
+1,8604,Font Quality,4564791
+1,8111,Font Quality,2774084
+1,5627,Font Quality,5186292
+1,7353,Font Quality,3539917
+1,4717,Font Quality,4707875
+1,1199,Font Quality,2959500
+1,1934,Font Quality,827666
+1,8387,Font Quality,2866625
+1,6850,Font Quality,3236958
+1,2702,Font Quality,3121250
+1,5604,Font Quality,5068500
+1,2490,Font Quality,3027750
+1,8011,Font Quality,3203708
+1,6909,Font Quality,3588166
+1,642,Font Quality,2437291
+1,1271,Font Quality,2806292
+1,5140,Font Quality,3188791
+1,5572,Font Quality,3833292
+1,5737,Font Quality,3326458
+1,8137,Font Quality,3391459
+1,7474,Font Quality,2506958
+1,1126,Font Quality,2628833
+1,1533,Font Quality,2483292
+1,4422,Font Quality,3298541
+1,7767,Font Quality,3079417
+1,1064,Font Quality,1222667
+1,994,Font Quality,1862791
+1,5072,Font Quality,2975167
+1,7301,Font Quality,4351625
+1,4662,Font Quality,4023875
+1,6320,Font Quality,3538416
+1,5685,Font Quality,5580292
+1,369,Font Quality,2947417
+1,7564,Font Quality,4825583
+1,5823,Font Quality,5619375
+1,2753,Font Quality,3932667
+1,1918,Font Quality,725833
+1,8088,Font Quality,1898125
+1,965,Font Quality,2752292
+1,3575,Font Quality,4584375
+1,4709,Font Quality,4361959
+1,2119,Font Quality,2878542
+1,4056,Font Quality,3254500
+1,6519,Font Quality,4406250
+1,6405,Font Quality,4287958
+1,8134,Font Quality,2933584
+1,1320,Font Quality,2274625
+1,2725,Font Quality,3655708
+1,7359,Font Quality,3503875
+1,6580,Font Quality,4177959
+1,4552,Font Quality,3813542
+1,2243,Font Quality,2801791
+1,7053,Font Quality,2550584
+1,4561,Font Quality,4067042
+1,6804,Font Quality,2774250
+1,5878,Font Quality,3746750
+1,6233,Font Quality,1122250
+1,3780,Font Quality,3591042
+1,2472,Font Quality,4629334
+1,1359,Font Quality,2707833
+1,2887,Font Quality,3148208
+1,2478,Font Quality,2915625
+1,3800,Font Quality,3830541
+1,3822,Font Quality,3258959
+1,197,Font Quality,2844459
+1,7945,Font Quality,4383333
+1,2987,Font Quality,5112209
+1,4304,Font Quality,3135875
+1,4619,Font Quality,4009375
+1,67,Font Quality,2021167
+1,2386,Font Quality,2675917
+1,6864,Font Quality,5145041
+1,8758,Font Quality,4301917
+1,6049,Font Quality,6147833
+1,5220,Font Quality,5563417
+1,2056,Font Quality,3863291
+1,8445,Font Quality,5258250
+1,884,Font Quality,1711792
+1,7481,Font Quality,4221083
+1,6428,Font Quality,3664250
+1,950,Font All,6246875
+1,8313,Font All,13893334
+1,3517,Font All,22343166
+1,614,Font All,8831334
+1,1408,Font All,7371541
+1,7104,Font All,13821291
+1,6851,Font All,14256542
+1,1144,Font All,6476167
+1,3943,Font All,9177625
+1,1486,Font All,6501208
+1,6955,Font All,12926708
+1,968,Font All,7484334
+1,2028,Font All,10993500
+1,3657,Font All,11044083
+1,1013,Font All,9237625
+1,6499,Font All,12218875
+1,812,Font All,11202666
+1,3622,Font All,11478834
+1,763,Font All,8049791
+1,2181,Font All,11021500
+1,4744,Font All,11749750
+1,6867,Font All,11588500
+1,2363,Font All,11305084
+1,8858,Font All,8396334
+1,1929,Font All,637375
+1,5054,Font All,12552333
+1,2961,Font All,7337875
+1,1688,Font All,6842500
+1,3078,Font All,8413667
+1,6101,Font All,12240542
+1,1596,Font All,8533542
+1,8974,Font All,11225417
+1,1028,Font All,9812000
+1,976,Font All,7933084
+1,3374,Font All,12853208
+1,8133,Font All,9455375
+1,8711,Font All,7941459
+1,7005,Font All,12163750
+1,5146,Font All,11776083
+1,7628,Font All,15108459
+1,7424,Font All,7774166
+1,5924,Font All,13607708
+1,4911,Font All,15745042
+1,4070,Font All,15048792
+1,2945,Font All,7543042
+1,3999,Font All,12101167
+1,1341,Font All,8293833
+1,4919,Font All,9371917
+1,8604,Font All,14212500
+1,8111,Font All,9139500
+1,5627,Font All,16660042
+1,7353,Font All,12348042
+1,4717,Font All,15015250
+1,1199,Font All,9445875
+1,1934,Font All,2317583
+1,8387,Font All,9597250
+1,6850,Font All,10961000
+1,2702,Font All,10725000
+1,5604,Font All,17098667
+1,2490,Font All,9816834
+1,8011,Font All,10613625
+1,6909,Font All,11300166
+1,642,Font All,8037417
+1,1271,Font All,8993375
+1,5140,Font All,10543375
+1,5572,Font All,12667666
+1,5737,Font All,11121500
+1,8137,Font All,11215875
+1,7474,Font All,7857583
+1,1126,Font All,7167584
+1,1533,Font All,8307500
+1,4422,Font All,10388459
+1,7767,Font All,10224791
+1,1064,Font All,4599958
+1,994,Font All,6310375
+1,5072,Font All,10237958
+1,7301,Font All,14282334
+1,4662,Font All,11838208
+1,6320,Font All,11353875
+1,5685,Font All,16891917
+1,369,Font All,9135958
+1,7564,Font All,15179542
+1,5823,Font All,17459667
+1,2753,Font All,12925375
+1,1918,Font All,2129833
+1,8088,Font All,5852916
+1,965,Font All,9494875
+1,3575,Font All,14398791
+1,4709,Font All,13543791
+1,2119,Font All,10297250
+1,4056,Font All,10967583
+1,6519,Font All,14093209
+1,6405,Font All,14134792
+1,8134,Font All,10437417
+1,1320,Font All,7408333
+1,2725,Font All,12232500
+1,7359,Font All,11610541
+1,6580,Font All,12673875
+1,4552,Font All,12135875
+1,2243,Font All,10574167
+1,7053,Font All,8048083
+1,4561,Font All,13107625
+1,6804,Font All,9433792
+1,5878,Font All,11378417
+1,6233,Font All,3395709
+1,3780,Font All,10926584
+1,2472,Font All,14217417
+1,1359,Font All,8643250
+1,2887,Font All,11450583
+1,2478,Font All,9149125
+1,3800,Font All,14851250
+1,3822,Font All,9853916
+1,197,Font All,8880708
+1,7945,Font All,14787042
+1,2987,Font All,16507084
+1,4304,Font All,10131083
+1,4619,Font All,12360250
+1,67,Font All,7261792
+1,2386,Font All,8728166
+1,6864,Font All,15929958
+1,8758,Font All,13740209
+1,6049,Font All,19290084
+1,5220,Font All,18030917
+1,2056,Font All,12170708
+1,8445,Font All,16099750
+1,884,Font All,5367125
+1,7481,Font All,13681375
+1,6428,Font All,11866000
+1,950,Default + extraction,5351333
+1,8313,Default + extraction,12148083
+1,3517,Default + extraction,19801125
+1,614,Default + extraction,7789959
+1,1408,Default + extraction,6643042
+1,7104,Default + extraction,12354083
+1,6851,Default + extraction,12845958
+1,1144,Default + extraction,5941834
+1,3943,Default + extraction,8296541
+1,1486,Default + extraction,5722500
+1,6955,Default + extraction,11595667
+1,968,Default + extraction,6593667
+1,2028,Default + extraction,10161667
+1,3657,Default + extraction,9861625
+1,1013,Default + extraction,8051541
+1,6499,Default + extraction,10846708
+1,812,Default + extraction,9781916
+1,3622,Default + extraction,10399584
+1,763,Default + extraction,7277709
+1,2181,Default + extraction,9809125
+1,4744,Default + extraction,10534208
+1,6867,Default + extraction,10444041
+1,2363,Default + extraction,10643958
+1,8858,Default + extraction,7236292
+1,1929,Default + extraction,562667
+1,5054,Default + extraction,11488917
+1,2961,Default + extraction,6376542
+1,1688,Default + extraction,6236833
+1,3078,Default + extraction,7512416
+1,6101,Default + extraction,11030666
+1,1596,Default + extraction,7613291
+1,8974,Default + extraction,10230041
+1,1028,Default + extraction,8599792
+1,976,Default + extraction,7357500
+1,3374,Default + extraction,11400375
+1,8133,Default + extraction,8734459
+1,8711,Default + extraction,7046292
+1,7005,Default + extraction,10752333
+1,5146,Default + extraction,9986208
+1,7628,Default + extraction,13510750
+1,7424,Default + extraction,6891959
+1,5924,Default + extraction,11842458
+1,4911,Default + extraction,13735458
+1,4070,Default + extraction,13703042
+1,2945,Default + extraction,7331125
+1,3999,Default + extraction,11040708
+1,1341,Default + extraction,7454000
+1,4919,Default + extraction,8293750
+1,8604,Default + extraction,12245833
+1,8111,Default + extraction,8437792
+1,5627,Default + extraction,14758292
+1,7353,Default + extraction,10647625
+1,4717,Default + extraction,13236541
+1,1199,Default + extraction,8478458
+1,1934,Default + extraction,2067166
+1,8387,Default + extraction,8651709
+1,6850,Default + extraction,10070917
+1,2702,Default + extraction,9543792
+1,5604,Default + extraction,15195292
+1,2490,Default + extraction,9083417
+1,8011,Default + extraction,9607292
+1,6909,Default + extraction,10317708
+1,642,Default + extraction,7303917
+1,1271,Default + extraction,7974583
+1,5140,Default + extraction,9477708
+1,5572,Default + extraction,11382625
+1,5737,Default + extraction,9970708
+1,8137,Default + extraction,9900167
+1,7474,Default + extraction,7098166
+1,1126,Default + extraction,6027042
+1,1533,Default + extraction,7143458
+1,4422,Default + extraction,9435500
+1,7767,Default + extraction,8644083
+1,1064,Default + extraction,4034083
+1,994,Default + extraction,5504125
+1,5072,Default + extraction,9363209
+1,7301,Default + extraction,12692875
+1,4662,Default + extraction,10650875
+1,6320,Default + extraction,10595083
+1,5685,Default + extraction,14923500
+1,369,Default + extraction,7874250
+1,7564,Default + extraction,12940083
+1,5823,Default + extraction,15664875
+1,2753,Default + extraction,11572167
+1,1918,Default + extraction,2061416
+1,8088,Default + extraction,5145500
+1,965,Default + extraction,8721958
+1,3575,Default + extraction,12956583
+1,4709,Default + extraction,11965542
+1,2119,Default + extraction,9272875
+1,4056,Default + extraction,9707333
+1,6519,Default + extraction,12692583
+1,6405,Default + extraction,12817834
+1,8134,Default + extraction,9259667
+1,1320,Default + extraction,6891542
+1,2725,Default + extraction,10730959
+1,7359,Default + extraction,10654167
+1,6580,Default + extraction,11327000
+1,4552,Default + extraction,11035417
+1,2243,Default + extraction,9806292
+1,7053,Default + extraction,7120209
+1,4561,Default + extraction,11572291
+1,6804,Default + extraction,8529750
+1,5878,Default + extraction,10278125
+1,6233,Default + extraction,3012833
+1,3780,Default + extraction,9681542
+1,2472,Default + extraction,12429916
+1,1359,Default + extraction,7824000
+1,2887,Default + extraction,10359000
+1,2478,Default + extraction,8096375
+1,3800,Default + extraction,13599042
+1,3822,Default + extraction,8617625
+1,197,Default + extraction,7875500
+1,7945,Default + extraction,13023625
+1,2987,Default + extraction,14615000
+1,4304,Default + extraction,9086709
+1,4619,Default + extraction,11027709
+1,67,Default + extraction,6417459
+1,2386,Default + extraction,8094959
+1,6864,Default + extraction,14376459
+1,8758,Default + extraction,12382666
+1,6049,Default + extraction,17273208
+1,5220,Default + extraction,16320000
+1,2056,Default + extraction,10824917
+1,8445,Default + extraction,14127625
+1,884,Default + extraction,4839500
+1,7481,Default + extraction,12121875
+1,6428,Default + extraction,10335042
+1,950,Quality + extraction,2520791
+1,8313,Quality + extraction,5350542
+1,3517,Quality + extraction,8564958
+1,614,Quality + extraction,3429833
+1,1408,Quality + extraction,2832041
+1,7104,Quality + extraction,4911666
+1,6851,Quality + extraction,5101458
+1,1144,Quality + extraction,2810875
+1,3943,Quality + extraction,3334000
+1,1486,Quality + extraction,2728958
+1,6955,Quality + extraction,4644667
+1,968,Quality + extraction,2836042
+1,2028,Quality + extraction,3861875
+1,3657,Quality + extraction,4503000
+1,1013,Quality + extraction,3795584
+1,6499,Quality + extraction,4942458
+1,812,Quality + extraction,4938583
+1,3622,Quality + extraction,4207958
+1,763,Quality + extraction,3549291
+1,2181,Quality + extraction,4253292
+1,4744,Quality + extraction,4613916
+1,6867,Quality + extraction,4401834
+1,2363,Quality + extraction,3681792
+1,8858,Quality + extraction,3412542
+1,1929,Quality + extraction,317708
+1,5054,Quality + extraction,4773250
+1,2961,Quality + extraction,2388917
+1,1688,Quality + extraction,2539083
+1,3078,Quality + extraction,3012292
+1,6101,Quality + extraction,4406583
+1,1596,Quality + extraction,3086042
+1,8974,Quality + extraction,4142541
+1,1028,Quality + extraction,4245334
+1,976,Quality + extraction,3094542
+1,3374,Quality + extraction,4511125
+1,8133,Quality + extraction,3310000
+1,8711,Quality + extraction,2981250
+1,7005,Quality + extraction,4385500
+1,5146,Quality + extraction,4750458
+1,7628,Quality + extraction,5869333
+1,7424,Quality + extraction,3061417
+1,5924,Quality + extraction,5004375
+1,4911,Quality + extraction,6303958
+1,4070,Quality + extraction,5297541
+1,2945,Quality + extraction,2652083
+1,3999,Quality + extraction,4649875
+1,1341,Quality + extraction,3095791
+1,4919,Quality + extraction,3549583
+1,8604,Quality + extraction,5659917
+1,8111,Quality + extraction,3455708
+1,5627,Quality + extraction,6539084
+1,7353,Quality + extraction,4639291
+1,4717,Quality + extraction,5873541
+1,1199,Quality + extraction,3748542
+1,1934,Quality + extraction,1062416
+1,8387,Quality + extraction,3590208
+1,6850,Quality + extraction,4051292
+1,2702,Quality + extraction,3921167
+1,5604,Quality + extraction,6294000
+1,2490,Quality + extraction,3783625
+1,8011,Quality + extraction,3907458
+1,6909,Quality + extraction,4481166
+1,642,Quality + extraction,3129666
+1,1271,Quality + extraction,3567792
+1,5140,Quality + extraction,4107209
+1,5572,Quality + extraction,4821792
+1,5737,Quality + extraction,4081834
+1,8137,Quality + extraction,4272708
+1,7474,Quality + extraction,3169750
+1,1126,Quality + extraction,3095958
+1,1533,Quality + extraction,3227625
+1,4422,Quality + extraction,4102625
+1,7767,Quality + extraction,3821542
+1,1064,Quality + extraction,1540708
+1,994,Quality + extraction,2507625
+1,5072,Quality + extraction,3649542
+1,7301,Quality + extraction,5444000
+1,4662,Quality + extraction,5016458
+1,6320,Quality + extraction,4487917
+1,5685,Quality + extraction,6972417
+1,369,Quality + extraction,3702292
+1,7564,Quality + extraction,6016458
+1,5823,Quality + extraction,7091417
+1,2753,Quality + extraction,4907250
+1,1918,Quality + extraction,903292
+1,8088,Quality + extraction,2354833
+1,965,Quality + extraction,3488750
+1,3575,Quality + extraction,5591375
+1,4709,Quality + extraction,5469166
+1,2119,Quality + extraction,3609375
+1,4056,Quality + extraction,4182625
+1,6519,Quality + extraction,5401333
+1,6405,Quality + extraction,5379834
+1,8134,Quality + extraction,3957709
+1,1320,Quality + extraction,2909792
+1,2725,Quality + extraction,4692250
+1,7359,Quality + extraction,4334333
+1,6580,Quality + extraction,5235083
+1,4552,Quality + extraction,4709875
+1,2243,Quality + extraction,3561917
+1,7053,Quality + extraction,3208542
+1,4561,Quality + extraction,5314916
+1,6804,Quality + extraction,3515875
+1,5878,Quality + extraction,4567917
+1,6233,Quality + extraction,1399792
+1,3780,Quality + extraction,4440792
+1,2472,Quality + extraction,5554292
+1,1359,Quality + extraction,3280084
+1,2887,Quality + extraction,3869500
+1,2478,Quality + extraction,3795833
+1,3800,Quality + extraction,5037584
+1,3822,Quality + extraction,3909834
+1,197,Quality + extraction,3546709
+1,7945,Quality + extraction,5520833
+1,2987,Quality + extraction,6254125
+1,4304,Quality + extraction,3701000
+1,4619,Quality + extraction,5059333
+1,67,Quality + extraction,2721875
+1,2386,Quality + extraction,3423084
+1,6864,Quality + extraction,6410833
+1,8758,Quality + extraction,5389167
+1,6049,Quality + extraction,7724625
+1,5220,Quality + extraction,7033375
+1,2056,Quality + extraction,4904875
+1,8445,Quality + extraction,6592291
+1,884,Quality + extraction,2112541
+1,7481,Quality + extraction,5366667
+1,6428,Quality + extraction,4802375
+1,950,All + extraction,6677584
+1,8313,All + extraction,14637041
+1,3517,All + extraction,23889208
+1,614,All + extraction,9319000
+1,1408,All + extraction,8075292
+1,7104,All + extraction,14809292
+1,6851,All + extraction,14895458
+1,1144,All + extraction,7109625
+1,3943,All + extraction,9778334
+1,1486,All + extraction,7157875
+1,6955,All + extraction,14346667
+1,968,All + extraction,8252291
+1,2028,All + extraction,12284875
+1,3657,All + extraction,12101792
+1,1013,All + extraction,10087042
+1,6499,All + extraction,13355334
+1,812,All + extraction,11944208
+1,3622,All + extraction,12470750
+1,763,All + extraction,8969292
+1,2181,All + extraction,11767125
+1,4744,All + extraction,12327834
+1,6867,All + extraction,12467333
+1,2363,All + extraction,12087833
+1,8858,All + extraction,8886542
+1,1929,All + extraction,729042
+1,5054,All + extraction,13549000
+1,2961,All + extraction,7725917
+1,1688,All + extraction,7465917
+1,3078,All + extraction,9160417
+1,6101,All + extraction,13107250
+1,1596,All + extraction,8990375
+1,8974,All + extraction,12125708
+1,1028,All + extraction,10669709
+1,976,All + extraction,8734750
+1,3374,All + extraction,13758291
+1,8133,All + extraction,10027792
+1,8711,All + extraction,8704125
+1,7005,All + extraction,12660167
+1,5146,All + extraction,12545958
+1,7628,All + extraction,16392292
+1,7424,All + extraction,8661417
+1,5924,All + extraction,14742417
+1,4911,All + extraction,17449208
+1,4070,All + extraction,15924625
+1,2945,All + extraction,8405208
+1,3999,All + extraction,13130542
+1,1341,All + extraction,9087917
+1,4919,All + extraction,9863792
+1,8604,All + extraction,15289959
+1,8111,All + extraction,10078750
+1,5627,All + extraction,17874500
+1,7353,All + extraction,12898000
+1,4717,All + extraction,16350500
+1,1199,All + extraction,10389834
+1,1934,All + extraction,2674417
+1,8387,All + extraction,10339708
+1,6850,All + extraction,11742583
+1,2702,All + extraction,11377125
+1,5604,All + extraction,18612209
+1,2490,All + extraction,12534709
+1,8011,All + extraction,12656250
+1,6909,All + extraction,12942417
+1,642,All + extraction,9459459
+1,1271,All + extraction,10242833
+1,5140,All + extraction,11501291
+1,5572,All + extraction,13791334
+1,5737,All + extraction,11999458
+1,8137,All + extraction,12378167
+1,7474,All + extraction,8616584
+1,1126,All + extraction,7925500
+1,1533,All + extraction,8996500
+1,4422,All + extraction,11193375
+1,7767,All + extraction,10728500
+1,1064,All + extraction,4815709
+1,994,All + extraction,6636791
+1,5072,All + extraction,10981667
+1,7301,All + extraction,15534917
+1,4662,All + extraction,13188084
+1,6320,All + extraction,12681833
+1,5685,All + extraction,19320625
+1,369,All + extraction,9851292
+1,7564,All + extraction,16150000
+1,5823,All + extraction,18926250
+1,2753,All + extraction,13860833
+1,1918,All + extraction,2350458
+1,8088,All + extraction,6659083
+1,965,All + extraction,10135792
+1,3575,All + extraction,15620125
+1,4709,All + extraction,14929208
+1,2119,All + extraction,10961084
+1,4056,All + extraction,11632041
+1,6519,All + extraction,15562458
+1,6405,All + extraction,15272000
+1,8134,All + extraction,11049917
+1,1320,All + extraction,8001542
+1,2725,All + extraction,13078667
+1,7359,All + extraction,12909500
+1,6580,All + extraction,13696875
+1,4552,All + extraction,13198959
+1,2243,All + extraction,11283500
+1,7053,All + extraction,8772083
+1,4561,All + extraction,14168667
+1,6804,All + extraction,10203083
+1,5878,All + extraction,12383833
+1,6233,All + extraction,3701667
+1,3780,All + extraction,11714375
+1,2472,All + extraction,15159625
+1,1359,All + extraction,9432458
+1,2887,All + extraction,12441208
+1,2478,All + extraction,10005125
+1,3800,All + extraction,16037959
+1,3822,All + extraction,10518125
+1,197,All + extraction,9574083
+1,7945,All + extraction,15870166
+1,2987,All + extraction,17885291
+1,4304,All + extraction,11094333
+1,4619,All + extraction,13526667
+1,67,All + extraction,7497083
+1,2386,All + extraction,9485500
+1,6864,All + extraction,17180625
+1,8758,All + extraction,15227250
+1,6049,All + extraction,20788959
+1,5220,All + extraction,19613250
+1,2056,All + extraction,13267541
+1,8445,All + extraction,17659542
+1,884,All + extraction,5782791
+1,7481,All + extraction,14615500
+1,6428,All + extraction,12704042
+2,950,All + extraction,6762000
+2,8313,All + extraction,15016791
+2,3517,All + extraction,23871708
+2,614,All + extraction,9392958
+2,1408,All + extraction,7801083
+2,7104,All + extraction,14826458
+2,6851,All + extraction,15257125
+2,1144,All + extraction,7143250
+2,3943,All + extraction,9815375
+2,1486,All + extraction,6978583
+2,6955,All + extraction,14333542
+2,968,All + extraction,8035625
+2,2028,All + extraction,11835666
+2,3657,All + extraction,11983500
+2,1013,All + extraction,10132458
+2,6499,All + extraction,12851541
+2,812,All + extraction,11969750
+2,3622,All + extraction,12222792
+2,763,All + extraction,8847833
+2,2181,All + extraction,11864750
+2,4744,All + extraction,12449542
+2,6867,All + extraction,12566583
+2,2363,All + extraction,12139459
+2,8858,All + extraction,9061625
+2,1929,All + extraction,756708
+2,5054,All + extraction,13807875
+2,2961,All + extraction,7900667
+2,1688,All + extraction,7603708
+2,3078,All + extraction,9196500
+2,6101,All + extraction,12922083
+2,1596,All + extraction,9122000
+2,8974,All + extraction,12169208
+2,1028,All + extraction,10699542
+2,976,All + extraction,8996666
+2,3374,All + extraction,13651500
+2,8133,All + extraction,10140000
+2,8711,All + extraction,8708458
+2,7005,All + extraction,12750833
+2,5146,All + extraction,12487750
+2,7628,All + extraction,16423917
+2,7424,All + extraction,8745958
+2,5924,All + extraction,14273333
+2,4911,All + extraction,17155917
+2,4070,All + extraction,16041833
+2,2945,All + extraction,8325292
+2,3999,All + extraction,13079916
+2,1341,All + extraction,8968834
+2,4919,All + extraction,9935375
+2,8604,All + extraction,15021167
+2,8111,All + extraction,10014208
+2,5627,All + extraction,17697958
+2,7353,All + extraction,13037625
+2,4717,All + extraction,16354333
+2,1199,All + extraction,10326208
+2,1934,All + extraction,2475000
+2,8387,All + extraction,10348416
+2,6850,All + extraction,11787875
+2,2702,All + extraction,11366375
+2,5604,All + extraction,18085167
+2,2490,All + extraction,10702625
+2,8011,All + extraction,11346625
+2,6909,All + extraction,12122583
+2,642,All + extraction,8954708
+2,1271,All + extraction,9545334
+2,5140,All + extraction,11529834
+2,5572,All + extraction,14076750
+2,5737,All + extraction,12100500
+2,8137,All + extraction,11958250
+2,7474,All + extraction,8450833
+2,1126,All + extraction,7679208
+2,1533,All + extraction,9015791
+2,4422,All + extraction,11235291
+2,7767,All + extraction,10970708
+2,1064,All + extraction,4864791
+2,994,All + extraction,6910875
+2,5072,All + extraction,11145667
+2,7301,All + extraction,15571083
+2,4662,All + extraction,13191000
+2,6320,All + extraction,12363667
+2,5685,All + extraction,18353500
+2,369,All + extraction,9821917
+2,7564,All + extraction,16304542
+2,5823,All + extraction,19272041
+2,2753,All + extraction,14085792
+2,1918,All + extraction,2424833
+2,8088,All + extraction,6376958
+2,965,All + extraction,10263417
+2,3575,All + extraction,15614416
+2,4709,All + extraction,14603041
+2,2119,All + extraction,10921416
+2,4056,All + extraction,11735291
+2,6519,All + extraction,15358625
+2,6405,All + extraction,15308167
+2,8134,All + extraction,11339625
+2,1320,All + extraction,8101542
+2,2725,All + extraction,13378375
+2,7359,All + extraction,12655708
+2,6580,All + extraction,13911208
+2,4552,All + extraction,13132458
+2,2243,All + extraction,11383458
+2,7053,All + extraction,8714291
+2,4561,All + extraction,14124209
+2,6804,All + extraction,10304041
+2,5878,All + extraction,12279792
+2,6233,All + extraction,3961958
+2,3780,All + extraction,11837042
+2,2472,All + extraction,15130000
+2,1359,All + extraction,9290583
+2,2887,All + extraction,12367709
+2,2478,All + extraction,9851833
+2,3800,All + extraction,15789708
+2,3822,All + extraction,10810625
+2,197,All + extraction,9738333
+2,7945,All + extraction,16012125
+2,2987,All + extraction,17728167
+2,4304,All + extraction,11098625
+2,4619,All + extraction,13417375
+2,67,All + extraction,7616750
+2,2386,All + extraction,9673291
+2,6864,All + extraction,17431792
+2,8758,All + extraction,15491583
+2,6049,All + extraction,21040417
+2,5220,All + extraction,19713416
+2,2056,All + extraction,13397875
+2,8445,All + extraction,17613459
+2,884,All + extraction,5817167
+2,7481,All + extraction,14913125
+2,6428,All + extraction,12611292
+2,950,Quality + extraction,2486875
+2,8313,Quality + extraction,5616875
+2,3517,Quality + extraction,8560625
+2,614,Quality + extraction,3412166
+2,1408,Quality + extraction,2965875
+2,7104,Quality + extraction,4886250
+2,6851,Quality + extraction,5093708
+2,1144,Quality + extraction,2604958
+2,3943,Quality + extraction,3494458
+2,1486,Quality + extraction,2652500
+2,6955,Quality + extraction,4798834
+2,968,Quality + extraction,2831959
+2,2028,Quality + extraction,3969000
+2,3657,Quality + extraction,4531666
+2,1013,Quality + extraction,3708333
+2,6499,Quality + extraction,4929875
+2,812,Quality + extraction,5082042
+2,3622,Quality + extraction,4286542
+2,763,Quality + extraction,3608250
+2,2181,Quality + extraction,4312209
+2,4744,Quality + extraction,4612583
+2,6867,Quality + extraction,4575708
+2,2363,Quality + extraction,3568250
+2,8858,Quality + extraction,3297792
+2,1929,Quality + extraction,297667
+2,5054,Quality + extraction,4834875
+2,2961,Quality + extraction,2518500
+2,1688,Quality + extraction,2534875
+2,3078,Quality + extraction,2981916
+2,6101,Quality + extraction,4393333
+2,1596,Quality + extraction,3120084
+2,8974,Quality + extraction,4352041
+2,1028,Quality + extraction,4440375
+2,976,Quality + extraction,3178833
+2,3374,Quality + extraction,4563917
+2,8133,Quality + extraction,3560208
+2,8711,Quality + extraction,3104083
+2,7005,Quality + extraction,4408625
+2,5146,Quality + extraction,4709125
+2,7628,Quality + extraction,5991083
+2,7424,Quality + extraction,3356666
+2,5924,Quality + extraction,5018334
+2,4911,Quality + extraction,6259666
+2,4070,Quality + extraction,5270125
+2,2945,Quality + extraction,2768917
+2,3999,Quality + extraction,4570250
+2,1341,Quality + extraction,3328041
+2,4919,Quality + extraction,3630417
+2,8604,Quality + extraction,5829458
+2,8111,Quality + extraction,3521625
+2,5627,Quality + extraction,6630959
+2,7353,Quality + extraction,4733125
+2,4717,Quality + extraction,6069042
+2,1199,Quality + extraction,3828500
+2,1934,Quality + extraction,1085833
+2,8387,Quality + extraction,3654625
+2,6850,Quality + extraction,4211625
+2,2702,Quality + extraction,3822833
+2,5604,Quality + extraction,6261834
+2,2490,Quality + extraction,3727083
+2,8011,Quality + extraction,3887083
+2,6909,Quality + extraction,4461958
+2,642,Quality + extraction,3027209
+2,1271,Quality + extraction,3454708
+2,5140,Quality + extraction,4032083
+2,5572,Quality + extraction,4705875
+2,5737,Quality + extraction,4010334
+2,8137,Quality + extraction,4270792
+2,7474,Quality + extraction,3155000
+2,1126,Quality + extraction,3325542
+2,1533,Quality + extraction,3177792
+2,4422,Quality + extraction,4016167
+2,7767,Quality + extraction,3796625
+2,1064,Quality + extraction,1544416
+2,994,Quality + extraction,2374500
+2,5072,Quality + extraction,3777167
+2,7301,Quality + extraction,5369500
+2,4662,Quality + extraction,5033542
+2,6320,Quality + extraction,4551334
+2,5685,Quality + extraction,7057583
+2,369,Quality + extraction,3676042
+2,7564,Quality + extraction,6019166
+2,5823,Quality + extraction,6722958
+2,2753,Quality + extraction,4908333
+2,1918,Quality + extraction,893208
+2,8088,Quality + extraction,2366917
+2,965,Quality + extraction,3378667
+2,3575,Quality + extraction,5682500
+2,4709,Quality + extraction,5482041
+2,2119,Quality + extraction,3622500
+2,4056,Quality + extraction,4088250
+2,6519,Quality + extraction,5467417
+2,6405,Quality + extraction,5402375
+2,8134,Quality + extraction,3826334
+2,1320,Quality + extraction,2855334
+2,2725,Quality + extraction,4611042
+2,7359,Quality + extraction,4283250
+2,6580,Quality + extraction,5206792
+2,4552,Quality + extraction,5070417
+2,2243,Quality + extraction,3612500
+2,7053,Quality + extraction,3266333
+2,4561,Quality + extraction,5381500
+2,6804,Quality + extraction,3559166
+2,5878,Quality + extraction,4691250
+2,6233,Quality + extraction,1410458
+2,3780,Quality + extraction,4492584
+2,2472,Quality + extraction,5761292
+2,1359,Quality + extraction,3335542
+2,2887,Quality + extraction,3794833
+2,2478,Quality + extraction,3716833
+2,3800,Quality + extraction,5178708
+2,3822,Quality + extraction,3888792
+2,197,Quality + extraction,3546208
+2,7945,Quality + extraction,5439208
+2,2987,Quality + extraction,6297042
+2,4304,Quality + extraction,3809750
+2,4619,Quality + extraction,5192959
+2,67,Quality + extraction,2618750
+2,2386,Quality + extraction,3251667
+2,6864,Quality + extraction,6457458
+2,8758,Quality + extraction,5396834
+2,6049,Quality + extraction,7728541
+2,5220,Quality + extraction,6901792
+2,2056,Quality + extraction,4766500
+2,8445,Quality + extraction,6410041
+2,884,Quality + extraction,2078084
+2,7481,Quality + extraction,5242541
+2,6428,Quality + extraction,4884083
+2,950,Default + extraction,5691208
+2,8313,Default + extraction,12444500
+2,3517,Default + extraction,19712625
+2,614,Default + extraction,7839125
+2,1408,Default + extraction,6492500
+2,7104,Default + extraction,12512500
+2,6851,Default + extraction,12880875
+2,1144,Default + extraction,5811125
+2,3943,Default + extraction,8166584
+2,1486,Default + extraction,5899583
+2,6955,Default + extraction,11970875
+2,968,Default + extraction,6884917
+2,2028,Default + extraction,10409500
+2,3657,Default + extraction,9769000
+2,1013,Default + extraction,8224667
+2,6499,Default + extraction,10662333
+2,812,Default + extraction,9697917
+2,3622,Default + extraction,10347542
+2,763,Default + extraction,7393125
+2,2181,Default + extraction,9958750
+2,4744,Default + extraction,10707916
+2,6867,Default + extraction,10351708
+2,2363,Default + extraction,10636334
+2,8858,Default + extraction,7470042
+2,1929,Default + extraction,590708
+2,5054,Default + extraction,11110250
+2,2961,Default + extraction,6622917
+2,1688,Default + extraction,6367166
+2,3078,Default + extraction,7650583
+2,6101,Default + extraction,11081709
+2,1596,Default + extraction,7528958
+2,8974,Default + extraction,10345208
+2,1028,Default + extraction,8866250
+2,976,Default + extraction,7323750
+2,3374,Default + extraction,11692417
+2,8133,Default + extraction,8495958
+2,8711,Default + extraction,7273125
+2,7005,Default + extraction,10734667
+2,5146,Default + extraction,10375167
+2,7628,Default + extraction,13466292
+2,7424,Default + extraction,6866125
+2,5924,Default + extraction,12069875
+2,4911,Default + extraction,14147833
+2,4070,Default + extraction,13460750
+2,2945,Default + extraction,7103500
+2,3999,Default + extraction,10985625
+2,1341,Default + extraction,7649375
+2,4919,Default + extraction,8357542
+2,8604,Default + extraction,12253250
+2,8111,Default + extraction,8406792
+2,5627,Default + extraction,14553042
+2,7353,Default + extraction,10763125
+2,4717,Default + extraction,13510459
+2,1199,Default + extraction,8545417
+2,1934,Default + extraction,1900917
+2,8387,Default + extraction,8570833
+2,6850,Default + extraction,9727459
+2,2702,Default + extraction,9330833
+2,5604,Default + extraction,14906875
+2,2490,Default + extraction,8660292
+2,8011,Default + extraction,9675584
+2,6909,Default + extraction,10120625
+2,642,Default + extraction,7343292
+2,1271,Default + extraction,7847417
+2,5140,Default + extraction,9589917
+2,5572,Default + extraction,11317875
+2,5737,Default + extraction,10140250
+2,8137,Default + extraction,10164125
+2,7474,Default + extraction,7266250
+2,1126,Default + extraction,6366208
+2,1533,Default + extraction,7562167
+2,4422,Default + extraction,9335458
+2,7767,Default + extraction,8872208
+2,1064,Default + extraction,4058667
+2,994,Default + extraction,5622500
+2,5072,Default + extraction,9268792
+2,7301,Default + extraction,12832083
+2,4662,Default + extraction,10668333
+2,6320,Default + extraction,10257958
+2,5685,Default + extraction,15209875
+2,369,Default + extraction,7949209
+2,7564,Default + extraction,12897583
+2,5823,Default + extraction,15896250
+2,2753,Default + extraction,11873417
+2,1918,Default + extraction,1988083
+2,8088,Default + extraction,5376458
+2,965,Default + extraction,8737417
+2,3575,Default + extraction,12926167
+2,4709,Default + extraction,12177000
+2,2119,Default + extraction,9329709
+2,4056,Default + extraction,9685333
+2,6519,Default + extraction,12889500
+2,6405,Default + extraction,12710750
+2,8134,Default + extraction,9257375
+2,1320,Default + extraction,6823000
+2,2725,Default + extraction,11027917
+2,7359,Default + extraction,10471042
+2,6580,Default + extraction,11418666
+2,4552,Default + extraction,10662625
+2,2243,Default + extraction,9687375
+2,7053,Default + extraction,7198167
+2,4561,Default + extraction,11410542
+2,6804,Default + extraction,8487584
+2,5878,Default + extraction,10158084
+2,6233,Default + extraction,3019792
+2,3780,Default + extraction,9834417
+2,2472,Default + extraction,12444875
+2,1359,Default + extraction,7883792
+2,2887,Default + extraction,10217750
+2,2478,Default + extraction,8230875
+2,3800,Default + extraction,13413959
+2,3822,Default + extraction,8614083
+2,197,Default + extraction,7911875
+2,7945,Default + extraction,13199167
+2,2987,Default + extraction,14672167
+2,4304,Default + extraction,9378417
+2,4619,Default + extraction,11111208
+2,67,Default + extraction,6289625
+2,2386,Default + extraction,8095125
+2,6864,Default + extraction,14266125
+2,8758,Default + extraction,12436000
+2,6049,Default + extraction,17010833
+2,5220,Default + extraction,16411375
+2,2056,Default + extraction,10778833
+2,8445,Default + extraction,14223375
+2,884,Default + extraction,4731375
+2,7481,Default + extraction,12258500
+2,6428,Default + extraction,10301792
+2,950,Font All,6163709
+2,8313,Font All,13894042
+2,3517,Font All,22394084
+2,614,Font All,8900958
+2,1408,Font All,7602875
+2,7104,Font All,14353709
+2,6851,Font All,14594208
+2,1144,Font All,6617250
+2,3943,Font All,9126542
+2,1486,Font All,6673792
+2,6955,Font All,13052750
+2,968,Font All,7445583
+2,2028,Font All,11283875
+2,3657,Font All,10994208
+2,1013,Font All,9599625
+2,6499,Font All,12315250
+2,812,Font All,11414083
+2,3622,Font All,11647375
+2,763,Font All,8088167
+2,2181,Font All,10862875
+2,4744,Font All,11741458
+2,6867,Font All,11577666
+2,2363,Font All,11620875
+2,8858,Font All,8299792
+2,1929,Font All,628375
+2,5054,Font All,12503208
+2,2961,Font All,7448875
+2,1688,Font All,7115541
+2,3078,Font All,8579292
+2,6101,Font All,12215208
+2,1596,Font All,8497791
+2,8974,Font All,11340875
+2,1028,Font All,9992166
+2,976,Font All,8235875
+2,3374,Font All,12829208
+2,8133,Font All,9590416
+2,8711,Font All,8115417
+2,7005,Font All,11794083
+2,5146,Font All,11567875
+2,7628,Font All,15266125
+2,7424,Font All,7930875
+2,5924,Font All,13694917
+2,4911,Font All,16050000
+2,4070,Font All,14942917
+2,2945,Font All,7691209
+2,3999,Font All,12305166
+2,1341,Font All,8428958
+2,4919,Font All,9497708
+2,8604,Font All,14095208
+2,8111,Font All,9494292
+2,5627,Font All,16655958
+2,7353,Font All,12276208
+2,4717,Font All,15391208
+2,1199,Font All,9557916
+2,1934,Font All,2278750
+2,8387,Font All,9669959
+2,6850,Font All,11267750
+2,2702,Font All,11059000
+2,5604,Font All,17145167
+2,2490,Font All,9797125
+2,8011,Font All,10550791
+2,6909,Font All,11269958
+2,642,Font All,8148584
+2,1271,Font All,8830458
+2,5140,Font All,10776000
+2,5572,Font All,12959834
+2,5737,Font All,10970875
+2,8137,Font All,11237959
+2,7474,Font All,8050833
+2,1126,Font All,7215042
+2,1533,Font All,8437625
+2,4422,Font All,10721792
+2,7767,Font All,10114500
+2,1064,Font All,4427708
+2,994,Font All,6379708
+2,5072,Font All,10549833
+2,7301,Font All,14548167
+2,4662,Font All,11974416
+2,6320,Font All,11694875
+2,5685,Font All,16945875
+2,369,Font All,8900291
+2,7564,Font All,14856834
+2,5823,Font All,17699875
+2,2753,Font All,13338792
+2,1918,Font All,2270917
+2,8088,Font All,5844917
+2,965,Font All,9700833
+2,3575,Font All,14536750
+2,4709,Font All,13934500
+2,2119,Font All,10337500
+2,4056,Font All,10797209
+2,6519,Font All,14585958
+2,6405,Font All,14570209
+2,8134,Font All,10444208
+2,1320,Font All,7613959
+2,2725,Font All,12444125
+2,7359,Font All,11882167
+2,6580,Font All,12908958
+2,4552,Font All,12417625
+2,2243,Font All,10856625
+2,7053,Font All,8022875
+2,4561,Font All,12886834
+2,6804,Font All,9409625
+2,5878,Font All,11221250
+2,6233,Font All,3457875
+2,3780,Font All,10732584
+2,2472,Font All,14151500
+2,1359,Font All,8917250
+2,2887,Font All,11248083
+2,2478,Font All,9255333
+2,3800,Font All,14789750
+2,3822,Font All,9882625
+2,197,Font All,9033292
+2,7945,Font All,14520458
+2,2987,Font All,16223584
+2,4304,Font All,10267250
+2,4619,Font All,12188250
+2,67,Font All,7074792
+2,2386,Font All,8727041
+2,6864,Font All,16192250
+2,8758,Font All,14137542
+2,6049,Font All,19514708
+2,5220,Font All,18480375
+2,2056,Font All,12496709
+2,8445,Font All,16451750
+2,884,Font All,5394834
+2,7481,Font All,13839709
+2,6428,Font All,11884792
+2,950,Font Quality,2102458
+2,8313,Font Quality,4332375
+2,3517,Font Quality,6908875
+2,614,Font Quality,2717000
+2,1408,Font Quality,2363667
+2,7104,Font Quality,4005708
+2,6851,Font Quality,4115750
+2,1144,Font Quality,2122958
+2,3943,Font Quality,2761000
+2,1486,Font Quality,2199833
+2,6955,Font Quality,3928667
+2,968,Font Quality,2286166
+2,2028,Font Quality,3252750
+2,3657,Font Quality,3611958
+2,1013,Font Quality,3057209
+2,6499,Font Quality,4107875
+2,812,Font Quality,4012709
+2,3622,Font Quality,3406791
+2,763,Font Quality,2840875
+2,2181,Font Quality,3402084
+2,4744,Font Quality,3580459
+2,6867,Font Quality,3596250
+2,2363,Font Quality,3017208
+2,8858,Font Quality,2739583
+2,1929,Font Quality,255291
+2,5054,Font Quality,3933042
+2,2961,Font Quality,2070917
+2,1688,Font Quality,2005459
+2,3078,Font Quality,2381250
+2,6101,Font Quality,3513750
+2,1596,Font Quality,2419750
+2,8974,Font Quality,3362291
+2,1028,Font Quality,3379791
+2,976,Font Quality,2481167
+2,3374,Font Quality,3591125
+2,8133,Font Quality,2614083
+2,8711,Font Quality,2359541
+2,7005,Font Quality,3512458
+2,5146,Font Quality,3816166
+2,7628,Font Quality,4818459
+2,7424,Font Quality,2609000
+2,5924,Font Quality,4111167
+2,4911,Font Quality,5041708
+2,4070,Font Quality,4196292
+2,2945,Font Quality,2180042
+2,3999,Font Quality,3621500
+2,1341,Font Quality,2620709
+2,4919,Font Quality,2889209
+2,8604,Font Quality,4560667
+2,8111,Font Quality,2796250
+2,5627,Font Quality,4990292
+2,7353,Font Quality,3710459
+2,4717,Font Quality,4628625
+2,1199,Font Quality,3003500
+2,1934,Font Quality,928250
+2,8387,Font Quality,2737209
+2,6850,Font Quality,3256125
+2,2702,Font Quality,3081917
+2,5604,Font Quality,4958125
+2,2490,Font Quality,2990125
+2,8011,Font Quality,3062750
+2,6909,Font Quality,3514875
+2,642,Font Quality,2479334
+2,1271,Font Quality,2820291
+2,5140,Font Quality,3223291
+2,5572,Font Quality,3842708
+2,5737,Font Quality,3125125
+2,8137,Font Quality,3301083
+2,7474,Font Quality,2437625
+2,1126,Font Quality,2566917
+2,1533,Font Quality,2428916
+2,4422,Font Quality,3276167
+2,7767,Font Quality,3050125
+2,1064,Font Quality,1207208
+2,994,Font Quality,1867917
+2,5072,Font Quality,3048709
+2,7301,Font Quality,4437458
+2,4662,Font Quality,4031833
+2,6320,Font Quality,3599209
+2,5685,Font Quality,5586500
+2,369,Font Quality,2935042
+2,7564,Font Quality,4770458
+2,5823,Font Quality,5460417
+2,2753,Font Quality,3871083
+2,1918,Font Quality,651750
+2,8088,Font Quality,1837917
+2,965,Font Quality,2664083
+2,3575,Font Quality,4598459
+2,4709,Font Quality,4352875
+2,2119,Font Quality,2874416
+2,4056,Font Quality,3212333
+2,6519,Font Quality,4372833
+2,6405,Font Quality,4392375
+2,8134,Font Quality,2943125
+2,1320,Font Quality,2311667
+2,2725,Font Quality,3683375
+2,7359,Font Quality,3389000
+2,6580,Font Quality,4101292
+2,4552,Font Quality,3974250
+2,2243,Font Quality,2846250
+2,7053,Font Quality,2566916
+2,4561,Font Quality,4202833
+2,6804,Font Quality,2884458
+2,5878,Font Quality,3750791
+2,6233,Font Quality,1143250
+2,3780,Font Quality,3599666
+2,2472,Font Quality,4691459
+2,1359,Font Quality,2776792
+2,2887,Font Quality,3041458
+2,2478,Font Quality,2931833
+2,3800,Font Quality,4014750
+2,3822,Font Quality,3225709
+2,197,Font Quality,2842542
+2,7945,Font Quality,4262708
+2,2987,Font Quality,4852833
+2,4304,Font Quality,3079833
+2,4619,Font Quality,4298042
+2,67,Font Quality,2064500
+2,2386,Font Quality,2705916
+2,6864,Font Quality,5121750
+2,8758,Font Quality,4355750
+2,6049,Font Quality,6350250
+2,5220,Font Quality,5593750
+2,2056,Font Quality,3864833
+2,8445,Font Quality,5390958
+2,884,Font Quality,1733583
+2,7481,Font Quality,4136500
+2,6428,Font Quality,3736542
+2,950,Font Default,4877375
+2,8313,Font Default,11258584
+2,3517,Font Default,18045000
+2,614,Font Default,7106875
+2,1408,Font Default,6096041
+2,7104,Font Default,11964458
+2,6851,Font Default,11705084
+2,1144,Font Default,5405333
+2,3943,Font Default,7488083
+2,1486,Font Default,5212500
+2,6955,Font Default,10758584
+2,968,Font Default,6173208
+2,2028,Font Default,9344458
+2,3657,Font Default,8875458
+2,1013,Font Default,7322542
+2,6499,Font Default,9706042
+2,812,Font Default,8926042
+2,3622,Font Default,9448000
+2,763,Font Default,6776750
+2,2181,Font Default,8991666
+2,4744,Font Default,9612375
+2,6867,Font Default,9368708
+2,2363,Font Default,9663625
+2,8858,Font Default,6759375
+2,1929,Font Default,505250
+2,5054,Font Default,10518291
+2,2961,Font Default,6152417
+2,1688,Font Default,5861083
+2,3078,Font Default,6978750
+2,6101,Font Default,10224500
+2,1596,Font Default,6832500
+2,8974,Font Default,9348167
+2,1028,Font Default,7834750
+2,976,Font Default,6756709
+2,3374,Font Default,10895416
+2,8133,Font Default,7913000
+2,8711,Font Default,6387833
+2,7005,Font Default,9694209
+2,5146,Font Default,9121792
+2,7628,Font Default,12569583
+2,7424,Font Default,6464250
+2,5924,Font Default,11226708
+2,4911,Font Default,12863333
+2,4070,Font Default,12278458
+2,2945,Font Default,6427750
+2,3999,Font Default,9940333
+2,1341,Font Default,6682042
+2,4919,Font Default,7385083
+2,8604,Font Default,11393542
+2,8111,Font Default,7578333
+2,5627,Font Default,13198667
+2,7353,Font Default,9562666
+2,4717,Font Default,12346500
+2,1199,Font Default,7589292
+2,1934,Font Default,1755125
+2,8387,Font Default,8035500
+2,6850,Font Default,9147500
+2,2702,Font Default,8828584
+2,5604,Font Default,13598958
+2,2490,Font Default,8221708
+2,8011,Font Default,8755625
+2,6909,Font Default,9147333
+2,642,Font Default,6652167
+2,1271,Font Default,7209416
+2,5140,Font Default,8766667
+2,5572,Font Default,10272500
+2,5737,Font Default,9307709
+2,8137,Font Default,9151125
+2,7474,Font Default,6551208
+2,1126,Font Default,5473375
+2,1533,Font Default,6859917
+2,4422,Font Default,8674958
+2,7767,Font Default,8190625
+2,1064,Font Default,3815833
+2,994,Font Default,5227750
+2,5072,Font Default,8398250
+2,7301,Font Default,11777458
+2,4662,Font Default,9824292
+2,6320,Font Default,9694167
+2,5685,Font Default,13411625
+2,369,Font Default,7006167
+2,7564,Font Default,11844791
+2,5823,Font Default,14242167
+2,2753,Font Default,10892375
+2,1918,Font Default,1774084
+2,8088,Font Default,4799958
+2,965,Font Default,7921417
+2,3575,Font Default,11675250
+2,4709,Font Default,10915875
+2,2119,Font Default,8398291
+2,4056,Font Default,8984208
+2,6519,Font Default,11568666
+2,6405,Font Default,11481792
+2,8134,Font Default,8372750
+2,1320,Font Default,6215084
+2,2725,Font Default,9984333
+2,7359,Font Default,9897041
+2,6580,Font Default,10465167
+2,4552,Font Default,9706917
+2,2243,Font Default,8926792
+2,7053,Font Default,6487375
+2,4561,Font Default,10711125
+2,6804,Font Default,7776667
+2,5878,Font Default,9153459
+2,6233,Font Default,2750583
+2,3780,Font Default,8903792
+2,2472,Font Default,11373709
+2,1359,Font Default,7104500
+2,2887,Font Default,9647959
+2,2478,Font Default,7401000
+2,3800,Font Default,12665250
+2,3822,Font Default,8002958
+2,197,Font Default,7264084
+2,7945,Font Default,11976042
+2,2987,Font Default,13547834
+2,4304,Font Default,8686167
+2,4619,Font Default,10132208
+2,67,Font Default,5963750
+2,2386,Font Default,7437375
+2,6864,Font Default,13343084
+2,8758,Font Default,11649083
+2,6049,Font Default,15523000
+2,5220,Font Default,15087334
+2,2056,Font Default,9919125
+2,8445,Font Default,13379583
+2,884,Font Default,4288708
+2,7481,Font Default,11160958
+2,6428,Font Default,9323584
+2,950,Font Off,530083
+2,8313,Font Off,1132125
+2,3517,Font Off,1871292
+2,614,Font Off,700125
+2,1408,Font Off,573875
+2,7104,Font Off,1033916
+2,6851,Font Off,1058291
+2,1144,Font Off,557208
+2,3943,Font Off,689792
+2,1486,Font Off,582625
+2,6955,Font Off,1028333
+2,968,Font Off,593041
+2,2028,Font Off,855708
+2,3657,Font Off,1062333
+2,1013,Font Off,775084
+2,6499,Font Off,981958
+2,812,Font Off,1012333
+2,3622,Font Off,901000
+2,763,Font Off,746833
+2,2181,Font Off,869584
+2,4744,Font Off,944042
+2,6867,Font Off,956750
+2,2363,Font Off,750709
+2,8858,Font Off,769750
+2,1929,Font Off,64834
+2,5054,Font Off,1019792
+2,2961,Font Off,532459
+2,1688,Font Off,542791
+2,3078,Font Off,627917
+2,6101,Font Off,926666
+2,1596,Font Off,648958
+2,8974,Font Off,893625
+2,1028,Font Off,905042
+2,976,Font Off,658500
+2,3374,Font Off,998208
+2,8133,Font Off,728625
+2,8711,Font Off,660125
+2,7005,Font Off,934000
+2,5146,Font Off,1012958
+2,7628,Font Off,1299041
+2,7424,Font Off,670208
+2,5924,Font Off,1112959
+2,4911,Font Off,1386250
+2,4070,Font Off,1156083
+2,2945,Font Off,655166
+2,3999,Font Off,967917
+2,1341,Font Off,646000
+2,4919,Font Off,755583
+2,8604,Font Off,1199125
+2,8111,Font Off,739875
+2,5627,Font Off,1373792
+2,7353,Font Off,986250
+2,4717,Font Off,1297209
+2,1199,Font Off,797291
+2,1934,Font Off,226875
+2,8387,Font Off,750792
+2,6850,Font Off,861917
+2,2702,Font Off,852041
+2,5604,Font Off,1394833
+2,2490,Font Off,786833
+2,8011,Font Off,861458
+2,6909,Font Off,965958
+2,642,Font Off,689833
+2,1271,Font Off,790667
+2,5140,Font Off,873459
+2,5572,Font Off,1018625
+2,5737,Font Off,869334
+2,8137,Font Off,888417
+2,7474,Font Off,681208
+2,1126,Font Off,684583
+2,1533,Font Off,665708
+2,4422,Font Off,917584
+2,7767,Font Off,885000
+2,1064,Font Off,357125
+2,994,Font Off,504334
+2,5072,Font Off,823166
+2,7301,Font Off,1179459
+2,4662,Font Off,1066375
+2,6320,Font Off,958375
+2,5685,Font Off,1528917
+2,369,Font Off,774291
+2,7564,Font Off,1318666
+2,5823,Font Off,1570750
+2,2753,Font Off,1046458
+2,1918,Font Off,209250
+2,8088,Font Off,497041
+2,965,Font Off,740583
+2,3575,Font Off,1218875
+2,4709,Font Off,1153708
+2,2119,Font Off,767625
+2,4056,Font Off,864125
+2,6519,Font Off,1090000
+2,6405,Font Off,1102125
+2,8134,Font Off,760791
+2,1320,Font Off,612583
+2,2725,Font Off,964084
+2,7359,Font Off,898833
+2,6580,Font Off,1104000
+2,4552,Font Off,1063459
+2,2243,Font Off,751250
+2,7053,Font Off,687416
+2,4561,Font Off,1135667
+2,6804,Font Off,825917
+2,5878,Font Off,958417
+2,6233,Font Off,271542
+2,3780,Font Off,886416
+2,2472,Font Off,1171208
+2,1359,Font Off,712875
+2,2887,Font Off,834333
+2,2478,Font Off,911500
+2,3800,Font Off,1035250
+2,3822,Font Off,842875
+2,197,Font Off,749583
+2,7945,Font Off,1118750
+2,2987,Font Off,1347083
+2,4304,Font Off,821250
+2,4619,Font Off,1085125
+2,67,Font Off,484542
+2,2386,Font Off,677292
+2,6864,Font Off,1380291
+2,8758,Font Off,1122875
+2,6049,Font Off,1725500
+2,5220,Font Off,1416583
+2,2056,Font Off,986583
+2,8445,Font Off,1453208
+2,884,Font Off,413833
+2,7481,Font Off,1034125
+2,6428,Font Off,948000
+2,950,Engine Baseline,10869792
+2,8313,Engine Baseline,22835667
+2,3517,Engine Baseline,37443458
+2,614,Engine Baseline,14640208
+2,1408,Engine Baseline,11717666
+2,7104,Engine Baseline,23625458
+2,6851,Engine Baseline,22783125
+2,1144,Engine Baseline,11474708
+2,3943,Engine Baseline,16450542
+2,1486,Engine Baseline,11541458
+2,6955,Engine Baseline,24469666
+2,968,Engine Baseline,13823667
+2,2028,Engine Baseline,17327750
+2,3657,Engine Baseline,22182125
+2,1013,Engine Baseline,16237625
+2,6499,Engine Baseline,21165875
+2,812,Engine Baseline,21516542
+2,3622,Engine Baseline,19320125
+2,763,Engine Baseline,15748292
+2,2181,Engine Baseline,18890750
+2,4744,Engine Baseline,19711125
+2,6867,Engine Baseline,19227458
+2,2363,Engine Baseline,16764500
+2,8858,Engine Baseline,14122250
+2,1929,Engine Baseline,1133833
+2,5054,Engine Baseline,24472583
+2,2961,Engine Baseline,10225292
+2,1688,Engine Baseline,9975875
+2,3078,Engine Baseline,13116166
+2,6101,Engine Baseline,21171541
+2,1596,Engine Baseline,13103791
+2,8974,Engine Baseline,18547292
+2,1028,Engine Baseline,19917750
+2,976,Engine Baseline,15230958
+2,3374,Engine Baseline,20399583
+2,8133,Engine Baseline,14269334
+2,8711,Engine Baseline,14583042
+2,7005,Engine Baseline,21943667
+2,5146,Engine Baseline,20602583
+2,7628,Engine Baseline,29202958
+2,7424,Engine Baseline,15009042
+2,5924,Engine Baseline,25176500
+2,4911,Engine Baseline,30178500
+2,4070,Engine Baseline,26129334
+2,2945,Engine Baseline,11858041
+2,3999,Engine Baseline,22703583
+2,1341,Engine Baseline,13560958
+2,4919,Engine Baseline,15741666
+2,8604,Engine Baseline,27307750
+2,8111,Engine Baseline,16783583
+2,5627,Engine Baseline,32340041
+2,7353,Engine Baseline,19702083
+2,4717,Engine Baseline,27028834
+2,1199,Engine Baseline,15692833
+2,1934,Engine Baseline,4511417
+2,8387,Engine Baseline,17155833
+2,6850,Engine Baseline,17724334
+2,2702,Engine Baseline,19859208
+2,5604,Engine Baseline,27740250
+2,2490,Engine Baseline,16152125
+2,8011,Engine Baseline,19765167
+2,6909,Engine Baseline,21206209
+2,642,Engine Baseline,13040625
+2,1271,Engine Baseline,17098333
+2,5140,Engine Baseline,17877500
+2,5572,Engine Baseline,22529583
+2,5737,Engine Baseline,19456333
+2,8137,Engine Baseline,17662791
+2,7474,Engine Baseline,14902625
+2,1126,Engine Baseline,13605125
+2,1533,Engine Baseline,14684750
+2,4422,Engine Baseline,19051708
+2,7767,Engine Baseline,15600667
+2,1064,Engine Baseline,6489125
+2,994,Engine Baseline,9945041
+2,5072,Engine Baseline,16419833
+2,7301,Engine Baseline,25838667
+2,4662,Engine Baseline,21156292
+2,6320,Engine Baseline,18725209
+2,5685,Engine Baseline,30199500
+2,369,Engine Baseline,17448167
+2,7564,Engine Baseline,29251250
+2,5823,Engine Baseline,33422750
+2,2753,Engine Baseline,25737125
+2,1918,Engine Baseline,3725583
+2,8088,Engine Baseline,11234042
+2,965,Engine Baseline,15681791
+2,3575,Engine Baseline,27157583
+2,4709,Engine Baseline,26053834
+2,2119,Engine Baseline,15966167
+2,4056,Engine Baseline,16874000
+2,6519,Engine Baseline,24485625
+2,6405,Engine Baseline,24262625
+2,8134,Engine Baseline,16664584
+2,1320,Engine Baseline,12022292
+2,2725,Engine Baseline,23907958
+2,7359,Engine Baseline,20402250
+2,6580,Engine Baseline,24655125
+2,4552,Engine Baseline,23747250
+2,2243,Engine Baseline,16602666
+2,7053,Engine Baseline,15890416
+2,4561,Engine Baseline,23180208
+2,6804,Engine Baseline,15451292
+2,5878,Engine Baseline,19552875
+2,6233,Engine Baseline,5773625
+2,3780,Engine Baseline,19088667
+2,2472,Engine Baseline,27668958
+2,1359,Engine Baseline,15702458
+2,2887,Engine Baseline,17008875
+2,2478,Engine Baseline,16421042
+2,3800,Engine Baseline,22712542
+2,3822,Engine Baseline,19348542
+2,197,Engine Baseline,14725167
+2,7945,Engine Baseline,24067417
+2,2987,Engine Baseline,30020208
+2,4304,Engine Baseline,16678458
+2,4619,Engine Baseline,21986250
+2,67,Engine Baseline,10642875
+2,2386,Engine Baseline,15091875
+2,6864,Engine Baseline,28478000
+2,8758,Engine Baseline,27130667
+2,6049,Engine Baseline,32706292
+2,5220,Engine Baseline,35171250
+2,2056,Engine Baseline,23690541
+2,8445,Engine Baseline,34880000
+2,884,Engine Baseline,8456083
+2,7481,Engine Baseline,22091666
+2,6428,Engine Baseline,22995000
+2,950,Engine Quality,6445416
+2,8313,Engine Quality,14032125
+2,3517,Engine Quality,22164875
+2,614,Engine Quality,8589042
+2,1408,Engine Quality,7509458
+2,7104,Engine Quality,12934000
+2,6851,Engine Quality,13565334
+2,1144,Engine Quality,6917542
+2,3943,Engine Quality,9053375
+2,1486,Engine Quality,7262709
+2,6955,Engine Quality,13041167
+2,968,Engine Quality,7678209
+2,2028,Engine Quality,10060083
+2,3657,Engine Quality,11824917
+2,1013,Engine Quality,9926416
+2,6499,Engine Quality,12536000
+2,812,Engine Quality,13108083
+2,3622,Engine Quality,11491667
+2,763,Engine Quality,9587792
+2,2181,Engine Quality,11302792
+2,4744,Engine Quality,12011583
+2,6867,Engine Quality,11641458
+2,2363,Engine Quality,9978917
+2,8858,Engine Quality,8762875
+2,1929,Engine Quality,843458
+2,5054,Engine Quality,12993708
+2,2961,Engine Quality,6612541
+2,1688,Engine Quality,6731500
+2,3078,Engine Quality,7965875
+2,6101,Engine Quality,11745208
+2,1596,Engine Quality,8191875
+2,8974,Engine Quality,11279375
+2,1028,Engine Quality,11412875
+2,976,Engine Quality,8164833
+2,3374,Engine Quality,12101292
+2,8133,Engine Quality,8815333
+2,8711,Engine Quality,8017542
+2,7005,Engine Quality,11568875
+2,5146,Engine Quality,12409250
+2,7628,Engine Quality,15558333
+2,7424,Engine Quality,8305166
+2,5924,Engine Quality,13476042
+2,4911,Engine Quality,16327834
+2,4070,Engine Quality,13952750
+2,2945,Engine Quality,7118417
+2,3999,Engine Quality,12028083
+2,1341,Engine Quality,8600000
+2,4919,Engine Quality,9211084
+2,8604,Engine Quality,14807500
+2,8111,Engine Quality,9055375
+2,5627,Engine Quality,16877583
+2,7353,Engine Quality,12205625
+2,4717,Engine Quality,16256625
+2,1199,Engine Quality,9756125
+2,1934,Engine Quality,2755875
+2,8387,Engine Quality,9545542
+2,6850,Engine Quality,10709125
+2,2702,Engine Quality,10564041
+2,5604,Engine Quality,16868541
+2,2490,Engine Quality,9961000
+2,8011,Engine Quality,10330125
+2,6909,Engine Quality,11670417
+2,642,Engine Quality,8414041
+2,1271,Engine Quality,9290834
+2,5140,Engine Quality,10650041
+2,5572,Engine Quality,12217000
+2,5737,Engine Quality,10513625
+2,8137,Engine Quality,10864750
+2,7474,Engine Quality,8326375
+2,1126,Engine Quality,8334542
+2,1533,Engine Quality,7904542
+2,4422,Engine Quality,11287917
+2,7767,Engine Quality,9700333
+2,1064,Engine Quality,4011542
+2,994,Engine Quality,6311833
+2,5072,Engine Quality,10165541
+2,7301,Engine Quality,14136500
+2,4662,Engine Quality,12949917
+2,6320,Engine Quality,11367125
+2,5685,Engine Quality,18312250
+2,369,Engine Quality,9650000
+2,7564,Engine Quality,15772792
+2,5823,Engine Quality,17696584
+2,2753,Engine Quality,13226083
+2,1918,Engine Quality,2361208
+2,8088,Engine Quality,6178666
+2,965,Engine Quality,8838166
+2,3575,Engine Quality,15177917
+2,4709,Engine Quality,13901500
+2,2119,Engine Quality,9473250
+2,4056,Engine Quality,10426333
+2,6519,Engine Quality,14654791
+2,6405,Engine Quality,14256084
+2,8134,Engine Quality,10498625
+2,1320,Engine Quality,7462375
+2,2725,Engine Quality,12457875
+2,7359,Engine Quality,10997542
+2,6580,Engine Quality,13389708
+2,4552,Engine Quality,12986625
+2,2243,Engine Quality,9731334
+2,7053,Engine Quality,8689917
+2,4561,Engine Quality,13997834
+2,6804,Engine Quality,9327292
+2,5878,Engine Quality,12069625
+2,6233,Engine Quality,3623625
+2,3780,Engine Quality,11421125
+2,2472,Engine Quality,14849500
+2,1359,Engine Quality,8706625
+2,2887,Engine Quality,10079750
+2,2478,Engine Quality,9952334
+2,3800,Engine Quality,13913750
+2,3822,Engine Quality,10350792
+2,197,Engine Quality,9197875
+2,7945,Engine Quality,14182333
+2,2987,Engine Quality,16365041
+2,4304,Engine Quality,10135292
+2,4619,Engine Quality,13240458
+2,67,Engine Quality,6450791
+2,2386,Engine Quality,8747792
+2,6864,Engine Quality,17093333
+2,8758,Engine Quality,14612250
+2,6049,Engine Quality,19990458
+2,5220,Engine Quality,18892834
+2,2056,Engine Quality,12433708
+2,8445,Engine Quality,18080583
+2,884,Engine Quality,5553792
+2,7481,Engine Quality,13623583
+2,6428,Engine Quality,12032875
+2,950,Engine Default,5013208
+2,8313,Engine Default,9985125
+2,3517,Engine Default,16954375
+2,614,Engine Default,6521208
+2,1408,Engine Default,4779667
+2,7104,Engine Default,12096791
+2,6851,Engine Default,10486041
+2,1144,Engine Default,5015291
+2,3943,Engine Default,8131042
+2,1486,Engine Default,4967500
+2,6955,Engine Default,12641708
+2,968,Engine Default,7074125
+2,2028,Engine Default,7844667
+2,3657,Engine Default,11427250
+2,1013,Engine Default,7258583
+2,6499,Engine Default,9484084
+2,812,Engine Default,9608541
+2,3622,Engine Default,9007209
+2,763,Engine Default,7075167
+2,2181,Engine Default,8773709
+2,4744,Engine Default,8788875
+2,6867,Engine Default,8351458
+2,2363,Engine Default,7918625
+2,8858,Engine Default,6193916
+2,1929,Engine Default,453334
+2,5054,Engine Default,12610042
+2,2961,Engine Default,4265209
+2,1688,Engine Default,3860458
+2,3078,Engine Default,5908875
+2,6101,Engine Default,9165875
+2,1596,Engine Default,5755916
+2,8974,Engine Default,8457625
+2,1028,Engine Default,9363291
+2,976,Engine Default,7842791
+2,3374,Engine Default,9677750
+2,8133,Engine Default,5953875
+2,8711,Engine Default,6893458
+2,7005,Engine Default,11276500
+2,5146,Engine Default,9078458
+2,7628,Engine Default,15342000
+2,7424,Engine Default,7546000
+2,5924,Engine Default,12708625
+2,4911,Engine Default,15107834
+2,4070,Engine Default,13329375
+2,2945,Engine Default,5402000
+2,3999,Engine Default,11772292
+2,1341,Engine Default,6001666
+2,4919,Engine Default,7077000
+2,8604,Engine Default,14028500
+2,8111,Engine Default,8575958
+2,5627,Engine Default,16708084
+2,7353,Engine Default,8756458
+2,4717,Engine Default,12286750
+2,1199,Engine Default,6800042
+2,1934,Engine Default,1975458
+2,8387,Engine Default,8734458
+2,6850,Engine Default,7825500
+2,2702,Engine Default,10243958
+2,5604,Engine Default,12477083
+2,2490,Engine Default,7440000
+2,8011,Engine Default,10496416
+2,6909,Engine Default,10702750
+2,642,Engine Default,5471875
+2,1271,Engine Default,8509792
+2,5140,Engine Default,7935042
+2,5572,Engine Default,11303916
+2,5737,Engine Default,9667750
+2,8137,Engine Default,7651750
+2,7474,Engine Default,7374958
+2,1126,Engine Default,5923000
+2,1533,Engine Default,7203000
+2,4422,Engine Default,8441833
+2,7767,Engine Default,6863250
+2,1064,Engine Default,2825208
+2,994,Engine Default,4225250
+2,5072,Engine Default,7011917
+2,7301,Engine Default,13093917
+2,4662,Engine Default,8969917
+2,6320,Engine Default,8096041
+2,5685,Engine Default,13386209
+2,369,Engine Default,9079500
+2,7564,Engine Default,14940625
+2,5823,Engine Default,17764666
+2,2753,Engine Default,13563000
+2,1918,Engine Default,1594833
+2,8088,Engine Default,5688250
+2,965,Engine Default,7884791
+2,3575,Engine Default,13944750
+2,4709,Engine Default,12949291
+2,2119,Engine Default,7380125
+2,4056,Engine Default,7292792
+2,6519,Engine Default,10672959
+2,6405,Engine Default,11400208
+2,8134,Engine Default,7669250
+2,1320,Engine Default,5090208
+2,2725,Engine Default,12502917
+2,7359,Engine Default,10159250
+2,6580,Engine Default,12541166
+2,4552,Engine Default,11940500
+2,2243,Engine Default,7805916
+2,7053,Engine Default,8196458
+2,4561,Engine Default,10579084
+2,6804,Engine Default,6932417
+2,5878,Engine Default,8617708
+2,6233,Engine Default,2339667
+2,3780,Engine Default,8322208
+2,2472,Engine Default,13792458
+2,1359,Engine Default,7884500
+2,2887,Engine Default,7629917
+2,2478,Engine Default,7620250
+2,3800,Engine Default,10545541
+2,3822,Engine Default,9658333
+2,197,Engine Default,6350125
+2,7945,Engine Default,10485000
+2,2987,Engine Default,14991833
+2,4304,Engine Default,7520791
+2,4619,Engine Default,9352625
+2,67,Engine Default,4730583
+2,2386,Engine Default,6936375
+2,6864,Engine Default,13022500
+2,8758,Engine Default,14128208
+2,6049,Engine Default,13804209
+2,5220,Engine Default,18848833
+2,2056,Engine Default,12165417
+2,8445,Engine Default,18262708
+2,884,Engine Default,3153458
+2,7481,Engine Default,10021833
+2,6428,Engine Default,11847542
+3,950,Engine Default,4970875
+3,8313,Engine Default,10006583
+3,3517,Engine Default,16996417
+3,614,Engine Default,6604500
+3,1408,Engine Default,4843959
+3,7104,Engine Default,12097125
+3,6851,Engine Default,10402500
+3,1144,Engine Default,4928334
+3,3943,Engine Default,8117459
+3,1486,Engine Default,5003625
+3,6955,Engine Default,12593584
+3,968,Engine Default,6955459
+3,2028,Engine Default,7857709
+3,3657,Engine Default,11598333
+3,1013,Engine Default,7419750
+3,6499,Engine Default,9248000
+3,812,Engine Default,9594208
+3,3622,Engine Default,9025500
+3,763,Engine Default,7098875
+3,2181,Engine Default,8706791
+3,4744,Engine Default,8824333
+3,6867,Engine Default,8794000
+3,2363,Engine Default,8045875
+3,8858,Engine Default,6199334
+3,1929,Engine Default,436917
+3,5054,Engine Default,12677541
+3,2961,Engine Default,4299959
+3,1688,Engine Default,3804209
+3,3078,Engine Default,5795708
+3,6101,Engine Default,9287667
+3,1596,Engine Default,5680292
+3,8974,Engine Default,8299541
+3,1028,Engine Default,9341458
+3,976,Engine Default,7769458
+3,3374,Engine Default,9367667
+3,8133,Engine Default,6250500
+3,8711,Engine Default,6898208
+3,7005,Engine Default,11656709
+3,5146,Engine Default,8873084
+3,7628,Engine Default,15390208
+3,7424,Engine Default,7370417
+3,5924,Engine Default,12684750
+3,4911,Engine Default,15691167
+3,4070,Engine Default,12796208
+3,2945,Engine Default,5247250
+3,3999,Engine Default,11973875
+3,1341,Engine Default,5866333
+3,4919,Engine Default,7114125
+3,8604,Engine Default,14056042
+3,8111,Engine Default,8412833
+3,5627,Engine Default,16834792
+3,7353,Engine Default,8669041
+3,4717,Engine Default,12069041
+3,1199,Engine Default,6788125
+3,1934,Engine Default,1994708
+3,8387,Engine Default,8694750
+3,6850,Engine Default,7742375
+3,2702,Engine Default,10407083
+3,5604,Engine Default,12765375
+3,2490,Engine Default,7341834
+3,8011,Engine Default,10351334
+3,6909,Engine Default,10822500
+3,642,Engine Default,5716625
+3,1271,Engine Default,8592500
+3,5140,Engine Default,8189083
+3,5572,Engine Default,11296125
+3,5737,Engine Default,9896209
+3,8137,Engine Default,7667500
+3,7474,Engine Default,7412917
+3,1126,Engine Default,5678083
+3,1533,Engine Default,7189083
+3,4422,Engine Default,8463125
+3,7767,Engine Default,6936750
+3,1064,Engine Default,2818292
+3,994,Engine Default,4193916
+3,5072,Engine Default,7059792
+3,7301,Engine Default,13153667
+3,4662,Engine Default,9099625
+3,6320,Engine Default,8071917
+3,5685,Engine Default,13803875
+3,369,Engine Default,8668084
+3,7564,Engine Default,14813625
+3,5823,Engine Default,17617708
+3,2753,Engine Default,13659709
+3,1918,Engine Default,1595666
+3,8088,Engine Default,5709292
+3,965,Engine Default,8035792
+3,3575,Engine Default,13616083
+3,4709,Engine Default,13010958
+3,2119,Engine Default,7596292
+3,4056,Engine Default,7139583
+3,6519,Engine Default,10624250
+3,6405,Engine Default,11353375
+3,8134,Engine Default,7524542
+3,1320,Engine Default,4930791
+3,2725,Engine Default,12625959
+3,7359,Engine Default,10185083
+3,6580,Engine Default,12519250
+3,4552,Engine Default,12202791
+3,2243,Engine Default,7740125
+3,7053,Engine Default,8466916
+3,4561,Engine Default,10776291
+3,6804,Engine Default,7165000
+3,5878,Engine Default,8607167
+3,6233,Engine Default,2452750
+3,3780,Engine Default,8787750
+3,2472,Engine Default,14159167
+3,1359,Engine Default,7673708
+3,2887,Engine Default,7789042
+3,2478,Engine Default,7343416
+3,3800,Engine Default,10376125
+3,3822,Engine Default,9613500
+3,197,Engine Default,6492416
+3,7945,Engine Default,10843458
+3,2987,Engine Default,15055292
+3,4304,Engine Default,7249834
+3,4619,Engine Default,9300375
+3,67,Engine Default,4728167
+3,2386,Engine Default,6859000
+3,6864,Engine Default,12917208
+3,8758,Engine Default,13582083
+3,6049,Engine Default,13984292
+3,5220,Engine Default,18451250
+3,2056,Engine Default,12091750
+3,8445,Engine Default,18298208
+3,884,Engine Default,3381083
+3,7481,Engine Default,10085916
+3,6428,Engine Default,11786500
+3,950,Engine Quality,6547500
+3,8313,Engine Quality,14031375
+3,3517,Engine Quality,22390208
+3,614,Engine Quality,8530375
+3,1408,Engine Quality,7483750
+3,7104,Engine Quality,12724833
+3,6851,Engine Quality,13438500
+3,1144,Engine Quality,6930375
+3,3943,Engine Quality,8835750
+3,1486,Engine Quality,7324584
+3,6955,Engine Quality,13047375
+3,968,Engine Quality,7449083
+3,2028,Engine Quality,10360458
+3,3657,Engine Quality,11750292
+3,1013,Engine Quality,9742417
+3,6499,Engine Quality,12728042
+3,812,Engine Quality,13273667
+3,3622,Engine Quality,11435167
+3,763,Engine Quality,9633209
+3,2181,Engine Quality,11292625
+3,4744,Engine Quality,12033750
+3,6867,Engine Quality,11931667
+3,2363,Engine Quality,10137584
+3,8858,Engine Quality,8560083
+3,1929,Engine Quality,811958
+3,5054,Engine Quality,12793458
+3,2961,Engine Quality,6535666
+3,1688,Engine Quality,6752875
+3,3078,Engine Quality,7958125
+3,6101,Engine Quality,12065959
+3,1596,Engine Quality,8250125
+3,8974,Engine Quality,11549709
+3,1028,Engine Quality,11467417
+3,976,Engine Quality,7988125
+3,3374,Engine Quality,12188625
+3,8133,Engine Quality,9014417
+3,8711,Engine Quality,8155166
+3,7005,Engine Quality,11791666
+3,5146,Engine Quality,12261375
+3,7628,Engine Quality,15602792
+3,7424,Engine Quality,8281583
+3,5924,Engine Quality,13354375
+3,4911,Engine Quality,16683917
+3,4070,Engine Quality,14115708
+3,2945,Engine Quality,7086417
+3,3999,Engine Quality,11982209
+3,1341,Engine Quality,8495125
+3,4919,Engine Quality,9411708
+3,8604,Engine Quality,14755959
+3,8111,Engine Quality,9063292
+3,5627,Engine Quality,17045125
+3,7353,Engine Quality,11875958
+3,4717,Engine Quality,16190584
+3,1199,Engine Quality,9680917
+3,1934,Engine Quality,2650417
+3,8387,Engine Quality,9346417
+3,6850,Engine Quality,10650875
+3,2702,Engine Quality,10558292
+3,5604,Engine Quality,16729166
+3,2490,Engine Quality,10059083
+3,8011,Engine Quality,10443083
+3,6909,Engine Quality,11637375
+3,642,Engine Quality,8161625
+3,1271,Engine Quality,9059959
+3,5140,Engine Quality,10769125
+3,5572,Engine Quality,12565666
+3,5737,Engine Quality,10685375
+3,8137,Engine Quality,11083833
+3,7474,Engine Quality,8397209
+3,1126,Engine Quality,8485583
+3,1533,Engine Quality,8113166
+3,4422,Engine Quality,11031750
+3,7767,Engine Quality,9816500
+3,1064,Engine Quality,4036666
+3,994,Engine Quality,6332375
+3,5072,Engine Quality,10354334
+3,7301,Engine Quality,14297458
+3,4662,Engine Quality,12914875
+3,6320,Engine Quality,11564875
+3,5685,Engine Quality,18097417
+3,369,Engine Quality,9698833
+3,7564,Engine Quality,15749792
+3,5823,Engine Quality,18058208
+3,2753,Engine Quality,12965125
+3,1918,Engine Quality,2250000
+3,8088,Engine Quality,6086667
+3,965,Engine Quality,8844583
+3,3575,Engine Quality,15074875
+3,4709,Engine Quality,13860708
+3,2119,Engine Quality,9479250
+3,4056,Engine Quality,10485625
+3,6519,Engine Quality,14353709
+3,6405,Engine Quality,14310792
+3,8134,Engine Quality,10380750
+3,1320,Engine Quality,7439375
+3,2725,Engine Quality,12498750
+3,7359,Engine Quality,11090000
+3,6580,Engine Quality,13398459
+3,4552,Engine Quality,13042250
+3,2243,Engine Quality,9693959
+3,7053,Engine Quality,8467334
+3,4561,Engine Quality,13843500
+3,6804,Engine Quality,9401584
+3,5878,Engine Quality,12111792
+3,6233,Engine Quality,3531166
+3,3780,Engine Quality,11509666
+3,2472,Engine Quality,14893167
+3,1359,Engine Quality,8456167
+3,2887,Engine Quality,10282167
+3,2478,Engine Quality,9796917
+3,3800,Engine Quality,13707333
+3,3822,Engine Quality,10435000
+3,197,Engine Quality,9324209
+3,7945,Engine Quality,14191500
+3,2987,Engine Quality,16301834
+3,4304,Engine Quality,10015500
+3,4619,Engine Quality,13587500
+3,67,Engine Quality,6673083
+3,2386,Engine Quality,8865583
+3,6864,Engine Quality,17097000
+3,8758,Engine Quality,14431083
+3,6049,Engine Quality,20000208
+3,5220,Engine Quality,18687208
+3,2056,Engine Quality,12502125
+3,8445,Engine Quality,17906875
+3,884,Engine Quality,5502792
+3,7481,Engine Quality,13501250
+3,6428,Engine Quality,12225708
+3,950,Engine Baseline,10950167
+3,8313,Engine Baseline,23207708
+3,3517,Engine Baseline,38535000
+3,614,Engine Baseline,15319375
+3,1408,Engine Baseline,12092750
+3,7104,Engine Baseline,24204375
+3,6851,Engine Baseline,22932542
+3,1144,Engine Baseline,11561459
+3,3943,Engine Baseline,16375541
+3,1486,Engine Baseline,11714750
+3,6955,Engine Baseline,25017542
+3,968,Engine Baseline,13854083
+3,2028,Engine Baseline,17020458
+3,3657,Engine Baseline,22651917
+3,1013,Engine Baseline,16333458
+3,6499,Engine Baseline,21168125
+3,812,Engine Baseline,22106375
+3,3622,Engine Baseline,19508625
+3,763,Engine Baseline,15893667
+3,2181,Engine Baseline,19055042
+3,4744,Engine Baseline,19538417
+3,6867,Engine Baseline,19244125
+3,2363,Engine Baseline,17163667
+3,8858,Engine Baseline,14410958
+3,1929,Engine Baseline,1219959
+3,5054,Engine Baseline,24654791
+3,2961,Engine Baseline,10233334
+3,1688,Engine Baseline,9785834
+3,3078,Engine Baseline,13285041
+3,6101,Engine Baseline,19857958
+3,1596,Engine Baseline,13459167
+3,8974,Engine Baseline,18746375
+3,1028,Engine Baseline,19897625
+3,976,Engine Baseline,15490833
+3,3374,Engine Baseline,20502500
+3,8133,Engine Baseline,14398250
+3,8711,Engine Baseline,14697083
+3,7005,Engine Baseline,22311750
+3,5146,Engine Baseline,20642959
+3,7628,Engine Baseline,29792209
+3,7424,Engine Baseline,15041000
+3,5924,Engine Baseline,25121417
+3,4911,Engine Baseline,30376958
+3,4070,Engine Baseline,25933792
+3,2945,Engine Baseline,11677042
+3,3999,Engine Baseline,22935875
+3,1341,Engine Baseline,13695833
+3,4919,Engine Baseline,15602958
+3,8604,Engine Baseline,27977458
+3,8111,Engine Baseline,16841709
+3,5627,Engine Baseline,32193583
+3,7353,Engine Baseline,19666000
+3,4717,Engine Baseline,26889125
+3,1199,Engine Baseline,16147583
+3,1934,Engine Baseline,4567709
+3,8387,Engine Baseline,17221708
+3,6850,Engine Baseline,17854125
+3,2702,Engine Baseline,19911500
+3,5604,Engine Baseline,28509000
+3,2490,Engine Baseline,16486333
+3,8011,Engine Baseline,20105250
+3,6909,Engine Baseline,21494084
+3,642,Engine Baseline,13130708
+3,1271,Engine Baseline,16767208
+3,5140,Engine Baseline,17609250
+3,5572,Engine Baseline,22564542
+3,5737,Engine Baseline,19384916
+3,8137,Engine Baseline,17881000
+3,7474,Engine Baseline,14804875
+3,1126,Engine Baseline,13612458
+3,1533,Engine Baseline,14566292
+3,4422,Engine Baseline,18690125
+3,7767,Engine Baseline,15930375
+3,1064,Engine Baseline,6441958
+3,994,Engine Baseline,9949584
+3,5072,Engine Baseline,16615667
+3,7301,Engine Baseline,26059750
+3,4662,Engine Baseline,20902459
+3,6320,Engine Baseline,18893208
+3,5685,Engine Baseline,30659958
+3,369,Engine Baseline,17969833
+3,7564,Engine Baseline,29470750
+3,5823,Engine Baseline,33592792
+3,2753,Engine Baseline,25805791
+3,1918,Engine Baseline,3807333
+3,8088,Engine Baseline,11252500
+3,965,Engine Baseline,16197500
+3,3575,Engine Baseline,27448834
+3,4709,Engine Baseline,25723667
+3,2119,Engine Baseline,16148167
+3,4056,Engine Baseline,16793125
+3,6519,Engine Baseline,24027042
+3,6405,Engine Baseline,24377583
+3,8134,Engine Baseline,16649917
+3,1320,Engine Baseline,11997584
+3,2725,Engine Baseline,23741625
+3,7359,Engine Baseline,20724792
+3,6580,Engine Baseline,25163083
+3,4552,Engine Baseline,24083250
+3,2243,Engine Baseline,16695667
+3,7053,Engine Baseline,15670833
+3,4561,Engine Baseline,22937667
+3,6804,Engine Baseline,15618084
+3,5878,Engine Baseline,19815042
+3,6233,Engine Baseline,5717250
+3,3780,Engine Baseline,19360708
+3,2472,Engine Baseline,27496250
+3,1359,Engine Baseline,15783208
+3,2887,Engine Baseline,16994750
+3,2478,Engine Baseline,16635208
+3,3800,Engine Baseline,22818334
+3,3822,Engine Baseline,19057708
+3,197,Engine Baseline,14788792
+3,7945,Engine Baseline,23756750
+3,2987,Engine Baseline,29862333
+3,4304,Engine Baseline,16866875
+3,4619,Engine Baseline,21681916
+3,67,Engine Baseline,10592792
+3,2386,Engine Baseline,14998750
+3,6864,Engine Baseline,28531125
+3,8758,Engine Baseline,26893000
+3,6049,Engine Baseline,33053458
+3,5220,Engine Baseline,37745625
+3,2056,Engine Baseline,23882000
+3,8445,Engine Baseline,34985458
+3,884,Engine Baseline,8086750
+3,7481,Engine Baseline,22496833
+3,6428,Engine Baseline,22942208
+3,950,Font Off,532666
+3,8313,Font Off,1188875
+3,3517,Font Off,1735875
+3,614,Font Off,681333
+3,1408,Font Off,595875
+3,7104,Font Off,1052542
+3,6851,Font Off,1074542
+3,1144,Font Off,548750
+3,3943,Font Off,741208
+3,1486,Font Off,581959
+3,6955,Font Off,1139500
+3,968,Font Off,579500
+3,2028,Font Off,828541
+3,3657,Font Off,930792
+3,1013,Font Off,785542
+3,6499,Font Off,1014917
+3,812,Font Off,1042375
+3,3622,Font Off,916333
+3,763,Font Off,777916
+3,2181,Font Off,958709
+3,4744,Font Off,954708
+3,6867,Font Off,951834
+3,2363,Font Off,763375
+3,8858,Font Off,708583
+3,1929,Font Off,66834
+3,5054,Font Off,1030042
+3,2961,Font Off,530167
+3,1688,Font Off,548541
+3,3078,Font Off,632458
+3,6101,Font Off,945000
+3,1596,Font Off,642333
+3,8974,Font Off,898250
+3,1028,Font Off,1006041
+3,976,Font Off,629750
+3,3374,Font Off,924500
+3,8133,Font Off,708041
+3,8711,Font Off,652125
+3,7005,Font Off,939417
+3,5146,Font Off,981500
+3,7628,Font Off,1280625
+3,7424,Font Off,708083
+3,5924,Font Off,1029208
+3,4911,Font Off,1295959
+3,4070,Font Off,1114958
+3,2945,Font Off,553291
+3,3999,Font Off,962083
+3,1341,Font Off,702625
+3,4919,Font Off,753792
+3,8604,Font Off,1220208
+3,8111,Font Off,849750
+3,5627,Font Off,1712709
+3,7353,Font Off,1370750
+3,4717,Font Off,1328667
+3,1199,Font Off,912750
+3,1934,Font Off,205625
+3,8387,Font Off,805375
+3,6850,Font Off,1114250
+3,2702,Font Off,879833
+3,5604,Font Off,1343333
+3,2490,Font Off,776000
+3,8011,Font Off,838875
+3,6909,Font Off,946333
+3,642,Font Off,688917
+3,1271,Font Off,735583
+3,5140,Font Off,872875
+3,5572,Font Off,1030584
+3,5737,Font Off,878084
+3,8137,Font Off,894458
+3,7474,Font Off,686500
+3,1126,Font Off,767917
+3,1533,Font Off,628125
+3,4422,Font Off,843250
+3,7767,Font Off,796708
+3,1064,Font Off,318167
+3,994,Font Off,512166
+3,5072,Font Off,817500
+3,7301,Font Off,1182084
+3,4662,Font Off,1150917
+3,6320,Font Off,1012958
+3,5685,Font Off,1487875
+3,369,Font Off,790458
+3,7564,Font Off,1297584
+3,5823,Font Off,1493083
+3,2753,Font Off,1046583
+3,1918,Font Off,199292
+3,8088,Font Off,509459
+3,965,Font Off,735250
+3,3575,Font Off,1250500
+3,4709,Font Off,1170667
+3,2119,Font Off,845542
+3,4056,Font Off,794916
+3,6519,Font Off,1080916
+3,6405,Font Off,1109625
+3,8134,Font Off,773500
+3,1320,Font Off,633209
+3,2725,Font Off,963416
+3,7359,Font Off,886708
+3,6580,Font Off,1072125
+3,4552,Font Off,1061458
+3,2243,Font Off,743958
+3,7053,Font Off,682958
+3,4561,Font Off,1120833
+3,6804,Font Off,758875
+3,5878,Font Off,984084
+3,6233,Font Off,293667
+3,3780,Font Off,967583
+3,2472,Font Off,1257125
+3,1359,Font Off,720625
+3,2887,Font Off,842125
+3,2478,Font Off,879125
+3,3800,Font Off,1013792
+3,3822,Font Off,824708
+3,197,Font Off,770375
+3,7945,Font Off,1134250
+3,2987,Font Off,1337125
+3,4304,Font Off,836250
+3,4619,Font Off,1100334
+3,67,Font Off,546583
+3,2386,Font Off,707542
+3,6864,Font Off,1466250
+3,8758,Font Off,1165125
+3,6049,Font Off,1692916
+3,5220,Font Off,1550834
+3,2056,Font Off,1049625
+3,8445,Font Off,1466292
+3,884,Font Off,453584
+3,7481,Font Off,1143875
+3,6428,Font Off,911000
+3,950,Font Default,5061125
+3,8313,Font Default,11540417
+3,3517,Font Default,18242167
+3,614,Font Default,7090167
+3,1408,Font Default,6196833
+3,7104,Font Default,11566792
+3,6851,Font Default,11766833
+3,1144,Font Default,5410250
+3,3943,Font Default,7522416
+3,1486,Font Default,5179667
+3,6955,Font Default,10972083
+3,968,Font Default,5971500
+3,2028,Font Default,9133459
+3,3657,Font Default,8928084
+3,1013,Font Default,7568375
+3,6499,Font Default,9650417
+3,812,Font Default,8741917
+3,3622,Font Default,9576209
+3,763,Font Default,6649334
+3,2181,Font Default,8831417
+3,4744,Font Default,9429208
+3,6867,Font Default,9539167
+3,2363,Font Default,9840083
+3,8858,Font Default,6534125
+3,1929,Font Default,515125
+3,5054,Font Default,10320584
+3,2961,Font Default,6048916
+3,1688,Font Default,5752375
+3,3078,Font Default,7041750
+3,6101,Font Default,9940666
+3,1596,Font Default,6860958
+3,8974,Font Default,9097083
+3,1028,Font Default,7697291
+3,976,Font Default,6670250
+3,3374,Font Default,10746792
+3,8133,Font Default,7817667
+3,8711,Font Default,6666917
+3,7005,Font Default,9676208
+3,5146,Font Default,9279750
+3,7628,Font Default,12348125
+3,7424,Font Default,6316417
+3,5924,Font Default,11062167
+3,4911,Font Default,12838375
+3,4070,Font Default,12641583
+3,2945,Font Default,6378125
+3,3999,Font Default,9913667
+3,1341,Font Default,6678833
+3,4919,Font Default,7622000
+3,8604,Font Default,11398208
+3,8111,Font Default,7665958
+3,5627,Font Default,13220167
+3,7353,Font Default,9842500
+3,4717,Font Default,12368917
+3,1199,Font Default,7670042
+3,1934,Font Default,1773166
+3,8387,Font Default,7894209
+3,6850,Font Default,8943958
+3,2702,Font Default,8569709
+3,5604,Font Default,13575375
+3,2490,Font Default,7947708
+3,8011,Font Default,8769292
+3,6909,Font Default,9213667
+3,642,Font Default,6713042
+3,1271,Font Default,7413167
+3,5140,Font Default,8571000
+3,5572,Font Default,10488542
+3,5737,Font Default,9210958
+3,8137,Font Default,9222542
+3,7474,Font Default,6483708
+3,1126,Font Default,5620209
+3,1533,Font Default,6658291
+3,4422,Font Default,8356167
+3,7767,Font Default,7986083
+3,1064,Font Default,3781083
+3,994,Font Default,5007500
+3,5072,Font Default,8581000
+3,7301,Font Default,11502125
+3,4662,Font Default,9480792
+3,6320,Font Default,9419000
+3,5685,Font Default,13439334
+3,369,Font Default,7237750
+3,7564,Font Default,11822458
+3,5823,Font Default,14417958
+3,2753,Font Default,10886542
+3,1918,Font Default,1698959
+3,8088,Font Default,4799125
+3,965,Font Default,7994416
+3,3575,Font Default,11838167
+3,4709,Font Default,10994792
+3,2119,Font Default,8560542
+3,4056,Font Default,8792583
+3,6519,Font Default,11515417
+3,6405,Font Default,11729625
+3,8134,Font Default,8617375
+3,1320,Font Default,6079916
+3,2725,Font Default,10150417
+3,7359,Font Default,9843792
+3,6580,Font Default,10315417
+3,4552,Font Default,9746000
+3,2243,Font Default,8931041
+3,7053,Font Default,6684459
+3,4561,Font Default,10796625
+3,6804,Font Default,7759625
+3,5878,Font Default,9037250
+3,6233,Font Default,2652417
+3,3780,Font Default,8846333
+3,2472,Font Default,11151916
+3,1359,Font Default,7122791
+3,2887,Font Default,9542708
+3,2478,Font Default,7527584
+3,3800,Font Default,12541959
+3,3822,Font Default,7812584
+3,197,Font Default,7110958
+3,7945,Font Default,11834000
+3,2987,Font Default,13277083
+3,4304,Font Default,8343833
+3,4619,Font Default,10039625
+3,67,Font Default,5679417
+3,2386,Font Default,7384000
+3,6864,Font Default,13201042
+3,8758,Font Default,11507167
+3,6049,Font Default,15739917
+3,5220,Font Default,14707041
+3,2056,Font Default,10020542
+3,8445,Font Default,13154292
+3,884,Font Default,4389625
+3,7481,Font Default,11165666
+3,6428,Font Default,9458334
+3,950,Font Quality,1958792
+3,8313,Font Quality,4359875
+3,3517,Font Quality,6920083
+3,614,Font Quality,2719417
+3,1408,Font Quality,2294250
+3,7104,Font Quality,3916875
+3,6851,Font Quality,4077750
+3,1144,Font Quality,2044417
+3,3943,Font Quality,2773500
+3,1486,Font Quality,2120250
+3,6955,Font Quality,3835666
+3,968,Font Quality,2242250
+3,2028,Font Quality,3263583
+3,3657,Font Quality,3525583
+3,1013,Font Quality,3070125
+3,6499,Font Quality,3969542
+3,812,Font Quality,4003792
+3,3622,Font Quality,3517542
+3,763,Font Quality,2796209
+3,2181,Font Quality,3383875
+3,4744,Font Quality,3544334
+3,6867,Font Quality,3537667
+3,2363,Font Quality,2900209
+3,8858,Font Quality,2640500
+3,1929,Font Quality,249875
+3,5054,Font Quality,3888250
+3,2961,Font Quality,1933875
+3,1688,Font Quality,2043084
+3,3078,Font Quality,2425792
+3,6101,Font Quality,3546708
+3,1596,Font Quality,2501708
+3,8974,Font Quality,3420042
+3,1028,Font Quality,3326458
+3,976,Font Quality,2456791
+3,3374,Font Quality,3623000
+3,8133,Font Quality,2698916
+3,8711,Font Quality,2462375
+3,7005,Font Quality,3626250
+3,5146,Font Quality,3709000
+3,7628,Font Quality,4885292
+3,7424,Font Quality,2445708
+3,5924,Font Quality,4109917
+3,4911,Font Quality,5158875
+3,4070,Font Quality,4254167
+3,2945,Font Quality,2058792
+3,3999,Font Quality,3674000
+3,1341,Font Quality,2621833
+3,4919,Font Quality,2921750
+3,8604,Font Quality,4555584
+3,8111,Font Quality,2813375
+3,5627,Font Quality,5214709
+3,7353,Font Quality,3824458
+3,4717,Font Quality,4910834
+3,1199,Font Quality,2871250
+3,1934,Font Quality,835334
+3,8387,Font Quality,2874333
+3,6850,Font Quality,3338583
+3,2702,Font Quality,3191500
+3,5604,Font Quality,5000875
+3,2490,Font Quality,3009709
+3,8011,Font Quality,3181667
+3,6909,Font Quality,3554292
+3,642,Font Quality,2506750
+3,1271,Font Quality,2847167
+3,5140,Font Quality,3275084
+3,5572,Font Quality,3891833
+3,5737,Font Quality,3282208
+3,8137,Font Quality,3534750
+3,7474,Font Quality,2545875
+3,1126,Font Quality,2629333
+3,1533,Font Quality,2518708
+3,4422,Font Quality,3330000
+3,7767,Font Quality,3097541
+3,1064,Font Quality,1292667
+3,994,Font Quality,1832750
+3,5072,Font Quality,3079375
+3,7301,Font Quality,4356833
+3,4662,Font Quality,4057625
+3,6320,Font Quality,3626208
+3,5685,Font Quality,5803375
+3,369,Font Quality,2954333
+3,7564,Font Quality,4830292
+3,5823,Font Quality,5664708
+3,2753,Font Quality,3809250
+3,1918,Font Quality,678167
+3,8088,Font Quality,1856208
+3,965,Font Quality,2726667
+3,3575,Font Quality,4555500
+3,4709,Font Quality,4506958
+3,2119,Font Quality,2781292
+3,4056,Font Quality,3183541
+3,6519,Font Quality,4339500
+3,6405,Font Quality,4368916
+3,8134,Font Quality,3058584
+3,1320,Font Quality,2322458
+3,2725,Font Quality,3718125
+3,7359,Font Quality,3396958
+3,6580,Font Quality,4105792
+3,4552,Font Quality,4100208
+3,2243,Font Quality,2830708
+3,7053,Font Quality,2585666
+3,4561,Font Quality,4229417
+3,6804,Font Quality,2876875
+3,5878,Font Quality,3735666
+3,6233,Font Quality,1070917
+3,3780,Font Quality,3511625
+3,2472,Font Quality,4456417
+3,1359,Font Quality,2699750
+3,2887,Font Quality,3128375
+3,2478,Font Quality,2993750
+3,3800,Font Quality,3919292
+3,3822,Font Quality,3183375
+3,197,Font Quality,2886709
+3,7945,Font Quality,4412917
+3,2987,Font Quality,4924042
+3,4304,Font Quality,3043042
+3,4619,Font Quality,4063833
+3,67,Font Quality,2016292
+3,2386,Font Quality,2653250
+3,6864,Font Quality,5062125
+3,8758,Font Quality,4292375
+3,6049,Font Quality,6387459
+3,5220,Font Quality,5662625
+3,2056,Font Quality,3854083
+3,8445,Font Quality,5227208
+3,884,Font Quality,1748166
+3,7481,Font Quality,4058542
+3,6428,Font Quality,3674458
+3,950,Font All,6238917
+3,8313,Font All,14025500
+3,3517,Font All,22035375
+3,614,Font All,8742708
+3,1408,Font All,7244459
+3,7104,Font All,14000500
+3,6851,Font All,14261500
+3,1144,Font All,6591042
+3,3943,Font All,9260583
+3,1486,Font All,6532625
+3,6955,Font All,13131334
+3,968,Font All,7440125
+3,2028,Font All,11275416
+3,3657,Font All,11064292
+3,1013,Font All,9215750
+3,6499,Font All,12214417
+3,812,Font All,10921584
+3,3622,Font All,11454042
+3,763,Font All,8197958
+3,2181,Font All,10865625
+3,4744,Font All,11622625
+3,6867,Font All,11813750
+3,2363,Font All,11355041
+3,8858,Font All,8277750
+3,1929,Font All,670792
+3,5054,Font All,12539125
+3,2961,Font All,7346042
+3,1688,Font All,6818167
+3,3078,Font All,8696417
+3,6101,Font All,12798541
+3,1596,Font All,8701750
+3,8974,Font All,12052584
+3,1028,Font All,10339875
+3,976,Font All,8433042
+3,3374,Font All,12956250
+3,8133,Font All,9632833
+3,8711,Font All,8053625
+3,7005,Font All,12057416
+3,5146,Font All,11458042
+3,7628,Font All,15593042
+3,7424,Font All,8415292
+3,5924,Font All,14750875
+3,4911,Font All,18045791
+3,4070,Font All,17508916
+3,2945,Font All,8747583
+3,3999,Font All,14084458
+3,1341,Font All,8958167
+3,4919,Font All,10010208
+3,8604,Font All,15053625
+3,8111,Font All,9939166
+3,5627,Font All,17780791
+3,7353,Font All,13287166
+3,4717,Font All,16109208
+3,1199,Font All,9859375
+3,1934,Font All,2317584
+3,8387,Font All,10326791
+3,6850,Font All,11551250
+3,2702,Font All,10902667
+3,5604,Font All,17404458
+3,2490,Font All,10190125
+3,8011,Font All,11048625
+3,6909,Font All,11810792
+3,642,Font All,8548542
+3,1271,Font All,9102959
+3,5140,Font All,10787750
+3,5572,Font All,13033208
+3,5737,Font All,11236375
+3,8137,Font All,11145875
+3,7474,Font All,7960250
+3,1126,Font All,7334166
+3,1533,Font All,8350417
+3,4422,Font All,10542709
+3,7767,Font All,10000834
+3,1064,Font All,4549458
+3,994,Font All,6170000
+3,5072,Font All,10595375
+3,7301,Font All,14257958
+3,4662,Font All,12096291
+3,6320,Font All,11808083
+3,5685,Font All,17371875
+3,369,Font All,9113875
+3,7564,Font All,15146833
+3,5823,Font All,18148042
+3,2753,Font All,14141291
+3,1918,Font All,2324084
+3,8088,Font All,6045250
+3,965,Font All,9918791
+3,3575,Font All,15756166
+3,4709,Font All,14843417
+3,2119,Font All,10485292
+3,4056,Font All,11151500
+3,6519,Font All,14308750
+3,6405,Font All,14523916
+3,8134,Font All,10730625
+3,1320,Font All,7509000
+3,2725,Font All,12524041
+3,7359,Font All,11849958
+3,6580,Font All,12933375
+3,4552,Font All,12239833
+3,2243,Font All,11006583
+3,7053,Font All,8052000
+3,4561,Font All,13233334
+3,6804,Font All,9598292
+3,5878,Font All,11601792
+3,6233,Font All,3446667
+3,3780,Font All,11118500
+3,2472,Font All,14017333
+3,1359,Font All,8751666
+3,2887,Font All,11729333
+3,2478,Font All,9102917
+3,3800,Font All,14998917
+3,3822,Font All,10160916
+3,197,Font All,8946375
+3,7945,Font All,15006917
+3,2987,Font All,17094416
+3,4304,Font All,10411959
+3,4619,Font All,12516208
+3,67,Font All,7030875
+3,2386,Font All,9003250
+3,6864,Font All,15967541
+3,8758,Font All,14312958
+3,6049,Font All,19939083
+3,5220,Font All,18397625
+3,2056,Font All,12453167
+3,8445,Font All,15962250
+3,884,Font All,5486833
+3,7481,Font All,13934042
+3,6428,Font All,12082666
+3,950,Default + extraction,5722667
+3,8313,Default + extraction,12398208
+3,3517,Default + extraction,20033292
+3,614,Default + extraction,7722458
+3,1408,Default + extraction,6720333
+3,7104,Default + extraction,12408084
+3,6851,Default + extraction,12871500
+3,1144,Default + extraction,5867375
+3,3943,Default + extraction,8181750
+3,1486,Default + extraction,5802750
+3,6955,Default + extraction,12006125
+3,968,Default + extraction,6600667
+3,2028,Default + extraction,10126583
+3,3657,Default + extraction,9798667
+3,1013,Default + extraction,8279333
+3,6499,Default + extraction,10609625
+3,812,Default + extraction,9959959
+3,3622,Default + extraction,10340417
+3,763,Default + extraction,7392083
+3,2181,Default + extraction,9610083
+3,4744,Default + extraction,10471416
+3,6867,Default + extraction,10310750
+3,2363,Default + extraction,10432875
+3,8858,Default + extraction,7264250
+3,1929,Default + extraction,636375
+3,5054,Default + extraction,11343292
+3,2961,Default + extraction,6703959
+3,1688,Default + extraction,6367417
+3,3078,Default + extraction,7618292
+3,6101,Default + extraction,10955125
+3,1596,Default + extraction,7610833
+3,8974,Default + extraction,10374167
+3,1028,Default + extraction,8715917
+3,976,Default + extraction,7317834
+3,3374,Default + extraction,11788583
+3,8133,Default + extraction,8627041
+3,8711,Default + extraction,7584000
+3,7005,Default + extraction,10538084
+3,5146,Default + extraction,10253166
+3,7628,Default + extraction,13653458
+3,7424,Default + extraction,6959417
+3,5924,Default + extraction,12204083
+3,4911,Default + extraction,14043666
+3,4070,Default + extraction,13342375
+3,2945,Default + extraction,7050333
+3,3999,Default + extraction,10675000
+3,1341,Default + extraction,7612250
+3,4919,Default + extraction,8098083
+3,8604,Default + extraction,12502542
+3,8111,Default + extraction,8296000
+3,5627,Default + extraction,14500500
+3,7353,Default + extraction,10689959
+3,4717,Default + extraction,13286334
+3,1199,Default + extraction,8558125
+3,1934,Default + extraction,1883709
+3,8387,Default + extraction,8600416
+3,6850,Default + extraction,9961958
+3,2702,Default + extraction,9352917
+3,5604,Default + extraction,14924959
+3,2490,Default + extraction,8719208
+3,8011,Default + extraction,9593458
+3,6909,Default + extraction,10154750
+3,642,Default + extraction,7331500
+3,1271,Default + extraction,7891042
+3,5140,Default + extraction,9585042
+3,5572,Default + extraction,11480333
+3,5737,Default + extraction,10116417
+3,8137,Default + extraction,10095500
+3,7474,Default + extraction,7264125
+3,1126,Default + extraction,6440584
+3,1533,Default + extraction,7771750
+3,4422,Default + extraction,9626041
+3,7767,Default + extraction,9099417
+3,1064,Default + extraction,4222500
+3,994,Default + extraction,5689709
+3,5072,Default + extraction,9508250
+3,7301,Default + extraction,13109500
+3,4662,Default + extraction,10422208
+3,6320,Default + extraction,10306458
+3,5685,Default + extraction,15247375
+3,369,Default + extraction,7922750
+3,7564,Default + extraction,13141084
+3,5823,Default + extraction,15638208
+3,2753,Default + extraction,11824000
+3,1918,Default + extraction,1974666
+3,8088,Default + extraction,5384917
+3,965,Default + extraction,8808708
+3,3575,Default + extraction,13013334
+3,4709,Default + extraction,12232167
+3,2119,Default + extraction,9198500
+3,4056,Default + extraction,9914250
+3,6519,Default + extraction,12989875
+3,6405,Default + extraction,12568625
+3,8134,Default + extraction,9507541
+3,1320,Default + extraction,6790750
+3,2725,Default + extraction,11117791
+3,7359,Default + extraction,10542541
+3,6580,Default + extraction,11413958
+3,4552,Default + extraction,11005333
+3,2243,Default + extraction,9679417
+3,7053,Default + extraction,7099875
+3,4561,Default + extraction,11651041
+3,6804,Default + extraction,8585791
+3,5878,Default + extraction,10122250
+3,6233,Default + extraction,3013125
+3,3780,Default + extraction,9665167
+3,2472,Default + extraction,12428875
+3,1359,Default + extraction,7957417
+3,2887,Default + extraction,10197000
+3,2478,Default + extraction,8121333
+3,3800,Default + extraction,13531750
+3,3822,Default + extraction,8912875
+3,197,Default + extraction,8009333
+3,7945,Default + extraction,13052125
+3,2987,Default + extraction,14608542
+3,4304,Default + extraction,9450792
+3,4619,Default + extraction,11370500
+3,67,Default + extraction,6515916
+3,2386,Default + extraction,7798584
+3,6864,Default + extraction,14318166
+3,8758,Default + extraction,12686334
+3,6049,Default + extraction,17216000
+3,5220,Default + extraction,16510250
+3,2056,Default + extraction,10766917
+3,8445,Default + extraction,14421833
+3,884,Default + extraction,4751250
+3,7481,Default + extraction,12456292
+3,6428,Default + extraction,10671333
+3,950,Quality + extraction,2448667
+3,8313,Quality + extraction,5339041
+3,3517,Quality + extraction,8655250
+3,614,Quality + extraction,3190750
+3,1408,Quality + extraction,2865208
+3,7104,Quality + extraction,4853917
+3,6851,Quality + extraction,5049292
+3,1144,Quality + extraction,2615416
+3,3943,Quality + extraction,3411875
+3,1486,Quality + extraction,2722750
+3,6955,Quality + extraction,4989417
+3,968,Quality + extraction,2863875
+3,2028,Quality + extraction,3963667
+3,3657,Quality + extraction,4483167
+3,1013,Quality + extraction,3735041
+3,6499,Quality + extraction,4954916
+3,812,Quality + extraction,4928417
+3,3622,Quality + extraction,4324458
+3,763,Quality + extraction,3566625
+3,2181,Quality + extraction,4226458
+3,4744,Quality + extraction,4557917
+3,6867,Quality + extraction,4520834
+3,2363,Quality + extraction,3736584
+3,8858,Quality + extraction,3411333
+3,1929,Quality + extraction,319708
+3,5054,Quality + extraction,4849708
+3,2961,Quality + extraction,2516625
+3,1688,Quality + extraction,2577041
+3,3078,Quality + extraction,3065000
+3,6101,Quality + extraction,4444208
+3,1596,Quality + extraction,3004833
+3,8974,Quality + extraction,4201459
+3,1028,Quality + extraction,4522083
+3,976,Quality + extraction,3141292
+3,3374,Quality + extraction,4619209
+3,8133,Quality + extraction,3434375
+3,8711,Quality + extraction,3123625
+3,7005,Quality + extraction,4262083
+3,5146,Quality + extraction,4823458
+3,7628,Quality + extraction,5816250
+3,7424,Quality + extraction,3292750
+3,5924,Quality + extraction,5177625
+3,4911,Quality + extraction,6454334
+3,4070,Quality + extraction,5222667
+3,2945,Quality + extraction,2702500
+3,3999,Quality + extraction,4661458
+3,1341,Quality + extraction,3362834
+3,4919,Quality + extraction,3525417
+3,8604,Quality + extraction,5661750
+3,8111,Quality + extraction,3520583
+3,5627,Quality + extraction,6483083
+3,7353,Quality + extraction,4775458
+3,4717,Quality + extraction,6039709
+3,1199,Quality + extraction,3780291
+3,1934,Quality + extraction,1091750
+3,8387,Quality + extraction,3731041
+3,6850,Quality + extraction,4169375
+3,2702,Quality + extraction,4125458
+3,5604,Quality + extraction,6607209
+3,2490,Quality + extraction,3886542
+3,8011,Quality + extraction,4012417
+3,6909,Quality + extraction,4466041
+3,642,Quality + extraction,3138375
+3,1271,Quality + extraction,3564625
+3,5140,Quality + extraction,3990834
+3,5572,Quality + extraction,4846667
+3,5737,Quality + extraction,4123959
+3,8137,Quality + extraction,4372875
+3,7474,Quality + extraction,3150792
+3,1126,Quality + extraction,3278875
+3,1533,Quality + extraction,3144541
+3,4422,Quality + extraction,4234583
+3,7767,Quality + extraction,3705083
+3,1064,Quality + extraction,1493333
+3,994,Quality + extraction,2327541
+3,5072,Quality + extraction,3697375
+3,7301,Quality + extraction,5520625
+3,4662,Quality + extraction,4777458
+3,6320,Quality + extraction,4420875
+3,5685,Quality + extraction,6974709
+3,369,Quality + extraction,3808792
+3,7564,Quality + extraction,5786416
+3,5823,Quality + extraction,6999208
+3,2753,Quality + extraction,4915666
+3,1918,Quality + extraction,912167
+3,8088,Quality + extraction,2383292
+3,965,Quality + extraction,3416917
+3,3575,Quality + extraction,5702250
+3,4709,Quality + extraction,5314291
+3,2119,Quality + extraction,3639875
+3,4056,Quality + extraction,4096834
+3,6519,Quality + extraction,5659083
+3,6405,Quality + extraction,5388291
+3,8134,Quality + extraction,3780625
+3,1320,Quality + extraction,2870791
+3,2725,Quality + extraction,4488500
+3,7359,Quality + extraction,4178583
+3,6580,Quality + extraction,4929625
+3,4552,Quality + extraction,5021542
+3,2243,Quality + extraction,3682083
+3,7053,Quality + extraction,3290417
+3,4561,Quality + extraction,6170666
+3,6804,Quality + extraction,4989625
+3,5878,Quality + extraction,6359709
+3,6233,Quality + extraction,1753459
+3,3780,Quality + extraction,4676042
+3,2472,Quality + extraction,5908375
+3,1359,Quality + extraction,3426583
+3,2887,Quality + extraction,4064458
+3,2478,Quality + extraction,3820583
+3,3800,Quality + extraction,5206834
+3,3822,Quality + extraction,4073083
+3,197,Quality + extraction,3712000
+3,7945,Quality + extraction,5427375
+3,2987,Quality + extraction,6359083
+3,4304,Quality + extraction,3888667
+3,4619,Quality + extraction,5101333
+3,67,Quality + extraction,2688416
+3,2386,Quality + extraction,3445583
+3,6864,Quality + extraction,6707625
+3,8758,Quality + extraction,5483375
+3,6049,Quality + extraction,7812083
+3,5220,Quality + extraction,7038667
+3,2056,Quality + extraction,4905375
+3,8445,Quality + extraction,6680833
+3,884,Quality + extraction,2185083
+3,7481,Quality + extraction,5351125
+3,6428,Quality + extraction,4702208
+3,950,All + extraction,6874750
+3,8313,All + extraction,15141459
+3,3517,All + extraction,23907584
+3,614,All + extraction,9537625
+3,1408,All + extraction,8062750
+3,7104,All + extraction,15362750
+3,6851,All + extraction,15265250
+3,1144,All + extraction,7175875
+3,3943,All + extraction,9662250
+3,1486,All + extraction,7109500
+3,6955,All + extraction,14033125
+3,968,All + extraction,8057584
+3,2028,All + extraction,11970708
+3,3657,All + extraction,11809416
+3,1013,All + extraction,10172833
+3,6499,All + extraction,13380125
+3,812,All + extraction,12266542
+3,3622,All + extraction,12212833
+3,763,All + extraction,9010542
+3,2181,All + extraction,12245750
+3,4744,All + extraction,12844416
+3,6867,All + extraction,12434875
+3,2363,All + extraction,12460833
+3,8858,All + extraction,9074334
+3,1929,All + extraction,771666
+3,5054,All + extraction,13482583
+3,2961,All + extraction,8019834
+3,1688,All + extraction,7648000
+3,3078,All + extraction,9186708
+3,6101,All + extraction,13476458
+3,1596,All + extraction,8981416
+3,8974,All + extraction,12554667
+3,1028,All + extraction,10803250
+3,976,All + extraction,8652792
+3,3374,All + extraction,13714958
+3,8133,All + extraction,10252292
+3,8711,All + extraction,8868583
+3,7005,All + extraction,12772917
+3,5146,All + extraction,12622833
+3,7628,All + extraction,16500708
+3,7424,All + extraction,8437625
+3,5924,All + extraction,14757291
+3,4911,All + extraction,17103000
+3,4070,All + extraction,15754292
+3,2945,All + extraction,8182042
+3,3999,All + extraction,13049167
+3,1341,All + extraction,9165083
+3,4919,All + extraction,10110375
+3,8604,All + extraction,15407084
+3,8111,All + extraction,10199000
+3,5627,All + extraction,17770916
+3,7353,All + extraction,13384000
+3,4717,All + extraction,16580875
+3,1199,All + extraction,10459542
+3,1934,All + extraction,2639375
+3,8387,All + extraction,10837041
+3,6850,All + extraction,12590708
+3,2702,All + extraction,12023083
+3,5604,All + extraction,18449459
+3,2490,All + extraction,10799542
+3,8011,All + extraction,11707333
+3,6909,All + extraction,12277375
+3,642,All + extraction,8867000
+3,1271,All + extraction,9946125
+3,5140,All + extraction,11714625
+3,5572,All + extraction,13702584
+3,5737,All + extraction,12295791
+3,8137,All + extraction,12283125
+3,7474,All + extraction,8709833
+3,1126,All + extraction,7984000
+3,1533,All + extraction,9049666
+3,4422,All + extraction,11182958
+3,7767,All + extraction,10697167
+3,1064,All + extraction,4903666
+3,994,All + extraction,6841208
+3,5072,All + extraction,11110667
+3,7301,All + extraction,15445500
+3,4662,All + extraction,13181584
+3,6320,All + extraction,12800584
+3,5685,All + extraction,18453250
+3,369,All + extraction,9668291
+3,7564,All + extraction,16598166
+3,5823,All + extraction,19457625
+3,2753,All + extraction,14189709
+3,1918,All + extraction,2351250
+3,8088,All + extraction,6503875
+3,965,All + extraction,10502541
+3,3575,All + extraction,15830917
+3,4709,All + extraction,14909167
+3,2119,All + extraction,10974083
+3,4056,All + extraction,11724292
+3,6519,All + extraction,15668041
+3,6405,All + extraction,15502459
+3,8134,All + extraction,11257458
+3,1320,All + extraction,8269916
+3,2725,All + extraction,13319375
+3,7359,All + extraction,12715500
+3,6580,All + extraction,14095958
+3,4552,All + extraction,13426584
+3,2243,All + extraction,11471958
+3,7053,All + extraction,8665125
+3,4561,All + extraction,14286083
+3,6804,All + extraction,10156917
+3,5878,All + extraction,12282041
+3,6233,All + extraction,3730750
+3,3780,All + extraction,12052083
+3,2472,All + extraction,15250500
+3,1359,All + extraction,9633458
+3,2887,All + extraction,12386416
+3,2478,All + extraction,9922250
+3,3800,All + extraction,15708708
+3,3822,All + extraction,10697625
+3,197,All + extraction,9596875
+3,7945,All + extraction,15743084
+3,2987,All + extraction,17838583
+3,4304,All + extraction,11472375
+3,4619,All + extraction,13746459
+3,67,All + extraction,7610459
+3,2386,All + extraction,9818375
+3,6864,All + extraction,17694792
+3,8758,All + extraction,15086709
+3,6049,All + extraction,20992000
+3,5220,All + extraction,19983333
+3,2056,All + extraction,13575500
+3,8445,All + extraction,17604083
+3,884,All + extraction,6074667
+3,7481,All + extraction,14991875
+3,6428,All + extraction,12870958
+4,950,All + extraction,6677375
+4,8313,All + extraction,15303750
+4,3517,All + extraction,24156084
+4,614,All + extraction,9293125
+4,1408,All + extraction,8150416
+4,7104,All + extraction,15024791
+4,6851,All + extraction,15188292
+4,1144,All + extraction,7217000
+4,3943,All + extraction,9819458
+4,1486,All + extraction,7032167
+4,6955,All + extraction,13965667
+4,968,All + extraction,8122042
+4,2028,All + extraction,11903417
+4,3657,All + extraction,12193041
+4,1013,All + extraction,10019750
+4,6499,All + extraction,13195834
+4,812,All + extraction,12440542
+4,3622,All + extraction,12392458
+4,763,All + extraction,8858458
+4,2181,All + extraction,11981834
+4,4744,All + extraction,12553750
+4,6867,All + extraction,12625334
+4,2363,All + extraction,12136500
+4,8858,All + extraction,9197375
+4,1929,All + extraction,746000
+4,5054,All + extraction,13804292
+4,2961,All + extraction,7744375
+4,1688,All + extraction,7606833
+4,3078,All + extraction,9185291
+4,6101,All + extraction,13349541
+4,1596,All + extraction,9048667
+4,8974,All + extraction,12310833
+4,1028,All + extraction,10820417
+4,976,All + extraction,8876625
+4,3374,All + extraction,13632625
+4,8133,All + extraction,10185250
+4,8711,All + extraction,8821833
+4,7005,All + extraction,12962500
+4,5146,All + extraction,12699375
+4,7628,All + extraction,16596000
+4,7424,All + extraction,8699875
+4,5924,All + extraction,14774250
+4,4911,All + extraction,17241750
+4,4070,All + extraction,16143333
+4,2945,All + extraction,8408708
+4,3999,All + extraction,13130541
+4,1341,All + extraction,9310542
+4,4919,All + extraction,9862750
+4,8604,All + extraction,15210208
+4,8111,All + extraction,9837958
+4,5627,All + extraction,17795625
+4,7353,All + extraction,13134708
+4,4717,All + extraction,16347083
+4,1199,All + extraction,10440292
+4,1934,All + extraction,2454250
+4,8387,All + extraction,10506167
+4,6850,All + extraction,12017541
+4,2702,All + extraction,11351166
+4,5604,All + extraction,17877709
+4,2490,All + extraction,10950125
+4,8011,All + extraction,11785667
+4,6909,All + extraction,12288041
+4,642,All + extraction,8938959
+4,1271,All + extraction,9824875
+4,5140,All + extraction,11604334
+4,5572,All + extraction,13605875
+4,5737,All + extraction,12155792
+4,8137,All + extraction,12240125
+4,7474,All + extraction,8665541
+4,1126,All + extraction,7953042
+4,1533,All + extraction,9138084
+4,4422,All + extraction,11578625
+4,7767,All + extraction,10990750
+4,1064,All + extraction,4873000
+4,994,All + extraction,6989833
+4,5072,All + extraction,10966917
+4,7301,All + extraction,15635459
+4,4662,All + extraction,12918750
+4,6320,All + extraction,12499292
+4,5685,All + extraction,18845334
+4,369,All + extraction,9914292
+4,7564,All + extraction,16496459
+4,5823,All + extraction,19187125
+4,2753,All + extraction,14290292
+4,1918,All + extraction,2494334
+4,8088,All + extraction,6616958
+4,965,All + extraction,10510209
+4,3575,All + extraction,15681125
+4,4709,All + extraction,15059125
+4,2119,All + extraction,10899750
+4,4056,All + extraction,11734333
+4,6519,All + extraction,15783167
+4,6405,All + extraction,15221000
+4,8134,All + extraction,11190458
+4,1320,All + extraction,8217042
+4,2725,All + extraction,13267917
+4,7359,All + extraction,12681167
+4,6580,All + extraction,13855416
+4,4552,All + extraction,13312500
+4,2243,All + extraction,11644000
+4,7053,All + extraction,8878333
+4,4561,All + extraction,14341084
+4,6804,All + extraction,10189708
+4,5878,All + extraction,12494208
+4,6233,All + extraction,3589208
+4,3780,All + extraction,11644292
+4,2472,All + extraction,15546833
+4,1359,All + extraction,9727333
+4,2887,All + extraction,12450667
+4,2478,All + extraction,9908333
+4,3800,All + extraction,15919708
+4,3822,All + extraction,10700708
+4,197,All + extraction,9812458
+4,7945,All + extraction,15897584
+4,2987,All + extraction,17684750
+4,4304,All + extraction,11092125
+4,4619,All + extraction,13768833
+4,67,All + extraction,7504291
+4,2386,All + extraction,9500625
+4,6864,All + extraction,17358042
+4,8758,All + extraction,15267750
+4,6049,All + extraction,20892708
+4,5220,All + extraction,19663917
+4,2056,All + extraction,13213083
+4,8445,All + extraction,17389125
+4,884,All + extraction,5983542
+4,7481,All + extraction,15121625
+4,6428,All + extraction,12819500
+4,950,Quality + extraction,2671792
+4,8313,Quality + extraction,5349250
+4,3517,Quality + extraction,8632958
+4,614,Quality + extraction,3470292
+4,1408,Quality + extraction,2906583
+4,7104,Quality + extraction,4946500
+4,6851,Quality + extraction,5082334
+4,1144,Quality + extraction,2617666
+4,3943,Quality + extraction,3590958
+4,1486,Quality + extraction,2770958
+4,6955,Quality + extraction,4914041
+4,968,Quality + extraction,2874666
+4,2028,Quality + extraction,4077542
+4,3657,Quality + extraction,4567250
+4,1013,Quality + extraction,3851542
+4,6499,Quality + extraction,5036417
+4,812,Quality + extraction,4947166
+4,3622,Quality + extraction,4297042
+4,763,Quality + extraction,3545292
+4,2181,Quality + extraction,4263917
+4,4744,Quality + extraction,4606625
+4,6867,Quality + extraction,4301042
+4,2363,Quality + extraction,3583209
+4,8858,Quality + extraction,3488666
+4,1929,Quality + extraction,296208
+4,5054,Quality + extraction,4823542
+4,2961,Quality + extraction,2423333
+4,1688,Quality + extraction,2514459
+4,3078,Quality + extraction,2999750
+4,6101,Quality + extraction,4384834
+4,1596,Quality + extraction,3216084
+4,8974,Quality + extraction,4148458
+4,1028,Quality + extraction,4310417
+4,976,Quality + extraction,3085958
+4,3374,Quality + extraction,4546666
+4,8133,Quality + extraction,3307291
+4,8711,Quality + extraction,2966500
+4,7005,Quality + extraction,4357208
+4,5146,Quality + extraction,4785084
+4,7628,Quality + extraction,5982250
+4,7424,Quality + extraction,3250500
+4,5924,Quality + extraction,5068000
+4,4911,Quality + extraction,6640500
+4,4070,Quality + extraction,5536583
+4,2945,Quality + extraction,2758208
+4,3999,Quality + extraction,4754959
+4,1341,Quality + extraction,3329209
+4,4919,Quality + extraction,3666958
+4,8604,Quality + extraction,5528667
+4,8111,Quality + extraction,3489250
+4,5627,Quality + extraction,6504000
+4,7353,Quality + extraction,4601583
+4,4717,Quality + extraction,5964625
+4,1199,Quality + extraction,3657208
+4,1934,Quality + extraction,1069750
+4,8387,Quality + extraction,3616708
+4,6850,Quality + extraction,4070667
+4,2702,Quality + extraction,4026958
+4,5604,Quality + extraction,6413875
+4,2490,Quality + extraction,3781250
+4,8011,Quality + extraction,3930750
+4,6909,Quality + extraction,4595041
+4,642,Quality + extraction,3159250
+4,1271,Quality + extraction,3555833
+4,5140,Quality + extraction,3932541
+4,5572,Quality + extraction,4723916
+4,5737,Quality + extraction,4026542
+4,8137,Quality + extraction,4268208
+4,7474,Quality + extraction,3184250
+4,1126,Quality + extraction,3254542
+4,1533,Quality + extraction,3107208
+4,4422,Quality + extraction,4145042
+4,7767,Quality + extraction,3830458
+4,1064,Quality + extraction,1607584
+4,994,Quality + extraction,2433208
+4,5072,Quality + extraction,3963750
+4,7301,Quality + extraction,5476958
+4,4662,Quality + extraction,5160667
+4,6320,Quality + extraction,4369292
+4,5685,Quality + extraction,7109875
+4,369,Quality + extraction,3723625
+4,7564,Quality + extraction,6093292
+4,5823,Quality + extraction,6945834
+4,2753,Quality + extraction,4885667
+4,1918,Quality + extraction,901334
+4,8088,Quality + extraction,2489792
+4,965,Quality + extraction,3363250
+4,3575,Quality + extraction,5663250
+4,4709,Quality + extraction,5436583
+4,2119,Quality + extraction,3510875
+4,4056,Quality + extraction,4032708
+4,6519,Quality + extraction,5492083
+4,6405,Quality + extraction,5463542
+4,8134,Quality + extraction,3916125
+4,1320,Quality + extraction,2886917
+4,2725,Quality + extraction,4685166
+4,7359,Quality + extraction,4315834
+4,6580,Quality + extraction,5200750
+4,4552,Quality + extraction,4911291
+4,2243,Quality + extraction,3544125
+4,7053,Quality + extraction,3257625
+4,4561,Quality + extraction,5352708
+4,6804,Quality + extraction,3544333
+4,5878,Quality + extraction,4636958
+4,6233,Quality + extraction,1413333
+4,3780,Quality + extraction,4547375
+4,2472,Quality + extraction,5644208
+4,1359,Quality + extraction,3359042
+4,2887,Quality + extraction,3882250
+4,2478,Quality + extraction,3802209
+4,3800,Quality + extraction,4903375
+4,3822,Quality + extraction,4027791
+4,197,Quality + extraction,3574292
+4,7945,Quality + extraction,5658417
+4,2987,Quality + extraction,6410250
+4,4304,Quality + extraction,3897000
+4,4619,Quality + extraction,5107209
+4,67,Quality + extraction,2523250
+4,2386,Quality + extraction,3350375
+4,6864,Quality + extraction,6569333
+4,8758,Quality + extraction,5533708
+4,6049,Quality + extraction,7931375
+4,5220,Quality + extraction,7153208
+4,2056,Quality + extraction,4876250
+4,8445,Quality + extraction,6573708
+4,884,Quality + extraction,2135042
+4,7481,Quality + extraction,5302459
+4,6428,Quality + extraction,4815209
+4,950,Default + extraction,5622250
+4,8313,Default + extraction,12375958
+4,3517,Default + extraction,19700416
+4,614,Default + extraction,7756959
+4,1408,Default + extraction,6545500
+4,7104,Default + extraction,12713458
+4,6851,Default + extraction,12829958
+4,1144,Default + extraction,5842208
+4,3943,Default + extraction,8129875
+4,1486,Default + extraction,5965750
+4,6955,Default + extraction,11769875
+4,968,Default + extraction,6721083
+4,2028,Default + extraction,10118541
+4,3657,Default + extraction,9964542
+4,1013,Default + extraction,7968625
+4,6499,Default + extraction,10693541
+4,812,Default + extraction,9998833
+4,3622,Default + extraction,10153167
+4,763,Default + extraction,7421084
+4,2181,Default + extraction,9822625
+4,4744,Default + extraction,10468042
+4,6867,Default + extraction,10525917
+4,2363,Default + extraction,10463458
+4,8858,Default + extraction,7316208
+4,1929,Default + extraction,557041
+4,5054,Default + extraction,11195292
+4,2961,Default + extraction,6700750
+4,1688,Default + extraction,6180625
+4,3078,Default + extraction,7716208
+4,6101,Default + extraction,10827458
+4,1596,Default + extraction,7520000
+4,8974,Default + extraction,10087459
+4,1028,Default + extraction,8752125
+4,976,Default + extraction,7177667
+4,3374,Default + extraction,11640542
+4,8133,Default + extraction,8417541
+4,8711,Default + extraction,7285500
+4,7005,Default + extraction,10587666
+4,5146,Default + extraction,10619792
+4,7628,Default + extraction,13220792
+4,7424,Default + extraction,6930166
+4,5924,Default + extraction,12264334
+4,4911,Default + extraction,13903000
+4,4070,Default + extraction,13498833
+4,2945,Default + extraction,7072209
+4,3999,Default + extraction,11039708
+4,1341,Default + extraction,7548542
+4,4919,Default + extraction,8221375
+4,8604,Default + extraction,12517625
+4,8111,Default + extraction,8359000
+4,5627,Default + extraction,14653584
+4,7353,Default + extraction,10683084
+4,4717,Default + extraction,13499709
+4,1199,Default + extraction,8646792
+4,1934,Default + extraction,1999000
+4,8387,Default + extraction,8782792
+4,6850,Default + extraction,9810542
+4,2702,Default + extraction,9524209
+4,5604,Default + extraction,14892041
+4,2490,Default + extraction,8578042
+4,8011,Default + extraction,9553708
+4,6909,Default + extraction,10024917
+4,642,Default + extraction,7410292
+4,1271,Default + extraction,7899667
+4,5140,Default + extraction,9424667
+4,5572,Default + extraction,11421125
+4,5737,Default + extraction,10328041
+4,8137,Default + extraction,9980625
+4,7474,Default + extraction,7037333
+4,1126,Default + extraction,6286167
+4,1533,Default + extraction,7703417
+4,4422,Default + extraction,9148958
+4,7767,Default + extraction,9210292
+4,1064,Default + extraction,3988125
+4,994,Default + extraction,5606917
+4,5072,Default + extraction,9192625
+4,7301,Default + extraction,12770292
+4,4662,Default + extraction,10775458
+4,6320,Default + extraction,10294250
+4,5685,Default + extraction,15120250
+4,369,Default + extraction,7920459
+4,7564,Default + extraction,13301500
+4,5823,Default + extraction,15738500
+4,2753,Default + extraction,11837959
+4,1918,Default + extraction,1980917
+4,8088,Default + extraction,5374750
+4,965,Default + extraction,8606917
+4,3575,Default + extraction,13104292
+4,4709,Default + extraction,12077875
+4,2119,Default + extraction,9203167
+4,4056,Default + extraction,9875958
+4,6519,Default + extraction,12815041
+4,6405,Default + extraction,13236791
+4,8134,Default + extraction,9482500
+4,1320,Default + extraction,6706458
+4,2725,Default + extraction,11291917
+4,7359,Default + extraction,10878375
+4,6580,Default + extraction,11410250
+4,4552,Default + extraction,10710333
+4,2243,Default + extraction,9693333
+4,7053,Default + extraction,7436125
+4,4561,Default + extraction,11590417
+4,6804,Default + extraction,8412875
+4,5878,Default + extraction,10170458
+4,6233,Default + extraction,3040458
+4,3780,Default + extraction,9565000
+4,2472,Default + extraction,12349667
+4,1359,Default + extraction,7952750
+4,2887,Default + extraction,10219500
+4,2478,Default + extraction,8168500
+4,3800,Default + extraction,13567708
+4,3822,Default + extraction,8656584
+4,197,Default + extraction,7882166
+4,7945,Default + extraction,13041584
+4,2987,Default + extraction,14705792
+4,4304,Default + extraction,9330500
+4,4619,Default + extraction,11048167
+4,67,Default + extraction,6322208
+4,2386,Default + extraction,7923709
+4,6864,Default + extraction,14608916
+4,8758,Default + extraction,12779042
+4,6049,Default + extraction,17174833
+4,5220,Default + extraction,16313000
+4,2056,Default + extraction,11051875
+4,8445,Default + extraction,14516500
+4,884,Default + extraction,4842375
+4,7481,Default + extraction,12311167
+4,6428,Default + extraction,10393625
+4,950,Font All,6341625
+4,8313,Font All,14204708
+4,3517,Font All,22838500
+4,614,Font All,8754333
+4,1408,Font All,7507542
+4,7104,Font All,14149500
+4,6851,Font All,14401458
+4,1144,Font All,6552833
+4,3943,Font All,9052625
+4,1486,Font All,6412792
+4,6955,Font All,13519625
+4,968,Font All,7473500
+4,2028,Font All,11308417
+4,3657,Font All,11241500
+4,1013,Font All,9253459
+4,6499,Font All,12242667
+4,812,Font All,11140583
+4,3622,Font All,11391333
+4,763,Font All,8284500
+4,2181,Font All,11305584
+4,4744,Font All,11691333
+4,6867,Font All,11634125
+4,2363,Font All,11723500
+4,8858,Font All,8465417
+4,1929,Font All,685708
+4,5054,Font All,12854416
+4,2961,Font All,7584458
+4,1688,Font All,7100167
+4,3078,Font All,8663458
+4,6101,Font All,12536000
+4,1596,Font All,8417666
+4,8974,Font All,11274459
+4,1028,Font All,10269458
+4,976,Font All,8268375
+4,3374,Font All,12784375
+4,8133,Font All,9429625
+4,8711,Font All,8220708
+4,7005,Font All,12105709
+4,5146,Font All,11915584
+4,7628,Font All,15337000
+4,7424,Font All,7856333
+4,5924,Font All,13507458
+4,4911,Font All,16345916
+4,4070,Font All,15297375
+4,2945,Font All,7730875
+4,3999,Font All,12312291
+4,1341,Font All,8339750
+4,4919,Font All,9445250
+4,8604,Font All,14055791
+4,8111,Font All,9571125
+4,5627,Font All,16440291
+4,7353,Font All,12001708
+4,4717,Font All,15247458
+4,1199,Font All,10207792
+4,1934,Font All,2280667
+4,8387,Font All,9726292
+4,6850,Font All,11429875
+4,2702,Font All,10932042
+4,5604,Font All,16777084
+4,2490,Font All,10131458
+4,8011,Font All,10634625
+4,6909,Font All,11619667
+4,642,Font All,8144916
+4,1271,Font All,8952250
+4,5140,Font All,10718125
+4,5572,Font All,12716667
+4,5737,Font All,11354583
+4,8137,Font All,11689334
+4,7474,Font All,8144708
+4,1126,Font All,7357208
+4,1533,Font All,8670084
+4,4422,Font All,10919333
+4,7767,Font All,10340167
+4,1064,Font All,4755417
+4,994,Font All,6559500
+4,5072,Font All,10263209
+4,7301,Font All,14408750
+4,4662,Font All,11958792
+4,6320,Font All,11495625
+4,5685,Font All,16902083
+4,369,Font All,8781083
+4,7564,Font All,14702167
+4,5823,Font All,17444500
+4,2753,Font All,13384292
+4,1918,Font All,2096417
+4,8088,Font All,6105458
+4,965,Font All,9687416
+4,3575,Font All,14347917
+4,4709,Font All,13891417
+4,2119,Font All,10271750
+4,4056,Font All,11129958
+4,6519,Font All,14481917
+4,6405,Font All,14423625
+4,8134,Font All,10392250
+4,1320,Font All,7419291
+4,2725,Font All,12398583
+4,7359,Font All,11918125
+4,6580,Font All,12684583
+4,4552,Font All,12130125
+4,2243,Font All,10831583
+4,7053,Font All,7972125
+4,4561,Font All,13210917
+4,6804,Font All,9576000
+4,5878,Font All,11531750
+4,6233,Font All,3434542
+4,3780,Font All,10907625
+4,2472,Font All,14002208
+4,1359,Font All,8899791
+4,2887,Font All,11531166
+4,2478,Font All,9305750
+4,3800,Font All,14768333
+4,3822,Font All,9954042
+4,197,Font All,9140417
+4,7945,Font All,14667709
+4,2987,Font All,16499000
+4,4304,Font All,10583750
+4,4619,Font All,12314375
+4,67,Font All,7069666
+4,2386,Font All,8977875
+4,6864,Font All,15996834
+4,8758,Font All,13997708
+4,6049,Font All,19814584
+4,5220,Font All,18601584
+4,2056,Font All,12380375
+4,8445,Font All,16424792
+4,884,Font All,5532417
+4,7481,Font All,13916875
+4,6428,Font All,11752583
+4,950,Font Quality,2001667
+4,8313,Font Quality,4622667
+4,3517,Font Quality,6784959
+4,614,Font Quality,2711625
+4,1408,Font Quality,2298834
+4,7104,Font Quality,4091666
+4,6851,Font Quality,3987416
+4,1144,Font Quality,2079958
+4,3943,Font Quality,2752125
+4,1486,Font Quality,2206375
+4,6955,Font Quality,3858917
+4,968,Font Quality,2319167
+4,2028,Font Quality,3073500
+4,3657,Font Quality,3559417
+4,1013,Font Quality,3048458
+4,6499,Font Quality,3960458
+4,812,Font Quality,4051584
+4,3622,Font Quality,3438792
+4,763,Font Quality,2864584
+4,2181,Font Quality,3434125
+4,4744,Font Quality,3732083
+4,6867,Font Quality,3629167
+4,2363,Font Quality,2865625
+4,8858,Font Quality,2732958
+4,1929,Font Quality,247666
+4,5054,Font Quality,3922875
+4,2961,Font Quality,2021166
+4,1688,Font Quality,2208250
+4,3078,Font Quality,2413708
+4,6101,Font Quality,3502167
+4,1596,Font Quality,2477750
+4,8974,Font Quality,3372667
+4,1028,Font Quality,3447250
+4,976,Font Quality,2514000
+4,3374,Font Quality,3624917
+4,8133,Font Quality,2742958
+4,8711,Font Quality,2478917
+4,7005,Font Quality,3584083
+4,5146,Font Quality,3902500
+4,7628,Font Quality,4785750
+4,7424,Font Quality,2443959
+4,5924,Font Quality,4016084
+4,4911,Font Quality,5196000
+4,4070,Font Quality,4311042
+4,2945,Font Quality,2167667
+4,3999,Font Quality,3737166
+4,1341,Font Quality,2634875
+4,4919,Font Quality,2893291
+4,8604,Font Quality,4564875
+4,8111,Font Quality,2813667
+4,5627,Font Quality,5123125
+4,7353,Font Quality,3749000
+4,4717,Font Quality,4979250
+4,1199,Font Quality,3040958
+4,1934,Font Quality,866000
+4,8387,Font Quality,2903583
+4,6850,Font Quality,3333917
+4,2702,Font Quality,3269250
+4,5604,Font Quality,5103084
+4,2490,Font Quality,3076500
+4,8011,Font Quality,3172166
+4,6909,Font Quality,3579000
+4,642,Font Quality,2525083
+4,1271,Font Quality,2827666
+4,5140,Font Quality,3177833
+4,5572,Font Quality,3770417
+4,5737,Font Quality,3206500
+4,8137,Font Quality,3531334
+4,7474,Font Quality,2446167
+4,1126,Font Quality,2582292
+4,1533,Font Quality,2412125
+4,4422,Font Quality,3192166
+4,7767,Font Quality,3040625
+4,1064,Font Quality,1246958
+4,994,Font Quality,1903834
+4,5072,Font Quality,3084125
+4,7301,Font Quality,4367167
+4,4662,Font Quality,3946083
+4,6320,Font Quality,3742375
+4,5685,Font Quality,5689542
+4,369,Font Quality,2894083
+4,7564,Font Quality,4665542
+4,5823,Font Quality,5462166
+4,2753,Font Quality,3776000
+4,1918,Font Quality,742625
+4,8088,Font Quality,1924041
+4,965,Font Quality,2623084
+4,3575,Font Quality,4504292
+4,4709,Font Quality,4365458
+4,2119,Font Quality,2898250
+4,4056,Font Quality,3305333
+4,6519,Font Quality,4179958
+4,6405,Font Quality,4336000
+4,8134,Font Quality,3024166
+4,1320,Font Quality,2317042
+4,2725,Font Quality,3737875
+4,7359,Font Quality,3240542
+4,6580,Font Quality,4040958
+4,4552,Font Quality,3921833
+4,2243,Font Quality,2823167
+4,7053,Font Quality,2569792
+4,4561,Font Quality,4085042
+4,6804,Font Quality,2944708
+4,5878,Font Quality,3728166
+4,6233,Font Quality,1133542
+4,3780,Font Quality,3593959
+4,2472,Font Quality,4593125
+4,1359,Font Quality,2714959
+4,2887,Font Quality,3112375
+4,2478,Font Quality,3028000
+4,3800,Font Quality,4049208
+4,3822,Font Quality,3180375
+4,197,Font Quality,2821667
+4,7945,Font Quality,4352000
+4,2987,Font Quality,5023292
+4,4304,Font Quality,3169750
+4,4619,Font Quality,4040375
+4,67,Font Quality,2160042
+4,2386,Font Quality,2655875
+4,6864,Font Quality,5293167
+4,8758,Font Quality,4361083
+4,6049,Font Quality,6149958
+4,5220,Font Quality,5681875
+4,2056,Font Quality,3999083
+4,8445,Font Quality,5205750
+4,884,Font Quality,1649167
+4,7481,Font Quality,4226833
+4,6428,Font Quality,3787625
+4,950,Font Default,5181125
+4,8313,Font Default,11364542
+4,3517,Font Default,18120250
+4,614,Font Default,7046084
+4,1408,Font Default,5980625
+4,7104,Font Default,11970500
+4,6851,Font Default,11840167
+4,1144,Font Default,5376375
+4,3943,Font Default,7600625
+4,1486,Font Default,5392166
+4,6955,Font Default,11111417
+4,968,Font Default,6303417
+4,2028,Font Default,9339083
+4,3657,Font Default,9070875
+4,1013,Font Default,7632708
+4,6499,Font Default,9789125
+4,812,Font Default,9157250
+4,3622,Font Default,9655500
+4,763,Font Default,6676458
+4,2181,Font Default,8939542
+4,4744,Font Default,9504542
+4,6867,Font Default,9554042
+4,2363,Font Default,9788375
+4,8858,Font Default,6886333
+4,1929,Font Default,496209
+4,5054,Font Default,10522167
+4,2961,Font Default,5996292
+4,1688,Font Default,5857000
+4,3078,Font Default,7044500
+4,6101,Font Default,10435084
+4,1596,Font Default,6872583
+4,8974,Font Default,9497875
+4,1028,Font Default,7790958
+4,976,Font Default,6910125
+4,3374,Font Default,10801000
+4,8133,Font Default,7935583
+4,8711,Font Default,6648584
+4,7005,Font Default,10080750
+4,5146,Font Default,9322875
+4,7628,Font Default,12331667
+4,7424,Font Default,6361458
+4,5924,Font Default,11291542
+4,4911,Font Default,12756042
+4,4070,Font Default,12442041
+4,2945,Font Default,6465166
+4,3999,Font Default,9850833
+4,1341,Font Default,6763917
+4,4919,Font Default,7521625
+4,8604,Font Default,11538917
+4,8111,Font Default,7748541
+4,5627,Font Default,13201375
+4,7353,Font Default,9913792
+4,4717,Font Default,12282459
+4,1199,Font Default,7866125
+4,1934,Font Default,1788333
+4,8387,Font Default,7787125
+4,6850,Font Default,8939333
+4,2702,Font Default,8662084
+4,5604,Font Default,13837708
+4,2490,Font Default,8237084
+4,8011,Font Default,8678750
+4,6909,Font Default,9329084
+4,642,Font Default,6588416
+4,1271,Font Default,7285875
+4,5140,Font Default,8668000
+4,5572,Font Default,10616500
+4,5737,Font Default,9195166
+4,8137,Font Default,9278959
+4,7474,Font Default,6401708
+4,1126,Font Default,5674417
+4,1533,Font Default,6806959
+4,4422,Font Default,8535708
+4,7767,Font Default,8316667
+4,1064,Font Default,3732125
+4,994,Font Default,5128708
+4,5072,Font Default,8630458
+4,7301,Font Default,11643167
+4,4662,Font Default,9743208
+4,6320,Font Default,9511042
+4,5685,Font Default,13672459
+4,369,Font Default,7317291
+4,7564,Font Default,12076167
+4,5823,Font Default,14254334
+4,2753,Font Default,10781959
+4,1918,Font Default,1761125
+4,8088,Font Default,4782250
+4,965,Font Default,7913375
+4,3575,Font Default,11598167
+4,4709,Font Default,11099625
+4,2119,Font Default,8532417
+4,4056,Font Default,8921917
+4,6519,Font Default,11723000
+4,6405,Font Default,11757042
+4,8134,Font Default,8589000
+4,1320,Font Default,6192416
+4,2725,Font Default,10202709
+4,7359,Font Default,9767417
+4,6580,Font Default,10333625
+4,4552,Font Default,9794833
+4,2243,Font Default,8829208
+4,7053,Font Default,6605084
+4,4561,Font Default,10555000
+4,6804,Font Default,7855625
+4,5878,Font Default,9159667
+4,6233,Font Default,2779916
+4,3780,Font Default,8947792
+4,2472,Font Default,11637042
+4,1359,Font Default,7332041
+4,2887,Font Default,9281958
+4,2478,Font Default,7483916
+4,3800,Font Default,12376292
+4,3822,Font Default,7939459
+4,197,Font Default,7040416
+4,7945,Font Default,12016750
+4,2987,Font Default,13582708
+4,4304,Font Default,8334458
+4,4619,Font Default,10211292
+4,67,Font Default,5693125
+4,2386,Font Default,7281583
+4,6864,Font Default,13139166
+4,8758,Font Default,11650833
+4,6049,Font Default,15757250
+4,5220,Font Default,14817000
+4,2056,Font Default,10104708
+4,8445,Font Default,13278625
+4,884,Font Default,4452458
+4,7481,Font Default,11269167
+4,6428,Font Default,9398792
+4,950,Font Off,529750
+4,8313,Font Off,1126500
+4,3517,Font Off,1842167
+4,614,Font Off,726292
+4,1408,Font Off,611209
+4,7104,Font Off,1064541
+4,6851,Font Off,1095250
+4,1144,Font Off,672208
+4,3943,Font Off,731292
+4,1486,Font Off,594334
+4,6955,Font Off,1050791
+4,968,Font Off,599834
+4,2028,Font Off,862959
+4,3657,Font Off,964625
+4,1013,Font Off,816833
+4,6499,Font Off,1162625
+4,812,Font Off,1022167
+4,3622,Font Off,901625
+4,763,Font Off,737000
+4,2181,Font Off,904583
+4,4744,Font Off,963834
+4,6867,Font Off,958084
+4,2363,Font Off,772875
+4,8858,Font Off,732208
+4,1929,Font Off,67208
+4,5054,Font Off,1051042
+4,2961,Font Off,530791
+4,1688,Font Off,579125
+4,3078,Font Off,751250
+4,6101,Font Off,935875
+4,1596,Font Off,610833
+4,8974,Font Off,895500
+4,1028,Font Off,901000
+4,976,Font Off,669833
+4,3374,Font Off,976459
+4,8133,Font Off,724958
+4,8711,Font Off,654625
+4,7005,Font Off,1037458
+4,5146,Font Off,945333
+4,7628,Font Off,1256459
+4,7424,Font Off,680709
+4,5924,Font Off,1074958
+4,4911,Font Off,1376708
+4,4070,Font Off,1144000
+4,2945,Font Off,563500
+4,3999,Font Off,994250
+4,1341,Font Off,718875
+4,4919,Font Off,780042
+4,8604,Font Off,1179458
+4,8111,Font Off,698292
+4,5627,Font Off,1354917
+4,7353,Font Off,979500
+4,4717,Font Off,1263333
+4,1199,Font Off,801208
+4,1934,Font Off,234584
+4,8387,Font Off,777291
+4,6850,Font Off,936500
+4,2702,Font Off,795416
+4,5604,Font Off,1339625
+4,2490,Font Off,799958
+4,8011,Font Off,843375
+4,6909,Font Off,948958
+4,642,Font Off,683458
+4,1271,Font Off,760042
+4,5140,Font Off,868167
+4,5572,Font Off,1163250
+4,5737,Font Off,853500
+4,8137,Font Off,869250
+4,7474,Font Off,676292
+4,1126,Font Off,650084
+4,1533,Font Off,662084
+4,4422,Font Off,887125
+4,7767,Font Off,807416
+4,1064,Font Off,320333
+4,994,Font Off,500459
+4,5072,Font Off,827584
+4,7301,Font Off,1178083
+4,4662,Font Off,1173125
+4,6320,Font Off,961625
+4,5685,Font Off,1503584
+4,369,Font Off,785959
+4,7564,Font Off,1294292
+4,5823,Font Off,1495917
+4,2753,Font Off,1087083
+4,1918,Font Off,196541
+4,8088,Font Off,478458
+4,965,Font Off,698708
+4,3575,Font Off,1178708
+4,4709,Font Off,1142083
+4,2119,Font Off,752000
+4,4056,Font Off,867625
+4,6519,Font Off,1171500
+4,6405,Font Off,1156833
+4,8134,Font Off,850375
+4,1320,Font Off,637834
+4,2725,Font Off,1053500
+4,7359,Font Off,865833
+4,6580,Font Off,1019875
+4,4552,Font Off,1058416
+4,2243,Font Off,748500
+4,7053,Font Off,674125
+4,4561,Font Off,1151584
+4,6804,Font Off,816666
+4,5878,Font Off,990666
+4,6233,Font Off,279500
+4,3780,Font Off,939500
+4,2472,Font Off,1204917
+4,1359,Font Off,714167
+4,2887,Font Off,843708
+4,2478,Font Off,791125
+4,3800,Font Off,1095458
+4,3822,Font Off,878084
+4,197,Font Off,769875
+4,7945,Font Off,1176125
+4,2987,Font Off,1404167
+4,4304,Font Off,784584
+4,4619,Font Off,1065625
+4,67,Font Off,543208
+4,2386,Font Off,687417
+4,6864,Font Off,1414917
+4,8758,Font Off,1198041
+4,6049,Font Off,1647708
+4,5220,Font Off,1552250
+4,2056,Font Off,1029666
+4,8445,Font Off,1440916
+4,884,Font Off,450500
+4,7481,Font Off,1127250
+4,6428,Font Off,953583
+4,950,Engine Baseline,10940292
+4,8313,Engine Baseline,23129042
+4,3517,Engine Baseline,37341959
+4,614,Engine Baseline,14487708
+4,1408,Engine Baseline,11716208
+4,7104,Engine Baseline,23888792
+4,6851,Engine Baseline,22580167
+4,1144,Engine Baseline,11318208
+4,3943,Engine Baseline,16200958
+4,1486,Engine Baseline,11613542
+4,6955,Engine Baseline,24666375
+4,968,Engine Baseline,13906875
+4,2028,Engine Baseline,17648708
+4,3657,Engine Baseline,22370792
+4,1013,Engine Baseline,16318750
+4,6499,Engine Baseline,21222542
+4,812,Engine Baseline,21733792
+4,3622,Engine Baseline,19435750
+4,763,Engine Baseline,15981958
+4,2181,Engine Baseline,19309333
+4,4744,Engine Baseline,19684292
+4,6867,Engine Baseline,19487042
+4,2363,Engine Baseline,16807292
+4,8858,Engine Baseline,14099041
+4,1929,Engine Baseline,1352208
+4,5054,Engine Baseline,24956209
+4,2961,Engine Baseline,10274917
+4,1688,Engine Baseline,9846417
+4,3078,Engine Baseline,13351375
+4,6101,Engine Baseline,19922916
+4,1596,Engine Baseline,13212833
+4,8974,Engine Baseline,18666166
+4,1028,Engine Baseline,19813375
+4,976,Engine Baseline,15556167
+4,3374,Engine Baseline,20431791
+4,8133,Engine Baseline,14212875
+4,8711,Engine Baseline,14353083
+4,7005,Engine Baseline,22299917
+4,5146,Engine Baseline,20440667
+4,7628,Engine Baseline,29899291
+4,7424,Engine Baseline,14953000
+4,5924,Engine Baseline,24704875
+4,4911,Engine Baseline,30404125
+4,4070,Engine Baseline,25856917
+4,2945,Engine Baseline,11963959
+4,3999,Engine Baseline,22870042
+4,1341,Engine Baseline,13812084
+4,4919,Engine Baseline,15815000
+4,8604,Engine Baseline,27719458
+4,8111,Engine Baseline,16803500
+4,5627,Engine Baseline,33110959
+4,7353,Engine Baseline,19674292
+4,4717,Engine Baseline,27022625
+4,1199,Engine Baseline,15616250
+4,1934,Engine Baseline,4434500
+4,8387,Engine Baseline,17258208
+4,6850,Engine Baseline,17974209
+4,2702,Engine Baseline,20430584
+4,5604,Engine Baseline,28153708
+4,2490,Engine Baseline,16461833
+4,8011,Engine Baseline,19929791
+4,6909,Engine Baseline,21481333
+4,642,Engine Baseline,13235250
+4,1271,Engine Baseline,16675958
+4,5140,Engine Baseline,17736666
+4,5572,Engine Baseline,22405083
+4,5737,Engine Baseline,19459416
+4,8137,Engine Baseline,17640625
+4,7474,Engine Baseline,14882375
+4,1126,Engine Baseline,13668667
+4,1533,Engine Baseline,14507250
+4,4422,Engine Baseline,18859625
+4,7767,Engine Baseline,15642167
+4,1064,Engine Baseline,6587291
+4,994,Engine Baseline,9915959
+4,5072,Engine Baseline,16694417
+4,7301,Engine Baseline,26358791
+4,4662,Engine Baseline,21598459
+4,6320,Engine Baseline,18718333
+4,5685,Engine Baseline,29963958
+4,369,Engine Baseline,17951000
+4,7564,Engine Baseline,29139917
+4,5823,Engine Baseline,33871834
+4,2753,Engine Baseline,25941833
+4,1918,Engine Baseline,3684541
+4,8088,Engine Baseline,11259542
+4,965,Engine Baseline,15945625
+4,3575,Engine Baseline,27258625
+4,4709,Engine Baseline,25726416
+4,2119,Engine Baseline,16112667
+4,4056,Engine Baseline,16982583
+4,6519,Engine Baseline,24100500
+4,6405,Engine Baseline,23925000
+4,8134,Engine Baseline,16915666
+4,1320,Engine Baseline,12057625
+4,2725,Engine Baseline,23967625
+4,7359,Engine Baseline,20221708
+4,6580,Engine Baseline,24794458
+4,4552,Engine Baseline,24025333
+4,2243,Engine Baseline,16853333
+4,7053,Engine Baseline,16037250
+4,4561,Engine Baseline,23341792
+4,6804,Engine Baseline,15568417
+4,5878,Engine Baseline,20228500
+4,6233,Engine Baseline,5760625
+4,3780,Engine Baseline,18760042
+4,2472,Engine Baseline,27746334
+4,1359,Engine Baseline,15687666
+4,2887,Engine Baseline,17172500
+4,2478,Engine Baseline,16717917
+4,3800,Engine Baseline,22990750
+4,3822,Engine Baseline,19115583
+4,197,Engine Baseline,15190209
+4,7945,Engine Baseline,23338959
+4,2987,Engine Baseline,30399750
+4,4304,Engine Baseline,16676833
+4,4619,Engine Baseline,21885000
+4,67,Engine Baseline,10637625
+4,2386,Engine Baseline,14912125
+4,6864,Engine Baseline,28687625
+4,8758,Engine Baseline,27078000
+4,6049,Engine Baseline,32117875
+4,5220,Engine Baseline,35522708
+4,2056,Engine Baseline,23532833
+4,8445,Engine Baseline,35352709
+4,884,Engine Baseline,8309666
+4,7481,Engine Baseline,22561125
+4,6428,Engine Baseline,23186791
+4,950,Engine Quality,6569375
+4,8313,Engine Quality,13974917
+4,3517,Engine Quality,22155417
+4,614,Engine Quality,8692542
+4,1408,Engine Quality,7631667
+4,7104,Engine Quality,12661667
+4,6851,Engine Quality,13957292
+4,1144,Engine Quality,6977500
+4,3943,Engine Quality,8966291
+4,1486,Engine Quality,7207458
+4,6955,Engine Quality,13591083
+4,968,Engine Quality,7885833
+4,2028,Engine Quality,10834292
+4,3657,Engine Quality,12257166
+4,1013,Engine Quality,9971375
+4,6499,Engine Quality,12835625
+4,812,Engine Quality,12967125
+4,3622,Engine Quality,11422834
+4,763,Engine Quality,9654334
+4,2181,Engine Quality,11402458
+4,4744,Engine Quality,11917166
+4,6867,Engine Quality,11716584
+4,2363,Engine Quality,9954584
+4,8858,Engine Quality,8887375
+4,1929,Engine Quality,878917
+4,5054,Engine Quality,12797041
+4,2961,Engine Quality,6598834
+4,1688,Engine Quality,6834834
+4,3078,Engine Quality,8061750
+4,6101,Engine Quality,11835958
+4,1596,Engine Quality,8075875
+4,8974,Engine Quality,11436667
+4,1028,Engine Quality,11324208
+4,976,Engine Quality,8309084
+4,3374,Engine Quality,12138958
+4,8133,Engine Quality,9010334
+4,8711,Engine Quality,8006375
+4,7005,Engine Quality,11643792
+4,5146,Engine Quality,12321000
+4,7628,Engine Quality,15571708
+4,7424,Engine Quality,8246958
+4,5924,Engine Quality,13538833
+4,4911,Engine Quality,16469500
+4,4070,Engine Quality,14189416
+4,2945,Engine Quality,7063458
+4,3999,Engine Quality,12207875
+4,1341,Engine Quality,8679083
+4,4919,Engine Quality,9417834
+4,8604,Engine Quality,14950708
+4,8111,Engine Quality,9026166
+4,5627,Engine Quality,17148542
+4,7353,Engine Quality,11885375
+4,4717,Engine Quality,15949166
+4,1199,Engine Quality,9647709
+4,1934,Engine Quality,2739750
+4,8387,Engine Quality,9368041
+4,6850,Engine Quality,10764542
+4,2702,Engine Quality,10820167
+4,5604,Engine Quality,16817958
+4,2490,Engine Quality,9926333
+4,8011,Engine Quality,10035000
+4,6909,Engine Quality,11935375
+4,642,Engine Quality,8348500
+4,1271,Engine Quality,9075166
+4,5140,Engine Quality,10748250
+4,5572,Engine Quality,12273833
+4,5737,Engine Quality,10679667
+4,8137,Engine Quality,11010583
+4,7474,Engine Quality,8257500
+4,1126,Engine Quality,8525875
+4,1533,Engine Quality,7803292
+4,4422,Engine Quality,11061417
+4,7767,Engine Quality,9726917
+4,1064,Engine Quality,4166167
+4,994,Engine Quality,6337292
+4,5072,Engine Quality,10208708
+4,7301,Engine Quality,14065125
+4,4662,Engine Quality,12943541
+4,6320,Engine Quality,11576500
+4,5685,Engine Quality,18229417
+4,369,Engine Quality,9675166
+4,7564,Engine Quality,15336750
+4,5823,Engine Quality,17777458
+4,2753,Engine Quality,13009708
+4,1918,Engine Quality,2195833
+4,8088,Engine Quality,6158833
+4,965,Engine Quality,8820500
+4,3575,Engine Quality,15026250
+4,4709,Engine Quality,13943167
+4,2119,Engine Quality,9517791
+4,4056,Engine Quality,10451834
+4,6519,Engine Quality,14797708
+4,6405,Engine Quality,14312500
+4,8134,Engine Quality,10217667
+4,1320,Engine Quality,7577333
+4,2725,Engine Quality,12508292
+4,7359,Engine Quality,11252625
+4,6580,Engine Quality,13330625
+4,4552,Engine Quality,13027667
+4,2243,Engine Quality,9754750
+4,7053,Engine Quality,8445833
+4,4561,Engine Quality,13624875
+4,6804,Engine Quality,9246667
+4,5878,Engine Quality,11890750
+4,6233,Engine Quality,3577709
+4,3780,Engine Quality,11357250
+4,2472,Engine Quality,14652166
+4,1359,Engine Quality,8550417
+4,2887,Engine Quality,10207917
+4,2478,Engine Quality,9812500
+4,3800,Engine Quality,13597000
+4,3822,Engine Quality,10135042
+4,197,Engine Quality,9276917
+4,7945,Engine Quality,13878042
+4,2987,Engine Quality,16258500
+4,4304,Engine Quality,10045250
+4,4619,Engine Quality,13289542
+4,67,Engine Quality,6682000
+4,2386,Engine Quality,8988084
+4,6864,Engine Quality,17272042
+4,8758,Engine Quality,14576667
+4,6049,Engine Quality,20032500
+4,5220,Engine Quality,18796167
+4,2056,Engine Quality,12619834
+4,8445,Engine Quality,17927417
+4,884,Engine Quality,5650334
+4,7481,Engine Quality,13553417
+4,6428,Engine Quality,12257375
+4,950,Engine Default,5108542
+4,8313,Engine Default,10256542
+4,3517,Engine Default,16999417
+4,614,Engine Default,6672125
+4,1408,Engine Default,4802625
+4,7104,Engine Default,12534250
+4,6851,Engine Default,10484541
+4,1144,Engine Default,4839917
+4,3943,Engine Default,8013458
+4,1486,Engine Default,5147958
+4,6955,Engine Default,12720167
+4,968,Engine Default,6858209
+4,2028,Engine Default,7799750
+4,3657,Engine Default,11659250
+4,1013,Engine Default,7245375
+4,6499,Engine Default,9782417
+4,812,Engine Default,9827292
+4,3622,Engine Default,9060583
+4,763,Engine Default,7291542
+4,2181,Engine Default,8976209
+4,4744,Engine Default,8965625
+4,6867,Engine Default,8291250
+4,2363,Engine Default,7939416
+4,8858,Engine Default,6181250
+4,1929,Engine Default,452000
+4,5054,Engine Default,12845209
+4,2961,Engine Default,4314500
+4,1688,Engine Default,3851292
+4,3078,Engine Default,5788125
+4,6101,Engine Default,9205000
+4,1596,Engine Default,5869292
+4,8974,Engine Default,8128833
+4,1028,Engine Default,9374750
+4,976,Engine Default,7720125
+4,3374,Engine Default,9576875
+4,8133,Engine Default,6224792
+4,8711,Engine Default,7239417
+4,7005,Engine Default,11367125
+4,5146,Engine Default,9175833
+4,7628,Engine Default,15566375
+4,7424,Engine Default,7460000
+4,5924,Engine Default,12458209
+4,4911,Engine Default,15213792
+4,4070,Engine Default,13317458
+4,2945,Engine Default,5392375
+4,3999,Engine Default,11864125
+4,1341,Engine Default,5891125
+4,4919,Engine Default,7285584
+4,8604,Engine Default,14146709
+4,8111,Engine Default,8663417
+4,5627,Engine Default,16700042
+4,7353,Engine Default,8656583
+4,4717,Engine Default,12458834
+4,1199,Engine Default,6855375
+4,1934,Engine Default,2001958
+4,8387,Engine Default,8506542
+4,6850,Engine Default,7770458
+4,2702,Engine Default,10426292
+4,5604,Engine Default,12553000
+4,2490,Engine Default,7494666
+4,8011,Engine Default,10295833
+4,6909,Engine Default,11001042
+4,642,Engine Default,5536541
+4,1271,Engine Default,8603000
+4,5140,Engine Default,7742167
+4,5572,Engine Default,11499667
+4,5737,Engine Default,9782416
+4,8137,Engine Default,7702084
+4,7474,Engine Default,7377541
+4,1126,Engine Default,5947541
+4,1533,Engine Default,7369375
+4,4422,Engine Default,8671458
+4,7767,Engine Default,6974875
+4,1064,Engine Default,2837166
+4,994,Engine Default,4192667
+4,5072,Engine Default,7352792
+4,7301,Engine Default,13443583
+4,4662,Engine Default,9031333
+4,6320,Engine Default,8137375
+4,5685,Engine Default,13224750
+4,369,Engine Default,8840125
+4,7564,Engine Default,15129458
+4,5823,Engine Default,17403042
+4,2753,Engine Default,13866542
+4,1918,Engine Default,1660750
+4,8088,Engine Default,5687125
+4,965,Engine Default,7900875
+4,3575,Engine Default,13690208
+4,4709,Engine Default,13043041
+4,2119,Engine Default,7600167
+4,4056,Engine Default,7529250
+4,6519,Engine Default,10845667
+4,6405,Engine Default,11308708
+4,8134,Engine Default,7751541
+4,1320,Engine Default,5147791
+4,2725,Engine Default,12483167
+4,7359,Engine Default,10082417
+4,6580,Engine Default,12523125
+4,4552,Engine Default,12010334
+4,2243,Engine Default,8029125
+4,7053,Engine Default,8300708
+4,4561,Engine Default,10748750
+4,6804,Engine Default,7044375
+4,5878,Engine Default,8685833
+4,6233,Engine Default,2437250
+4,3780,Engine Default,8383167
+4,2472,Engine Default,13886791
+4,1359,Engine Default,8053083
+4,2887,Engine Default,7578167
+4,2478,Engine Default,7625500
+4,3800,Engine Default,10217250
+4,3822,Engine Default,9941917
+4,197,Engine Default,6391417
+4,7945,Engine Default,10864292
+4,2987,Engine Default,14948959
+4,4304,Engine Default,7284750
+4,4619,Engine Default,9748250
+4,67,Engine Default,4629333
+4,2386,Engine Default,6958250
+4,6864,Engine Default,12674625
+4,8758,Engine Default,13960834
+4,6049,Engine Default,14301584
+4,5220,Engine Default,18393875
+4,2056,Engine Default,12235417
+4,8445,Engine Default,18467916
+4,884,Engine Default,3104959
+4,7481,Engine Default,10306667
+4,6428,Engine Default,11876458

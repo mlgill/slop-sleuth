@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slop Sleuth</title>
+<style>
+@font-face { font-family:"Slop Sleuth"; src:url("/weighted.ttf") }
+:root {
+  color-scheme:only light;
+  --paper:#fff; --ink:#20242a; --muted:#505862; --line:#b9c0c8;
+  --wash:#f6f7f8; --rust:#9a4026; --jade:#116657;
+}
+* { box-sizing:border-box }
+body { margin:auto; max-width:1380px; padding:28px 4vw; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui }
+header,nav,section,.stats { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px }
+header,section { justify-content:space-between }
+header,h2,label { font:bold 12px/1.5 system-ui; letter-spacing:.12em; text-transform:uppercase }
+header { padding-bottom:12px; border-bottom:2px solid }
+h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth",serif; margin:20px 0; letter-spacing:-.025em }
+nav { gap:14px 36px; padding:16px 20px; background:var(--wash); border-left:3px solid var(--jade) }
+label { display:grid; gap:5px; color:var(--muted) }
+header label { display:flex; align-items:center; gap:12px }
+select,button { color:var(--ink); background:var(--paper); font:550 15px system-ui; cursor:pointer }
+select { padding:7px 12px; border:1px solid var(--line); border-radius:7px; min-width:215px }
+button { font-size:13px; padding:4px 10px; border-radius:16px; border:1px solid var(--line) }
+button:disabled { opacity:.5; cursor:default }
+nav p { flex:1 1 280px; margin:0; font-size:14px }
+main { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4vw; margin:24px 0 }
+@media(max-width:860px) { main { grid-template-columns:100% } }
+article { --accent:var(--rust); border-top:2px solid var(--accent); min-width:0 }
+article + article { --accent:var(--jade) }
+section { padding:12px 0 4px }
+h2 { color:var(--accent); font-size:14px; margin:0 }
+.stats { font-size:14px; font-variant-numeric:tabular-nums; min-height:38px }
+.stats strong { font-size:22px; font-weight:620 }
+details { border-bottom:1px solid var(--line); padding:4px 0 12px; margin-bottom:14px; font-size:14px }
+summary { cursor:pointer; color:var(--muted) }
+ul { padding-left:20px; max-height:250px; overflow:auto }
+li { margin:5px 0; overflow-wrap:anywhere }
+textarea { display:block; background:transparent; color:inherit; width:100%; border:none; resize:none; padding:0;
+  font:20px/1.78 "Slop Sleuth",serif; text-rendering:optimizeLegibility; font-feature-settings:var(--marks); overflow:hidden }
+:focus-visible { outline:2px solid var(--jade); outline-offset:4px }
+footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
+a { color:inherit }
+</style>
+<header>
+  <span>Slop Sleuth</span>
+  <label>Sample
+    <select id="sample">
+      <option>Library workshop</option>
+      <option>Research collaboration</option>
+    </select>
+  </label>
+</header>
+<h1></h1>
+<nav aria-label="Review settings">
+  <label>Font marks
+    <select id="font">
+      <option value="ss01">Default</option>
+      <option value="ss02">Quality</option>
+      <option value="ss03" selected>All</option>
+    </select>
+  </label>
+  <label>Scoring profile
+    <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
+  </label>
+  <p>Edit either draft. The score uses all 39 rules. Font points count only patterns the font can measure, regardless of which marks you show.</p>
+</nav>
+<main></main>
+<template>
+  <article>
+    <section><h2></h2><button>Reset</button></section>
+    <div class="stats" role="status"></div>
+    <details><summary></summary><ul></ul></details>
+    <textarea spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+  </article>
+</template>
+<footer>
+  Reloading restores both samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
+  Synthetic samples · Research collaboration by Michelle Gill · Based on Literata by The Literata Project Authors · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a> · <a href="/credits">Credits</a>
+</footer>
+<script type="module">
+const font = document.querySelector('#font');
+const scoring = document.querySelector('#scoring');
+function marks() {
+  document.body.style.setProperty('--marks', '"' + font.value + '" 1');
+}
+font.onchange = marks;
+marks();
+
+// Each alias enables one scoring feature. Visible text uses only marking features.
+const faces = ['Off', 'Baseline', 'Casual', 'Professional', 'Leadership'];
+const css = document.createElement('style');
+css.textContent = faces.map((face, i) =>
+  '@font-face {font-family:Meter' + face + ';src:url("/weighted.ttf");' +
+  (i ? 'font-feature-settings:"ss0' + (i + 3) + '" 1;' : '') + '}'
+).join('\n');
+document.head.append(css);
+const meter = document.createElement('canvas').getContext('2d');
+if (meter) meter.textRendering = "optimizeLegibility";
+const fontSpec = face => '62.5px Meter' + face;
+const loaded = Promise.all(faces.map(face => document.fonts.load(fontSpec(face))))
+  .then(matches => matches.every(list => list.length > 0), () => false);
+
+function fontPoints(text, profile) {
+  function width(face, line) {
+    meter.font = fontSpec(face);
+    return meter.measureText(line).width;
+  }
+  // At 62.5 px per 1000 units, 64 font units equal four pixels.
+  const points = line => (width(profile, line) - width('Off', line)) / 4;
+  const probe = profile === 'Casual' ? 1 : 2;
+  if (!meter || points('in order to') !== probe) return null;
+  const total = text.split('\n').reduce((sum, line) => sum + points(line), 0);
+  return Number.isInteger(total) && total >= 0 ? total : null;
+}
+
+const sample = document.querySelector('#sample');
+let heading;
+function draft(name) {
+  const article = document.querySelector('template').content.firstElementChild.cloneNode(true);
+  const editor = article.querySelector('textarea');
+  const stats = article.querySelector('.stats');
+  const details = article.querySelector('details');
+  const list = article.querySelector('ul');
+  const reset = article.querySelector('button');
+  const edits = new Map();
+  let original;
+  document.querySelector('main').append(article);
+  article.querySelector('h2').textContent = name;
+  reset.setAttribute('aria-label', 'Reset ' + name);
+  editor.setAttribute('aria-label', name + ' body');
+
+  function fit() {
+    editor.style.height = 'auto';
+    editor.style.height = editor.scrollHeight + 'px';
+  }
+  function show(report, partial) {
+    const {score, word_count: words, total_penalty: penalty, violations, review_requirements} = report;
+    if (words < 10) {
+      stats.textContent = 'Scoring starts at 10 words · ' + words + ' words';
+      details.hidden = true;
+      return;
+    }
+    const value = document.createElement('strong');
+    value.textContent = score + '/100';
+    const points = Math.abs(penalty);
+    const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
+    stats.replaceChildren(value);
+    for (const text of [words + ' words', points + (points === 1 ? ' penalty point' : ' penalty points'), rate]) {
+      const item = document.createElement('span');
+      item.textContent = text;
+      stats.append(item);
+    }
+    const subset = document.createElement('span');
+    subset.textContent = partial === null ? 'Font points unavailable' : 'Font points (partial) · ' + partial;
+    stats.append(subset);
+    const count = violations.length;
+    const guidance = review_requirements.flatMap(review => review.criteria);
+    details.hidden = !count && !guidance.length;
+    article.querySelector('summary').textContent =
+      count + (count === 1 ? ' finding' : ' findings') + (guidance.length ? ' · Style guidance' : '');
+    list.replaceChildren();
+    function add(text) {
+      const item = document.createElement('li');
+      item.textContent = text;
+      list.append(item);
+    }
+    for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
+    if (guidance.length) {
+      add('Style guidance does not affect the score.');
+      for (const c of guidance) add(c.instruction);
+    }
+  }
+
+  // Let a single request finish, discarding results superseded by edits.
+  let busy = false;
+  async function update() {
+    reset.disabled = editor.value === original;
+    if (busy) return;
+    busy = true;
+    stats.textContent = 'Scoring…';
+    details.style.visibility = 'hidden';
+    try {
+      while (true) {
+        const choice = scoring.value, text = heading + editor.value;
+        const response = await fetch('/score/' + choice, {method:'POST', body:text});
+        const report = response.ok ? await response.json() : null;
+        const ready = await loaded;
+        if (choice !== scoring.value || text !== heading + editor.value) continue;
+        if (!response.ok) throw new Error(response.status);
+        show(report, ready ? fontPoints(text, choice) : null);
+        break;
+      }
+    } catch (error) {
+      details.hidden = true;
+      stats.textContent = error.message === '413' ? 'Draft exceeds 100,000 bytes.' : 'Score unavailable. Check the local server.';
+    } finally {
+      details.style.visibility = '';
+      busy = false;
+    }
+  }
+  editor.oninput = () => { edits.set(heading, editor.value); fit(); update(); };
+  scoring.addEventListener('change', update);
+  reset.onclick = () => { editor.value = original; editor.oninput(); };
+  window.addEventListener('resize', fit);
+  document.fonts.load('20px "Slop Sleuth"').then(fit, fit);
+  return source => {
+    original = source.slice(heading.length);
+    editor.value = edits.get(heading) ?? original;
+    details.open = false;
+    fit();
+    update();
+  };
+}
+
+let samples;
+try {
+  samples = await (await fetch('/samples')).json();
+} catch (error) {
+  document.querySelector('main').textContent = 'Samples unavailable. Check the local server and reload.';
+  throw error;
+}
+const original = draft('Original'), revised = draft('Revised');
+sample.onchange = () => {
+  const [before, after] = samples[sample.selectedIndex];
+  heading = before.slice(0, before.indexOf('\n\n') + 2);
+  const title = heading.slice(2).trim();
+  document.querySelector('h1').textContent = title;
+  document.title = 'Slop Sleuth · ' + title;
+  original(before);
+  revised(after);
+};
+sample.onchange();
+</script>
+</html>

@@ -1,0 +1,61 @@
+{
+  "pages": 9001,
+  "rows_sha256": "c70983be7c1480f93efacc63802f9c4c418e4c79c1783793caf7caef19e7f8cd",
+  "select_font_sha256": "307334da2b712ba22cd6d645c3735cf87a805f3f67d4e3a3092b83c04eb68cea",
+  "initial_font_sha256": "570d2ffab54e5e328a00d9c8de1a269303af859f874187823fe0e6954770f59f",
+  "harfbuzz": "12.3.2",
+  "counts": {
+    "Default": {
+      "compiled_reference": 7987,
+      "compiled_matched": 7580,
+      "engine": 39946,
+      "marks": 8070,
+      "matched": 7580,
+      "extra": 490,
+      "missed": 32366,
+      "engine_page": 8558,
+      "marked_page": 4600,
+      "matched_page": 4477,
+      "literal_reference": 7424,
+      "literal_matched": 7423
+    },
+    "Quality": {
+      "compiled_reference": 33002,
+      "compiled_matched": 32960,
+      "engine": 66644,
+      "marks": 32960,
+      "matched": 32960,
+      "extra": 0,
+      "missed": 33684,
+      "engine_page": 8997,
+      "marked_page": 8305,
+      "matched_page": 8305
+    },
+    "All": {
+      "compiled_reference": 40989,
+      "compiled_matched": 40536,
+      "engine": 101594,
+      "marks": 41026,
+      "matched": 40536,
+      "extra": 490,
+      "missed": 61058,
+      "engine_page": 8999,
+      "marked_page": 8559,
+      "matched_page": 8558
+    },
+    "Initial Default": {
+      "compiled_reference": 7424,
+      "compiled_matched": 7156,
+      "engine": 39946,
+      "marks": 8232,
+      "matched": 7156,
+      "extra": 1076,
+      "missed": 32790,
+      "engine_page": 8558,
+      "marked_page": 4571,
+      "matched_page": 4297,
+      "literal_reference": 7424,
+      "literal_matched": 7156
+    }
+  }
+}
