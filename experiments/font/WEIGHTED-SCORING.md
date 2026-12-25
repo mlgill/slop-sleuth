@@ -64,18 +64,24 @@ and Perseverance"; font flags both but engine records only one
 "perseverance", consistent with different proper-noun suppression.
 These are disagreements with the engine, not human-labeled false positives.
 
-## Browser limitation
+## Browser DOM limitation and a working alternative
 
-WebKit DOM measurement does **not** reproduce native shaping results:
+WebKit's DOM layout measurement does **not** reproduce native shaping:
 the library example before is 4/4/4/4 and collaboration before is
 36/36/36/36, despite matching original off and mark-only widths.
-Single-word patterns work but probes such as "in order to" and "end
-result" measure zero. The same font and feature selections score both
-correctly via native CoreText, so the evidence points to a browser
-layout/shaping-run difference. Alternate CSS shaping options and SVG
-measurement did not resolve it. The scoring font is not ready for
-browser-dependent production measurement. No changes were made to a
-live UI or installed font.
+Single-word patterns work, but probes such as "in order to" and "end
+result" measure zero. The font itself is not at fault.
+
+A follow-up experiment isolates the problem and verifies two browser
+alternatives in actual macOS WKWebView (macOS 27.3.1, Apple M4).
+Canvas `measureText()` with a separate @font-face alias per scoring feature
+preserves multiword penalties; a HarfBuzz WASM module inside the same
+WKWebView also does. All four profile widths match native HarfBuzz and
+CoreText across the fourteen tested cases. See [WEBKIT-SHAPING.md](WEBKIT-SHAPING.md)
+and `weighted-probe-results.json` for the minimum probes, timings,
+reproduction and constraints. We recommend Canvas as the simplest next
+browser experiment; no need to install fonts or ship a JS shaper just
+to fix this particular issue. No live viewer changes were made.
 
 ## Scope and limitations
 
@@ -90,9 +96,10 @@ line/document start openers, all punctuation and Unicode word semantics,
 document thresholds, caps, Markdown/prose masking, structural metrics or
 semantic analysis. Shape runs may split at whitespace, script, formatting,
 fallback-font or layout boundaries. Same-family overlapping occurrences
-are not guaranteed equivalent to Python regex iteration. The browser
-currently loses cross-word scores, so use the native prototype or
-full engine, not a browser-derived score. No new ML model is involved.
+are not guaranteed equivalent to Python regex iteration. DOM width measurement
+loses cross-word scores on the tested WebKit version, while Canvas and
+explicit shapers reproduce the font’s finite penalties. This does not
+make them equivalent to the full engine score. No new ML model is involved.
 
 ## Repeat
 

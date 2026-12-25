@@ -19,8 +19,13 @@ int main(int argc,char **argv) {
   WKWebView *web=[[WKWebView alloc] initWithFrame:NSMakeRect(0,0,1280,800) configuration:config];
   Trial * __attribute__((objc_precise_lifetime)) delegate=[Trial new];
   web.navigationDelegate=delegate;
-  NSURL *url=[NSURL fileURLWithPath:@(argv[1])];
-  [web loadFileURL:url allowingReadAccessToURL:[url URLByDeletingLastPathComponent]];
+  NSString *argument=@(argv[1]);
+  if([argument hasPrefix:@"http://127.0.0.1:"]) {
+   [web loadRequest:[NSURLRequest requestWithURL:[NSURL URLWithString:argument]]];
+  } else {
+   NSURL *url=[NSURL fileURLWithPath:argument];
+   [web loadFileURL:url allowingReadAccessToURL:[url URLByDeletingLastPathComponent]];
+  }
   [NSApp run];
  }
 }

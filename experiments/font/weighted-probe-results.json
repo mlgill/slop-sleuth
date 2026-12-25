@@ -1,0 +1,1084 @@
+{
+  "fixtures": {
+    "cases": {
+      "library-workshop_before": "# The night the library stayed open\n\nAt six on Thursday, I went downstairs in order to lock the front door of the library. A girl in a green coat stood on the steps with a shoebox under one arm. She wanted to know whether or not she had time to finish her bridge. The glue was still wet.\n\nWe had spent three weeks advertising a hands-on workshop for families. The poster promised a chance to unlock the secrets of bridge design. In smaller print, under a picture of the Brooklyn Bridge, we had printed the hours, four to six.\n\nThe last bus from the mill gets to the library at five forty.\n\nI called June, who runs the desk on Thursdays. We carried the long table into the lobby and found two more chairs. By half past six we had nine children, four parents and a grandfather who built a robust suspension bridge out of drinking straws and dental floss.\n\nEach bridge had to span the gap between two stacks of books. We put a paper cup in the middle and dropped pennies into it until the bridge gave way. The girl in the green coat asked us to count out loud. Her first bridge held eleven pennies.\n\nOn the second try she folded the cardboard like a fan, and we ran out of pennies.\n\nThe end result was a small change to our schedule. On the first Thursday of each month, we now stay open until eight. June starts two hours later on those days and I take the desk until she arrives. We carried the long table into the lobby again last week for a lesson on bicycle repair.\n\nThis morning I found the shoebox in the book drop. Inside were three rolls of pennies and a note in pencil. The girl wants to know how much weight the bridge will hold if she folds the cardboard twice as many times.\n",
+      "library-workshop_after": "# The night the library stayed open\n\nAt six on Thursday, I went downstairs to lock the front door of the library. A girl in a green coat stood on the steps with a shoebox under one arm. She wanted to know whether she had time to finish her bridge. The glue was still wet.\n\nWe had spent three weeks advertising a hands-on workshop for families. The poster promised a chance to build a model bridge. In smaller print, under a picture of the Brooklyn Bridge, we had printed the hours, four to six.\n\nThe last bus from the mill gets to the library at five forty.\n\nI called June, who runs the desk on Thursdays. We carried the long table into the lobby and found two more chairs. By half past six we had nine children, four parents and a grandfather who built a sturdy suspension bridge out of drinking straws and dental floss.\n\nEach bridge had to span the gap between two stacks of books. We put a paper cup in the middle and dropped pennies into it until the bridge gave way. The girl in the green coat asked us to count out loud. Her first bridge held eleven pennies.\n\nOn the second try she folded the cardboard like a fan, and we ran out of pennies.\n\nWe made a small change to our schedule. On the first Thursday of each month, we now stay open until eight. June starts two hours later on those days and I take the desk until she arrives. Last week we brought the table back out for a lesson on bicycle repair.\n\nThis morning I found the shoebox in the book drop. Inside were three rolls of pennies and a note in pencil. The girl wants to know how much weight the bridge will hold if she folds the cardboard twice as many times.\n",
+      "collaboration_before": "# A new era of collaboration\n\nIn an increasingly dynamic research landscape, organizations face a complex array of opportunities and challenges. It is more important than ever to embrace a holistic approach that leverages cutting-edge technologies to unlock meaningful insights. Our vision is to empower teams to navigate complexity with confidence while fostering a culture of innovation and continuous improvement.\n\nAt the heart of this initiative lies a fundamental shift in how we approach collaboration. This is not simply about implementing a new tool; it is about reimagining the way we work. By breaking down silos and creating a seamless ecosystem of shared knowledge, we aim to accelerate discovery, drive impactful outcomes, and pave the way for transformative change across the organization.\n\nFrom a technical perspective, the proposed framework brings together a diverse range of capabilities into a robust and scalable solution. By harnessing the power of advanced analytics and machine learning, we can uncover hidden patterns, identify emerging trends, and deliver unprecedented value to our stakeholders. Furthermore, our flexible architecture ensures that the solution remains adaptable in the face of evolving requirements.\n\nIt is worth noting that effective implementation will require a multifaceted approach. First and foremost, we must establish a strong foundation of clear communication. Next, we must foster cross-functional alignment, ensuring that every stakeholder has a voice in the process. Finally, we must embrace an iterative mindset that supports continuous learning and refinement.\n\nThe implications of this initiative extend far beyond the immediate project. By championing innovation and collaboration, we can position ourselves at the forefront of a rapidly evolving field. This represents a significant step forward, not merely an incremental improvement, but a paradigm shift in how we deliver results. Ultimately, the journey ahead will be as rewarding as it is challenging, and we are excited to embark on it together.\n\nBy staying focused on our shared goals, leveraging our collective strengths, and remaining committed to excellence, we can transform today's challenges into tomorrow's opportunities. The time has come to unlock the full potential of our research ecosystem and create a lasting impact.\n",
+      "collaboration_after": "# A new era of collaboration\n\nIn an increasingly dynamic research environment, organizations face a complex array of opportunities and challenges. It is more important than ever to adopt an approach that spans disciplines and uses recent technologies to gain meaningful insights. Our vision is to empower teams to handle complexity with confidence while fostering a culture of innovation and continuous improvement.\n\nAt the heart of this initiative lies a fundamental shift in how we approach collaboration. Implementing a new tool is part of reimagining the way we work. By breaking down silos and creating a system for sharing knowledge, we aim to accelerate discovery, drive better outcomes, and pave the way for transformative change across the organization.\n\nFrom a technical perspective, the proposed framework brings together a diverse range of capabilities into a reliable and scalable solution. By harnessing the power of advanced analytics and machine learning, we can uncover hidden patterns, identify emerging trends, and deliver unprecedented value to our stakeholders. Furthermore, our flexible architecture ensures that the solution remains adaptable in the face of evolving requirements.\n\nImplementation will take several steps.\n\nFirst and foremost, we must establish a strong foundation of clear communication. Next, we must coordinate work across functions so that every stakeholder has a voice in the process. Finally, we must adopt an iterative mindset that supports continuous learning and refinement.\n\nThe implications of this initiative extend far beyond the immediate project. By championing innovation and collaboration, we can position ourselves at the forefront of a rapidly evolving field. This represents a significant step forward in how we deliver results. Ultimately, the work ahead will be as rewarding as it is challenging, and we are excited to take it on together.\n\nBy staying focused on our shared goals, leveraging our collective strengths, and remaining committed to excellence, we can transform today's challenges into tomorrow's opportunities. The time has come to realize the full potential of our research organization and create a lasting impact.\n",
+      "probe 1: robust": "robust",
+      "probe 2: a robust bridge": "a robust bridge",
+      "probe 3: robustness": "robustness",
+      "probe 4: in order to": "in order to",
+      "probe 5: whether or not": "whether or not",
+      "probe 6: end result": "end result",
+      "probe 7: as of my knowledge cutoff.": "as of my knowledge cutoff.",
+      "probe 8: in order to in order to": "in order to in order to",
+      "probe 9: It worked. Certainly, we continued.": "It worked. Certainly, we continued.",
+      "probe 10: It worked.\nCertainly, we continued.": "It worked.\nCertainly, we continued."
+    },
+    "tags": {
+      "Baseline": "ss04",
+      "Casual": "ss05",
+      "Professional": "ss06",
+      "Leadership": "ss07"
+    },
+    "unit": 64,
+    "upem": 1000,
+    "repetitions": 20,
+    "wasm": true
+  },
+  "nativeHarfBuzz": {
+    "version": "12.3.2",
+    "cases": {
+      "library-workshop_before": {
+        "off": 777216,
+        "raw": {
+          "Baseline": 9,
+          "Casual": 7,
+          "Professional": 10,
+          "Leadership": 10
+        }
+      },
+      "library-workshop_after": {
+        "off": 751845,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Professional": 0,
+          "Leadership": 0
+        }
+      },
+      "collaboration_before": {
+        "off": 1106345,
+        "raw": {
+          "Baseline": 42,
+          "Casual": 40,
+          "Professional": 42,
+          "Leadership": 42
+        }
+      },
+      "collaboration_after": {
+        "off": 1028794,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Professional": 0,
+          "Leadership": 0
+        }
+      },
+      "probe 1: robust": {
+        "off": 3101,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 2,
+          "Professional": 2,
+          "Leadership": 2
+        }
+      },
+      "probe 2: a robust bridge": {
+        "off": 7112,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 2,
+          "Professional": 2,
+          "Leadership": 2
+        }
+      },
+      "probe 3: robustness": {
+        "off": 5144,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Professional": 0,
+          "Leadership": 0
+        }
+      },
+      "probe 4: in order to": {
+        "off": 5003,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 1,
+          "Professional": 2,
+          "Leadership": 2
+        }
+      },
+      "probe 5: whether or not": {
+        "off": 7122,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 1,
+          "Professional": 2,
+          "Leadership": 2
+        }
+      },
+      "probe 6: end result": {
+        "off": 4754,
+        "raw": {
+          "Baseline": 1,
+          "Casual": 1,
+          "Professional": 2,
+          "Leadership": 2
+        }
+      },
+      "probe 7: as of my knowledge cutoff.": {
+        "off": 12630,
+        "raw": {
+          "Baseline": 10,
+          "Casual": 10,
+          "Professional": 10,
+          "Leadership": 10
+        }
+      },
+      "probe 8: in order to in order to": {
+        "off": 10206,
+        "raw": {
+          "Baseline": 4,
+          "Casual": 2,
+          "Professional": 4,
+          "Leadership": 4
+        }
+      },
+      "probe 9: It worked. Certainly, we continued.": {
+        "off": 16793,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 2,
+          "Professional": 2,
+          "Leadership": 2
+        }
+      },
+      "probe 10: It worked.\nCertainly, we continued.": {
+        "off": 16593,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Professional": 0,
+          "Leadership": 0
+        }
+      }
+    },
+    "timingsMsPerProfile": {
+      "library-workshop_before": 2.7639213498332538,
+      "library-workshop_after": 2.455804687633645,
+      "collaboration_before": 3.758021350222407,
+      "collaboration_after": 3.52013958763564
+    }
+  },
+  "nativeCoreText": {
+    "cases": {
+      "collaboration_after": {
+        "off": 1028794,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Leadership": 0,
+          "Professional": 0
+        }
+      },
+      "collaboration_before": {
+        "off": 1106345,
+        "raw": {
+          "Baseline": 42,
+          "Casual": 40,
+          "Leadership": 42,
+          "Professional": 42
+        }
+      },
+      "library-workshop_after": {
+        "off": 751845,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Leadership": 0,
+          "Professional": 0
+        }
+      },
+      "library-workshop_before": {
+        "off": 777216,
+        "raw": {
+          "Baseline": 9,
+          "Casual": 7,
+          "Leadership": 10,
+          "Professional": 10
+        }
+      },
+      "probe 1: robust": {
+        "off": 3101,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 2,
+          "Leadership": 2,
+          "Professional": 2
+        }
+      },
+      "probe 2: a robust bridge": {
+        "off": 7112,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 2,
+          "Leadership": 2,
+          "Professional": 2
+        }
+      },
+      "probe 3: robustness": {
+        "off": 5144,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Leadership": 0,
+          "Professional": 0
+        }
+      },
+      "probe 4: in order to": {
+        "off": 5003,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 1,
+          "Leadership": 2,
+          "Professional": 2
+        }
+      },
+      "probe 5: whether or not": {
+        "off": 7122,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 1,
+          "Leadership": 2,
+          "Professional": 2
+        }
+      },
+      "probe 6: end result": {
+        "off": 4754,
+        "raw": {
+          "Baseline": 1,
+          "Casual": 1,
+          "Leadership": 2,
+          "Professional": 2
+        }
+      },
+      "probe 7: as of my knowledge cutoff.": {
+        "off": 12630,
+        "raw": {
+          "Baseline": 10,
+          "Casual": 10,
+          "Leadership": 10,
+          "Professional": 10
+        }
+      },
+      "probe 8: in order to in order to": {
+        "off": 10206,
+        "raw": {
+          "Baseline": 4,
+          "Casual": 2,
+          "Leadership": 4,
+          "Professional": 4
+        }
+      },
+      "probe 9: It worked. Certainly, we continued.": {
+        "off": 16793,
+        "raw": {
+          "Baseline": 2,
+          "Casual": 2,
+          "Leadership": 2,
+          "Professional": 2
+        }
+      },
+      "probe 10: It worked.\nCertainly, we continued.": {
+        "off": 16593,
+        "raw": {
+          "Baseline": 0,
+          "Casual": 0,
+          "Leadership": 0,
+          "Professional": 0
+        }
+      }
+    },
+    "timingsMsPerProfile": {
+      "collaboration_after": 7.288026562309824,
+      "collaboration_before": 7.848908854430192,
+      "library-workshop_after": 5.143157291604439,
+      "library-workshop_before": 5.330815624984098
+    }
+  },
+  "webkit": {
+    "fontLoadMs": 3,
+    "wasmVersion": "15.0.0",
+    "wasmLoadMs": 9,
+    "cases": {
+      "library-workshop_before": {
+        "dom": {
+          "off": 777216,
+          "raw": {
+            "Baseline": 4,
+            "Casual": 4,
+            "Professional": 4,
+            "Leadership": 4
+          }
+        },
+        "domAlias": {
+          "off": 777216,
+          "raw": {
+            "Baseline": 4,
+            "Casual": 4,
+            "Professional": 4,
+            "Leadership": 4
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 792542.724609375,
+          "raw": {
+            "Baseline": 3.9998292922973633,
+            "Casual": 3.9998292922973633,
+            "Professional": 3.9998292922973633,
+            "Leadership": 3.9998292922973633
+          }
+        },
+        "canvas": {
+          "off": 777216,
+          "raw": {
+            "Baseline": 9,
+            "Casual": 7,
+            "Professional": 10,
+            "Leadership": 10
+          },
+          "original": 777216,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 777216,
+          "raw": {
+            "Baseline": 9,
+            "Casual": 7,
+            "Professional": 10,
+            "Leadership": 10
+          }
+        }
+      },
+      "library-workshop_after": {
+        "dom": {
+          "off": 751845,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 751845,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 766955.7571411133,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 751845,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          },
+          "original": 751845,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 751845,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        }
+      },
+      "collaboration_before": {
+        "dom": {
+          "off": 1106345,
+          "raw": {
+            "Baseline": 36,
+            "Casual": 36,
+            "Professional": 36,
+            "Leadership": 36
+          }
+        },
+        "domAlias": {
+          "off": 1106345,
+          "raw": {
+            "Baseline": 36,
+            "Casual": 36,
+            "Professional": 36,
+            "Leadership": 36
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 1124681.5490722656,
+          "raw": {
+            "Baseline": 35.99953651428223,
+            "Casual": 35.99953651428223,
+            "Professional": 35.99953651428223,
+            "Leadership": 35.99953651428223
+          }
+        },
+        "canvas": {
+          "off": 1106345,
+          "raw": {
+            "Baseline": 42,
+            "Casual": 40,
+            "Professional": 42,
+            "Leadership": 42
+          },
+          "original": 1106345,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 1106345,
+          "raw": {
+            "Baseline": 42,
+            "Casual": 40,
+            "Professional": 42,
+            "Leadership": 42
+          }
+        }
+      },
+      "collaboration_after": {
+        "dom": {
+          "off": 1028794,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 1028794,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 1047018.6157226562,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 1028794,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          },
+          "original": 1028794,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 1028794,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        }
+      },
+      "probe 1: robust": {
+        "dom": {
+          "off": 3101,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        },
+        "domAlias": {
+          "off": 3101,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 3556.0073852539062,
+          "raw": {
+            "Baseline": 1.999974250793457,
+            "Casual": 1.999974250793457,
+            "Professional": 1.999974250793457,
+            "Leadership": 1.999974250793457
+          }
+        },
+        "canvas": {
+          "off": 3101,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          },
+          "original": 3101,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 3101,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        }
+      },
+      "probe 2: a robust bridge": {
+        "dom": {
+          "off": 7112,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        },
+        "domAlias": {
+          "off": 7112,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 7597.0001220703125,
+          "raw": {
+            "Baseline": 2.000093460083008,
+            "Casual": 2.000093460083008,
+            "Professional": 2.000093460083008,
+            "Leadership": 2.000093460083008
+          }
+        },
+        "canvas": {
+          "off": 7112,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          },
+          "original": 7112,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 7112,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        }
+      },
+      "probe 3: robustness": {
+        "dom": {
+          "off": 5144,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 5144,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 5641.0064697265625,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 5144,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          },
+          "original": 5144,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 5144,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        }
+      },
+      "probe 4: in order to": {
+        "dom": {
+          "off": 5003,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 5003,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 5448.005676269531,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 5003,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 1,
+            "Professional": 2,
+            "Leadership": 2
+          },
+          "original": 5003,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 5003,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 1,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        }
+      },
+      "probe 5: whether or not": {
+        "dom": {
+          "off": 7122,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 7122,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 7610.0006103515625,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 7122,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 1,
+            "Professional": 2,
+            "Leadership": 2
+          },
+          "original": 7122,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 7122,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 1,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        }
+      },
+      "probe 6: end result": {
+        "dom": {
+          "off": 4754,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 4754,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 5210.0067138671875,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 4754,
+          "raw": {
+            "Baseline": 1,
+            "Casual": 1,
+            "Professional": 2,
+            "Leadership": 2
+          },
+          "original": 4754,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 4754,
+          "raw": {
+            "Baseline": 1,
+            "Casual": 1,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        }
+      },
+      "probe 7: as of my knowledge cutoff.": {
+        "dom": {
+          "off": 12630,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 12630,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 13200.004577636719,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 12630,
+          "raw": {
+            "Baseline": 10,
+            "Casual": 10,
+            "Professional": 10,
+            "Leadership": 10
+          },
+          "original": 12630,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 12630,
+          "raw": {
+            "Baseline": 10,
+            "Casual": 10,
+            "Professional": 10,
+            "Leadership": 10
+          }
+        }
+      },
+      "probe 8: in order to in order to": {
+        "dom": {
+          "off": 10206,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 10206,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 10695.999145507812,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 10206,
+          "raw": {
+            "Baseline": 4,
+            "Casual": 2,
+            "Professional": 4,
+            "Leadership": 4
+          },
+          "original": 10206,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 10206,
+          "raw": {
+            "Baseline": 4,
+            "Casual": 2,
+            "Professional": 4,
+            "Leadership": 4
+          }
+        }
+      },
+      "probe 9: It worked. Certainly, we continued.": {
+        "dom": {
+          "off": 16793,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 16793,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 17496.002197265625,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 16793,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          },
+          "original": 16793,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 16793,
+          "raw": {
+            "Baseline": 2,
+            "Casual": 2,
+            "Professional": 2,
+            "Leadership": 2
+          }
+        }
+      },
+      "probe 10: It worked.\nCertainly, we continued.": {
+        "dom": {
+          "off": 16593,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domAlias": {
+          "off": 16593,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "domSlopSansStyle": {
+          "off": 17696.006774902344,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        },
+        "canvas": {
+          "off": 16593,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          },
+          "original": 16593,
+          "markDeltas": {
+            "ss01": 0,
+            "ss02": 0,
+            "ss03": 0
+          }
+        },
+        "wasm": {
+          "off": 16593,
+          "raw": {
+            "Baseline": 0,
+            "Casual": 0,
+            "Professional": 0,
+            "Leadership": 0
+          }
+        }
+      }
+    },
+    "timingsMsPerProfile": {
+      "dom": {
+        "library-workshop_before": 0.225,
+        "library-workshop_after": 0.2125,
+        "collaboration_before": 0.1875,
+        "collaboration_after": 0.2
+      },
+      "domAlias": {
+        "library-workshop_before": 0.2125,
+        "library-workshop_after": 0.2,
+        "collaboration_before": 0.1875,
+        "collaboration_after": 0.1875
+      },
+      "domSlopSansStyle": {
+        "library-workshop_before": 0.3125,
+        "library-workshop_after": 0.275,
+        "collaboration_before": 0.2375,
+        "collaboration_after": 0.2625
+      },
+      "canvas": {
+        "library-workshop_before": 5.375,
+        "library-workshop_after": 4.9375,
+        "collaboration_before": 7.85,
+        "collaboration_after": 7.275
+      },
+      "wasm": {
+        "library-workshop_before": 4.125,
+        "library-workshop_after": 3.9125,
+        "collaboration_before": 6.05,
+        "collaboration_after": 5.625
+      }
+    }
+  }
+}

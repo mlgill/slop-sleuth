@@ -1,0 +1,105 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Weighted font measurement experiment</title>
+<script>
+window.run = async function () {
+  const fixture = await (await fetch("fixtures.json")).json();
+  const {cases,tags,unit,upem,repetitions} = fixture;
+  const marks = ["ss01","ss02","ss03"];
+  const all = [...marks,...Object.values(tags)];
+  const css = tag => all.map(t => '"'+t+'" '+(t===tag?1:0)).join(",");
+  const alias = tag => tag ? "Sleuth"+tag : "SleuthOff";
+  const fontSize = upem/16; // 16 font units per CSS pixel, exact binary scaling
+  const style = document.createElement("style");
+  style.textContent = [null,...all].map(tag =>
+    `@font-face {font-family:${alias(tag)}; src:url("SlopSleuthWeighted.ttf");font-feature-settings:${css(tag)};}`
+  ).join("\n") + `\n@font-face {font-family:SleuthOriginal;src:url("SlopSleuthSelect.ttf");}`;
+  document.head.append(style);
+  const start = performance.now();
+  await Promise.all(["SleuthOriginal",...[null,...all].map(alias)].map(f =>
+    document.fonts.load(fontSize+"px "+f)));
+  const fontLoadMs = performance.now()-start;
+
+  const meter=document.createElement("span");
+  meter.style.cssText = "position:fixed;top:0;left:0;visibility:hidden;white-space:pre;pointer-events:none";
+  document.body.append(meter);
+  function dom(text,tag,padded=false,useAlias=false) {
+    meter.style.font = (padded?2048:fontSize)+"px/1 "+(useAlias?alias(tag):"SleuthOff");
+    meter.style.fontKerning = padded?"none":"normal";
+    meter.style.fontFeatureSettings = useAlias?"normal":css(tag);
+    let sum=0;
+    for(const line of text.split("\n")){
+      meter.textContent=padded?" "+line+" ":line;
+      sum+=meter.getBoundingClientRect().width;
+    }
+    return sum*(padded?upem/2048:upem/fontSize);
+  }
+  const ctx = document.createElement("canvas").getContext("2d");
+  ctx.fontKerning = "normal";
+  function canvas(text,tag,original=false) {
+    ctx.font=fontSize+"px "+(original?"SleuthOriginal":alias(tag));
+    return text.split("\n").reduce((sum,line)=>sum+ctx.measureText(line).width,0)*upem/fontSize;
+  }
+
+  // Optional independent HarfBuzz WASM shaping path, no CSS or glyph rendering.
+  let wasm = null, wasmVersion = null, wasmLoadMs = null;
+  if (fixture.wasm) {
+    const load = performance.now();
+    const hb = await import("./hb/index.mjs");
+    const bytes = await (await fetch("SlopSleuthWeighted.ttf")).arrayBuffer();
+    const face = new hb.Face(new hb.Blob(bytes));
+    const font = new hb.Font(face);
+    font.setScale(upem,upem);
+    const options = new Map([null,...all].map(tag => [
+      tag, all.map(t=>new hb.Feature(t,t===tag?1:0))
+    ]));
+    wasm = (text,tag) => {
+      let sum=0;
+      for(const line of text.split("\n")){
+        if(!line)continue;
+        const buffer=new hb.Buffer();
+        buffer.addText(line);
+        buffer.setDirection(hb.Direction.LTR);
+        buffer.setScript("Latn");
+        buffer.setLanguage("en");
+        hb.shape(font,buffer,options.get(tag));
+        for(const p of buffer.getGlyphPositions()) sum+=p.xAdvance;
+      }
+      return sum;
+    };
+    wasmVersion=hb.versionString();
+    wasmLoadMs=performance.now()-load;
+  }
+  function measure(method,text) {
+    const off=method(text,null);
+    const raw=Object.fromEntries(Object.entries(tags).map(([profile,tag])=>[profile,(method(text,tag)-off)/unit]));
+    return {off,raw};
+  }
+  const methods = {dom,domAlias:(t,tag)=>dom(t,tag,false,true),domSlopSansStyle:(t,tag)=>dom(t,tag,true),canvas};
+  if(wasm)methods.wasm=wasm;
+  const result = {fontLoadMs,wasmVersion,wasmLoadMs,cases:{},timingsMsPerProfile:{}};
+  for(const [name,text] of Object.entries(cases)){
+    const row=Object.fromEntries(Object.entries(methods).map(([k,v])=>[k,measure(v,text)]));
+    row.canvas.original=canvas(text,null,true);
+    row.canvas.markDeltas=Object.fromEntries(marks.map(t=>[t,canvas(text,t)-row.canvas.off]));
+    result.cases[name]=row;
+  }
+  // Warm, repeated fixture measurements; each request shapes off + one scoring feature.
+  for(const [method,fn] of Object.entries(methods)){
+    result.timingsMsPerProfile[method]={};
+    for(const [name,text] of Object.entries(cases)){
+      if(!name.includes("_"))continue;
+      const begin=performance.now();
+      for(let i=0;i<repetitions;i++){
+        for(const tag of Object.values(tags)) {
+          fn(text,tag)-fn(text,null);
+        }
+      }
+      result.timingsMsPerProfile[method][name]=(performance.now()-begin)/(repetitions*Object.keys(tags).length);
+    }
+  }
+  meter.remove();
+  return result;
+};
+</script>
+<body>Local font measurement experiment.</body>
