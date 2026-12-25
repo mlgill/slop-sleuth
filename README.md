@@ -18,10 +18,10 @@ Slop Sleuth checks prose locally. It points to phrases worth a second look, expl
 
 ## Quick start
 
-Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). For the [browser preview](#browser-preview) or [Marked](#marked-on-mac), clone the preview branch and run the commands below from its directory.
+Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). For the [browser preview](#browser-preview) or [Marked](#marked-on-mac), clone the repository and run the commands below from its directory.
 
 ```sh
-git clone --branch rc/optional-fonts https://github.com/mlgill/slop-sleuth.git
+git clone https://github.com/mlgill/slop-sleuth.git
 cd slop-sleuth
 ```
 
@@ -32,13 +32,13 @@ Install the CLI from Git.
 If you already have an earlier installation, follow the [migration guide](docs/get-started.md#migrate-an-existing-installation) to avoid command conflicts. For a fresh installation, run the following commands.
 
 ```bash
-uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
+uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
 slop-sleuth README.md
 slop-sleuth --preset leadership-update -v status.md
 slop-sleuth -t 60 docs/*.md
 ```
 
-You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth README.md`.
+You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth README.md`.
 
 ## Browser preview
 
@@ -155,7 +155,7 @@ For a separate sidebar with clickable findings, install the [optional local read
 
 ```sh
 uv venv --python 3.13 .reader
-uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://github.com/mlgill/slop-sleuth@v0.1.0'
+uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://github.com/mlgill/slop-sleuth.git'
 .reader/bin/slop-sleuth --viz --watch draft.md
 ```
 
@@ -179,7 +179,7 @@ Register the local stdio MCP server with Claude Code or Codex. Append `--preset 
 Configure Claude Code with the CLI or `.mcp.json`.
 
 ```bash
-claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
+claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth-mcp
 ```
 
 ```json
@@ -187,7 +187,7 @@ claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleu
   "mcpServers": {
     "slop-sleuth": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp"]
     }
   }
 }
@@ -196,13 +196,13 @@ claude mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleu
 Configure Codex with the CLI or `~/.codex/config.toml`.
 
 ```bash
-codex mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
+codex mcp add slop-sleuth -- uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth-mcp
 ```
 
 ```toml
 [mcp_servers.slop-sleuth]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp"]
 ```
 
 To launch an installed binary directly without `uvx` on every startup, run `uv tool dir --bin` and point the client `command` at the absolute `slop-sleuth-mcp` path (avoid `~` in desktop client configs). For plugin launchers whose working directory differs from the caller workspace, pass `--require-absolute-paths`. See [docs/agents.md](./docs/agents.md) for dual-preset configurations.
