@@ -4,7 +4,7 @@ The [newspaper replay](../README.md) checks compatibility. Here we ask how often
 
 ## Scope and comparison
 
-We compared Eric W. Tramel’s [current main](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) on December 24, 2026 with Slop Sleuth at `fa0d18e15f5ecc8f4a66a978c4b8d9ee52aa63d1`. Only the defaults have directly comparable settings. The other rows describe features exclusive to this checkout.
+We compared Eric W. Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) on December 24, 2026 with Slop Sleuth at [the revision before the package rename](https://github.com/mlgill/slop-sleuth-history-2026-12-24/tree/fa0d18e15f5ecc8f4a66a978c4b8d9ee52aa63d1). Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
 
 | Area | Shared baseline | Additions under evaluation |
 | --- | --- | --- |

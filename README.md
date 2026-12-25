@@ -105,7 +105,7 @@ The [live preview](#marked-on-mac) shows the same engine score. This capture use
 
 **Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
 
-**Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other profiles adjust those rules for prose and exclude code. **Casual** gives lighter penalties to wordy personal writing. **Professional** uses the email profile. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
+**Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other preview profiles keep 39 rules, apply the settings of the corresponding six-rule CLI preset and exclude code. **Casual** gives lighter penalties to wordy personal writing. **Professional** uses the email settings. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
 
 **Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The penalty total and rate per 100 words use the selected profile’s penalties before the extra repetition adjustment.
 
@@ -119,7 +119,7 @@ The browser uses Canvas to measure font points because hidden HTML spans lost mu
 
 ### What the font catches
 
-On [9,001 newspaper pages](benchmark/README.md#inputs-and-limits), we compared exact character spans. Recall asks how many eligible engine findings the font marked. Agreement asks how many marks matched an eligible finding. The reference is Slop Sleuth. No human graded these pages.
+On December 25, 2026, we compared exact character spans on [9,001 newspaper pages](benchmark/README.md#inputs-and-limits). We used the selectable marking font for coverage and timing, shaping each page as one text run. The browser measures the weighted font line by line. Recall asks how many eligible engine findings the font marked. Agreement asks how many marks matched an eligible finding. The reference is Slop Sleuth. No human graded these pages. The left panel shows recall and the right shows agreement. Initial Default is the original two-rule font.
 
 ![Recall and agreement for patterns compiled into each font](experiments/font/results/font-compiled-coverage.png)
 
@@ -129,9 +129,9 @@ On [9,001 newspaper pages](benchmark/README.md#inputs-and-limits), we compared e
 | Quality | 10 | 99.87% | 100% | 49.5% |
 | All | 15 | 98.89% | 98.81% | 39.9% |
 
-The last column uses 24 Default rules, 15 Quality rules and 39 Baseline rules respectively. All matched 40,536 of 101,594 distinct engine spans. Its 490 extra marks are disagreements. The engine can check context and count repeated phrases across the document.
+The [last column](experiments/font/results/font-comparison.png) includes all findings from the corresponding 24 Default, 15 Quality or 39 Baseline rules. All matched 40,536 of 101,594 distinct engine spans. Its 490 extra marks are disagreements. The engine can check context and count repeated phrases across the document.
 
-On 128 sampled pages, median times in milliseconds on an Apple M4 were:
+Each median below covers 512 measurements on an Apple M4, four rounds on the same 128 pages. Times are in milliseconds per page.
 
 | Marks | Engine with matching rule families | HarfBuzz shaping | Shaping and extracting marks |
 | --- | ---: | ---: | ---: |
@@ -139,9 +139,9 @@ On 128 sampled pages, median times in milliseconds on an Apple M4 were:
 | Quality | 9.82 | 3.43 | 4.30 |
 | All | 11.68 | 11.41 | 12.48 |
 
-Only Quality was faster with extraction. Engine timings include parsing, context checks and scoring. Shaping omits explanations and browser layout.
+Only Quality was faster with extraction. Engine timings include parsing, context checks, scoring and filtering matches to compiled spellings. Shaping omits explanations and browser layout.
 
-On a separate 200-page sample, the font matched the engine’s raw penalties for compiled spellings on 182 pages per profile (91%). That comparison excludes other spellings and document-wide rules. See the [measurements, font credits and reproduction steps](experiments/font/BENCHMARKS.md).
+On a separate 200-page sample, the font matched the engine’s raw penalties for compiled spellings on 182 pages per profile (91%). Those spellings accounted for 20.5% to 22.2% of total engine penalty points across profiles. See the [measurements, font credits and reproduction steps](experiments/font/BENCHMARKS.md).
 
 ## Optional annotations and sidebar reader
 
@@ -311,13 +311,13 @@ Slop Sleuth currently supports English only. A rule can flag a deliberate choice
 
 ## Benchmark snapshot
 
-On December 24, 2026, we ran Slop Sleuth and Eric W. Tramel’s slop-guard on the same 9,001 public-domain newspaper pages. The default scores matched on every page, with a median of 90. Neither project showed a consistent speed advantage. The charts show Slop Sleuth’s results.
+On December 24, 2026, we ran Slop Sleuth and Eric W. Tramel’s slop-guard on the same 9,001 public-domain newspaper pages. The [measured revision](benchmark/README.md#inputs-and-limits) predates the package rename. The scoring rules are unchanged. The default scores matched on every page, with a median of 90. Neither project showed a consistent speed advantage. The charts show Slop Sleuth’s results. The relationship between word count and score was weak (Pearson’s r = −0.107).
 
 ![Distribution of Slop Sleuth default scores across 9,001 newspaper pages](benchmark/output/score_histogram.white.png)
 
 ![Default score against word count for each newspaper page](benchmark/output/score_vs_length_scatter.white.png)
 
-We also timed each default rule on 128 of those pages. The chart highlights the four slowest rules in the longest group of pages.
+We also timed each default rule on 128 of those pages. The chart highlights the four slowest rules in the longest group of pages. SlopWord skips its regular expression scan when a page contains no candidate words, so its timing can vary sharply between groups.
 
 ![Median time per rule in milliseconds for eight groups of increasing page length](benchmark/output/rule_compute_time_curves.png)
 
