@@ -228,6 +228,10 @@ async function preview() {
   mapFindings();
   try {
     const response = await fetch('/preview', {method:'POST', body:source});
+    if (response.status === 413) {
+      if (source === editor.value) article.textContent = 'Preview limited to 100,000 bytes.';
+      return;
+    }
     if (!response.ok) throw Error();
     const template = document.createElement('template');
     template.innerHTML = await response.text();
@@ -246,7 +250,7 @@ async function preview() {
     renderedSource = source;
     mapFindings();
   } catch {
-    if (source === editor.value) article.textContent = 'Preview unavailable. Check Pandoc or use Edit to read the source.';
+    if (source === editor.value) article.textContent = 'Preview unavailable. Check Pandoc.';
   }
 }
 function editing(active) {
@@ -354,7 +358,7 @@ async function watchFile() {
   load.textContent = 'Load saved version';
   load.hidden = true;
   status.after(load);
-  document.querySelector('footer').textContent = 'Save or press ⌘S to write your changes to this file.';
+  const footer = document.querySelector('footer');
   const headers = {'X-Sleuth': location.hash.slice(1)};
   const unavailable = 'File unavailable · Draft kept';
   let disk, pending, saving = false;
@@ -365,6 +369,7 @@ async function watchFile() {
   function accept(snapshot) {
     disk = snapshot;
     editor.readOnly = !disk.editable;
+    footer.textContent = disk.editable ? 'Save or press ⌘S to write your changes to this file.' : '';
     pending = null;
     status.textContent = disk.editable ? 'Live updates from: ' + disk.name : disk.readOnly || 'Mixed line endings · Normalize before editing';
     buttons();

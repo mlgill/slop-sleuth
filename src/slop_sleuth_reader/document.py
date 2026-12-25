@@ -221,11 +221,21 @@ def open_document(path: Path, edit: bool) -> Iterator[Document]:
     if os.name != "posix":
         raise ValueError("The browser companion requires macOS or Linux.")
     path = path.resolve(strict=True)
-    flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
+    flags = os.O_DIRECTORY | os.O_NOFOLLOW
+    if hasattr(os, "O_SEARCH"):
+        flags |= os.O_SEARCH
     directory = os.open(path.anchor, flags)
     try:
-        for name in path.parts[1:-1]:
-            child = os.open(name, flags, dir_fd=directory)
+        for index, name in enumerate(path.parts[1:-1], start=1):
+            try:
+                child = os.open(name, flags, dir_fd=directory)
+            except PermissionError:
+                if sys.platform != "linux":
+                    raise
+                child = os.open(name, flags | os.O_PATH, dir_fd=directory)
+                if index == len(path.parts) - 2:
+                    # Linux O_PATH descriptors cannot take the save lock.
+                    edit = False
             os.close(directory)
             directory = child
         document = Document(directory, path.name, edit)

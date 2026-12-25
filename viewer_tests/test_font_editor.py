@@ -13,12 +13,14 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
     """The writer can save a file and keep a draft when the disk changes."""
     root = Path(__file__).resolve().parents[1]
     sample = root / "examples/library-workshop"
-    path = tmp_path.resolve() / "Workshop.md"
+    path = tmp_path.resolve() / "Shared" / "Workshop.md"
+    path.parent.mkdir()
     path.write_bytes((sample / "before.md").read_bytes())
     path.parent.chmod(0o770)
     path.chmod(0o660)
     link = path.with_name("Selected.md")
     link.symlink_to(path)
+    tmp_path.chmod(0o310)  # A known path can be opened without listing its parent.
     edited = (sample / "after.md").read_text()
     with subprocess.Popen(
         [sys.executable, "-m", "slop_sleuth_reader.font.browser", str(link)],
@@ -127,4 +129,5 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 browser.close()
                 assert path.read_text() == draft
         finally:
+            tmp_path.chmod(0o700)
             server.terminate()
