@@ -52,7 +52,9 @@ def test_edit_revert_and_group_order():
     ]
     assert b"Paragraph 4" in first and b"Paragraph 4" not in edited
     assert first == preview(source)
-    leadership = first.split(b'id="sleuth-panel-leadership"', 1)[1]
+    leadership = first.split(b'data-group="all"', 1)[1]
+    assert first.count(b'data-group="all"') == 1
+    assert first.count(b'data-group="Paragraph 1"') == 1
     assert leadership.index(b"Document-wide") < leadership.index(b"Paragraph 1")
     assert b"Heading 1" not in leadership
     assert b"Paragraph 3" not in leadership

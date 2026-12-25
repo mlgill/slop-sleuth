@@ -44,11 +44,9 @@ def radios(name: str, choices: list[str], selected: str) -> str:
     )
 
 
-def findings(report: AnalysisPayload, source: str) -> str:
+def grouped(report: AnalysisPayload, source: str) -> dict:
     """Use the reader's own single-level, source-ordered block summaries."""
     hits = report["violations"]
-    if not hits:
-        return ""
     doc = AnalysisDocument.from_text(source)
     located = []
     for hit in hits:
@@ -68,39 +66,65 @@ def findings(report: AnalysisPayload, source: str) -> str:
             "exclusions": [{"start": a, "end": b} for a, b in code_spans(doc)],
         },
     )
-    opened = (
-        " open"
-        if sum(title.startswith("Paragraph ") for title, _, _ in groups) <= 5
-        else ""
-    )
+    return {
+        title: (block, [hits[i - 1] for i in indices])
+        for title, block, indices in groups
+    }
+
+
+def findings(reports: dict[str, AnalysisPayload], source: str) -> str:
+    """Share the actual disclosure elements across profiles, even without JavaScript."""
+    if not any(r["violations"] for r in reports.values()):
+        return ""
+    by_profile = {name: grouped(report, source) for name, report in reports.items()}
+    # All profiles split the same source, including clean blocks.
+    titles = next(iter(by_profile.values()))
+    opened = " open" if sum(t.startswith("Paragraph ") for t in titles) <= 5 else ""
+    counts = {
+        name: len(report["violations"])
+        for name, report in reports.items()
+        if report["violations"]
+    }
+    visible = " ".join(counts)
     result = [
-        f'<details{opened} data-group="all" class="sleuth-findings"><summary><b>Findings · {len(hits)}</b></summary>'
+        f'<details{opened} data-group="all" data-show="{visible}" class="sleuth-findings"><summary>'
     ]
-    for title, block, indices in groups:
-        if not indices:
-            continue
-        rows = []
-        for i in indices:
-            hit = hits[i - 1]
-            rule = hit["rule"]
-            label = LABELS.get(rule, rule.replace("_", " ").capitalize())
-            match = " ".join(hit["match"].split())
-            detail = (
-                "" if rule in WIDE and rule != "phrase_reuse" else f" · {escape(match)}"
+    for name, count in counts.items():
+        result.append(f'<b data-show="{name}">Findings · {count}</b>')
+    result.append("</summary>")
+    for title in titles:
+        labels, lists, profiles = [], [], []
+        for name, groups in by_profile.items():
+            block, hits = groups[title]
+            if not hits:
+                continue
+            profiles.append(name)
+            labels.append(f'<span data-show="{name}">{summary(title, block)}</span>')
+            rows = []
+            for hit in hits:
+                rule = hit["rule"]
+                label = LABELS.get(rule, rule.replace("_", " ").capitalize())
+                match = " ".join(hit["match"].split())
+                detail = (
+                    ""
+                    if rule in WIDE and rule != "phrase_reuse"
+                    else f" · {escape(match)}"
+                )
+                rows.append(f"<li>{escape(label)} ({hit['penalty']}){detail}</li>")
+            lists.append(f'<ul data-show="{name}">{"".join(rows)}</ul>')
+        if profiles:
+            result.append(
+                f'<details data-group="{escape(title)}" data-show="{" ".join(profiles)}"><summary>{"".join(labels)}</summary>{"".join(lists)}</details>'
             )
-            rows.append(f"<li>{escape(label)} ({hit['penalty']}){detail}</li>")
-        result.append(
-            f"<details data-group='{escape(title)}'><summary>{summary(title, block)}</summary><ul>{''.join(rows)}</ul></details>"
-        )
     return "".join(result) + "</details>"
 
 
-def panel(report: AnalysisPayload, source: str) -> str:
+def panel(report: AnalysisPayload) -> str:
     """Show the weighted score alongside raw penalty magnitudes and their rate.
 
     Args:
         report: One pipeline's result.
-        source: Original Markdown input.
+
 
     Returns:
         Score and findings HTML, omitting unreliable metrics on short drafts.
@@ -118,7 +142,6 @@ def panel(report: AnalysisPayload, source: str) -> str:
     return (
         f"<strong>{report['score']}/100</strong> {words} words · "
         f"{points} penalty {'point' if points == 1 else 'points'}{rate}"
-        + findings(report, source)
     )
 
 
@@ -128,10 +151,19 @@ def main() -> None:
     prefix = PREFIX.match(source)
     assert prefix is not None  # Even a file without metadata has an empty prefix.
     offset = prefix.end()
-    reports = "".join(
-        f'<div data-score="{name}" class="sleuth-score-panel" id="sleuth-panel-{name.lower()}">{panel(analyze_text(source, pipeline=pipeline), source)}</div>'
+    scores = {
+        name: analyze_text(source, pipeline=pipeline)
         for name, pipeline in PIPELINES.items()
+    }
+    reports = "".join(
+        f'<div data-show="{name}" class="sleuth-score-panel">{panel(report)}</div>'
+        for name, report in scores.items()
     )
+    if (
+        next(iter(scores.values()))["word_count"]
+        >= DEFAULT_HYPERPARAMETERS.short_text_word_count
+    ):
+        reports += findings(scores, source)
     # Escape plus signs so Apex cannot interpret ++ as inserted text.
     data = base64.b64encode((HERE / "SlopSleuthWeighted.ttf").read_bytes()).decode(
         "ascii"

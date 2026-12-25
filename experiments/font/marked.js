@@ -11,7 +11,6 @@
   document.addEventListener("change", ({ target }) => {
     if (target.matches("#sleuth-review input[type=radio]")) {
       choices.set(target.name, target.value);
-      restoreGroups();
     }
   });
   document.addEventListener("click", ({ target }) => {

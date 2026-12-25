@@ -207,6 +207,7 @@ async function watchFile() {
   status.after(load);
   document.querySelector('footer').textContent = 'Save or press ⌘S to write your changes to this file.';
   const headers = {'X-Sleuth': location.hash.slice(1)};
+  const unavailable = 'File unavailable · Draft kept';
   let disk, pending, saving = false;
   function buttons() {
     load.hidden = !pending;
@@ -258,6 +259,7 @@ async function watchFile() {
       if (saving || disk !== base) return;
       if (!disk) {
         title.textContent = latest.name;
+        document.title = 'Slop Sleuth · ' + latest.name;
         show(latest);
       } else if (latest.revision !== disk.revision) {
         if (editor.value === disk.text || editor.value === latest.text) show(latest);
@@ -266,9 +268,9 @@ async function watchFile() {
           status.textContent = 'File changed · Draft kept';
           buttons();
         }
-      } else if (pending || latest.editable !== disk.editable) accept(latest);
+      } else if (pending || status.textContent === unavailable || latest.editable !== disk.editable) accept(latest);
     } catch {
-      status.textContent = 'File unavailable · Draft kept';
+      status.textContent = unavailable;
     } finally {
       setTimeout(poll, 1000);
     }

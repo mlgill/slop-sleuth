@@ -37,11 +37,10 @@ body:has(#sleuth-review) :is(#wrapper, p, li, blockquote, th, td, h1, h2, h3, h4
 #sleuth-review .sleuth-score-panel > strong { color: #116657; font: 650 26px system-ui; margin-right: 12px }
 #sleuth-review summary { color: #505862; margin: 6px 0 }
 #sleuth-review ul { margin: 4px 0 12px; padding-left: 20px }
-.sleuth-score-panel { display: none !important; }
-body:has(#sleuth-score-baseline:checked) #sleuth-panel-baseline,
-body:has(#sleuth-score-casual:checked) #sleuth-panel-casual,
-body:has(#sleuth-score-professional:checked) #sleuth-panel-professional,
-body:has(#sleuth-score-leadership:checked) #sleuth-panel-leadership { display: block !important; }
+#sleuth-review:has(#sleuth-score-baseline:checked) [data-show]:not([data-show*="Baseline"]),
+#sleuth-review:has(#sleuth-score-casual:checked) [data-show]:not([data-show*="Casual"]),
+#sleuth-review:has(#sleuth-score-professional:checked) [data-show]:not([data-show*="Professional"]),
+#sleuth-review:has(#sleuth-score-leadership:checked) [data-show]:not([data-show*="Leadership"]) { display:none !important }
 
 #sleuth-review summary strong { font-weight: 600; }
 #sleuth-review .sleuth-findings { margin-top: 8px; }
