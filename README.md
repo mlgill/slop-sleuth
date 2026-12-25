@@ -38,25 +38,31 @@ Pass a UTF-8 Markdown file up to 100,000 bytes or omit the filename to try the e
 
 Marked uses the font for the red underlines and Python for the score. This preview uses Marked’s [Apex renderer](https://github.com/ApexMarkdown/apex) and built-in GitHub style in WebKit.
 
-Marked 3 uses the same checkout. It embeds the font and styles. You can skip Pandoc and Font Book.
+Marked 3 uses the same checkout. Slop Sleuth embeds the font and styles, so you can skip Font Book, custom CSS and Pandoc.
 
-1. In Marked, open **Marked → Settings → Processor → Custom Rules**. This opens [Conductor](https://markedapp.com/help/Custom_Processor).
-2. Add a **Preprocessor** named Slop Sleuth and select **Manually enabled**.
-3. Enter the following paths for a checkout at `/Users/you/slop-sleuth`. Replace that prefix in both places with the path shown by `pwd` in your checkout.
+Run `pwd` in the folder where you ran `uv sync --locked --no-dev`. Replace `/Users/you/slop-sleuth` in both examples below with the path it prints.
 
-   **Run Command**
+1. In Marked, choose **Marked → Settings → Processor → Custom Rules** to open [Conductor](https://markedapp.com/help/Custom_Processor).
+2. Add a rule named **Slop Sleuth**. Select **Pre** (preprocessor) and check **Enabled**. Remove the default filename condition if present and keep only **Manually enabled**.
+3. Click **+ Action** and choose **Run Command**. Keep the quotes around the Python path.
 
    ```sh
    "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
    ```
 
-   **Insert JavaScript File**
+   `uv sync --locked --no-dev` creates `.venv` and installs Slop Sleuth there. The command runs the installed Marked module with `.venv/bin/python`, which uv creates locally. The Python executable is outside version control.
+
+4. Click **+ Action** again and choose **Insert JavaScript File**. Select [src/slop_sleuth_reader/font/marked.js](src/slop_sleuth_reader/font/marked.js) from the repository.
 
    ```text
    /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
    ```
 
-4. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
+5. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
+
+![Slop Sleuth in Conductor with Pre and Enabled selected, Manually enabled as the only condition, and Run Command above Insert JavaScript File](docs/assets/marked-conductor.png)
+
+*This screenshot was anonymized and the fields widened to show both example paths in full.*
 
 [Try the workshop draft](docs/marked.md).
 
