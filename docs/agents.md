@@ -59,7 +59,7 @@ Keep the Git source in the command so a fresh setup selects the same project.
 
 ## Use an installed executable
 
-Install Slop Sleuth with the command in [Get started](get-started.md#install-the-cli), then run `uv tool dir --bin`. Point the MCP command at the absolute `slop-sleuth-mcp` path in that directory, with no arguments for the default preset or `["--preset", "writing_quality"]` for `writing_quality`. Running the executable directly avoids invoking `uvx` on every connection.
+Install Slop Sleuth with the command in [the CLI guide](cli.md#install-the-cli), then run `uv tool dir --bin`. Point the MCP command at the absolute `slop-sleuth-mcp` path in that directory, with no arguments for the default preset or `["--preset", "writing_quality"]` for `writing_quality`. Running the executable directly avoids invoking `uvx` on every connection.
 
 After installing or upgrading, confirm `--help` lists `--preset`, reconnect the client, list its tools, and call both `check_slop` and `check_slop_file` on a prose sample to verify structured output. Server startup alone does not test the output schema.
 

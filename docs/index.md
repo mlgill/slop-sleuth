@@ -1,25 +1,9 @@
----
-icon: lucide/book-open-text
----
+# Slop Sleuth
 
-# Slop Sleuth docs
+[Get started](get-started.md) with the browser or Marked on Mac. Font marks underline phrases as you read. The Python engine scores the whole document.
 
-Slop Sleuth checks English prose locally with deterministic rules. It scores text from 0 to 100, marks phrases to review, and returns plain rewrite advice.
+Try the [Marked workshop](marked.md), compare [writing profiles](writing-profiles.md) or browse the [rule library](rules/index.md). The [optional sidebar reader](reader.md) lets you jump from a finding to its passage.
 
-Open a draft in the [browser preview](https://github.com/mlgill/slop-sleuth#browser-preview) or [Marked on macOS](integrations.md#marked-on-macos). For a separate sidebar, see the [optional reader](reader.md).
+## Python only
 
-## Hello world
-
-From a folder containing a README.md file, try the command line with `uvx`.
-
-```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth README.md
-```
-
-This runs Slop Sleuth in a temporary environment and prints a one-line score. Add `-v` to see individual matches and rewrite advice.
-
-```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth -v README.md
-```
-
-See [Get started](get-started.md) for installation and CLI presets, or [Agents](agents.md) for Codex and Claude Code setup.
+Use the [command line](cli.md) to check a file, [connect an agent](agents.md) over MCP or [fit a custom configuration](fitting.md) to examples.

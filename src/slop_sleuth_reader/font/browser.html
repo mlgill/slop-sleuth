@@ -78,7 +78,7 @@ a { color:inherit }
       <option value="ss03" selected>All</option>
     </select>
   </label>
-  <label data-tip="Baseline uses standard penalties, while Casual is lighter for personal writing. Professional is tuned for email, and Leadership is stricter about repetition.">Scoring profile
+  <label data-tip="Baseline uses standard penalties. Casual gives wordy phrases one point each. Professional gives them two for work email. Leadership flags repeated passages sooner.">Scoring profile
     <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
   </label>
   <p>The score accounts for wording, context and document structure.</p>
@@ -366,7 +366,7 @@ async function watchFile() {
     disk = snapshot;
     editor.readOnly = !disk.editable;
     pending = null;
-    status.textContent = disk.editable ? 'Live updates from: ' + disk.name : 'Read-only file';
+    status.textContent = disk.editable ? 'Live updates from: ' + disk.name : disk.readOnly || 'Mixed line endings · Normalize before editing';
     buttons();
   }
   function show(snapshot) {
@@ -421,7 +421,7 @@ async function watchFile() {
           status.textContent = 'File changed · Draft kept';
           buttons();
         }
-      } else if (pending || status.textContent === unavailable || latest.editable !== disk.editable) accept(latest);
+      } else if (pending || status.textContent === unavailable || latest.editable !== disk.editable || latest.readOnly !== disk.readOnly) accept(latest);
     } catch {
       status.textContent = unavailable;
     } finally {

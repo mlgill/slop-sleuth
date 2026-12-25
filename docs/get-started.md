@@ -1,56 +1,49 @@
----
-icon: lucide/rocket
----
-
 # Get started
 
-For an interactive preview, follow the [browser](https://github.com/mlgill/slop-sleuth#browser-preview) or [Marked](https://github.com/mlgill/slop-sleuth#marked-on-mac) setup. To try the command line without installing a tool, use `uvx`.
+Choose the browser to edit Markdown directly or Marked on Mac to follow saves from your editor.
 
-## Run once
+Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/). Both previews share one checkout.
 
-```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth README.md
+```sh
+git clone https://github.com/mlgill/slop-sleuth.git
+cd slop-sleuth
+uv sync --locked --no-dev
 ```
 
-This runs the linter from Git without installing it permanently. Append `@<full-commit-sha>` to the URL to pin a revision.
+## Browser preview
 
-## Install the CLI
+For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the command below and open the local URL it prints.
 
-```bash
-uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
-slop-sleuth README.md
+```sh
+uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pin a full commit SHA when reproducibility matters.
+Pass your own Markdown file or omit the filename to try the examples. Choose Edit to change the source, then Save or ⌘S on Mac. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
-```bash
-uv tool install --from 'git+https://github.com/mlgill/slop-sleuth.git@<full-commit-sha>' slop-sleuth
-```
+## Marked on Mac
 
-For a desktop MCP client, `uv tool dir --bin` reports the directory containing the installed executable. Configure its absolute `slop-sleuth-mcp` path as the command. See [Agents](agents.md) for launch arguments and connection checks.
+Marked 3 uses the same checkout. It embeds the font and styles. You can skip Pandoc and Font Book.
 
-## Gate prose in CI
+1. In Marked, open **Marked → Settings → Processor → Custom Rules**. This opens [Conductor](https://markedapp.com/help/Custom_Processor).
+2. Add a **Preprocessor** named Slop Sleuth and select **Manually enabled**.
+3. Enter the following paths for a checkout at `/Users/you/slop-sleuth`. Replace that prefix in both places with the path shown by `pwd` in your checkout.
 
-The command exits with status 1 for scores below 60. The threshold does not change the score.
+   **Run Command**
 
-```bash
-slop-sleuth --threshold 60 README.md docs/**/*.md
-```
+   ```sh
+   "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
+   ```
 
-Add `-v` to inspect individual hits, or `-j` when you want JSON output for scripts.
+   **Insert JavaScript File**
 
-## Pick a rule preset
+   ```text
+   /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
+   ```
 
-Slop Sleuth has six presets. Three [audience profiles](writing-profiles.md) cover casual writing, professional email and leadership updates. The default targets model-generated tells. Pass `--preset writing_quality` for opinionated style checks, or `--preset all` to run both pipelines together.
+4. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
 
-```bash
-slop-sleuth README.md                           # default (24 rules)
-slop-sleuth --preset writing_quality README.md  # opinionated style (14 rules)
-slop-sleuth --preset all README.md              # both pipelines (38 rules)
-```
+[Try the workshop draft](marked.md).
 
-When the active pipeline includes any rule outside the default `ai_slop` category, each violation in the JSON output includes a `category` field (`"ai_slop"` or `"writing_quality"`), and the result includes `category_counts`. Default-only runs omit both fields.
+## Python only
 
-## Work from source
-
-See [development and verification](development.md) and [fitting a rule configuration](fitting.md). For local documentation, run `make docs-serve` or `make docs-build`.
+See [CLI commands](cli.md), [MCP setup](agents.md) and [fitting a custom configuration](fitting.md).

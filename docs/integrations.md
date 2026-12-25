@@ -2,7 +2,7 @@
 
 ## Marked on macOS
 
-For marks and scores in one window, follow the [live preview setup](https://github.com/mlgill/slop-sleuth#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font, and the JavaScript file keeps your selections across saves.
+For marks and scores in one window, follow the [live preview setup](get-started.md#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font, and the JavaScript file keeps your selections across saves.
 
 The **Font marks** setting controls the red underlines, while **Scoring** controls the penalties. In the [workshop draft](https://github.com/mlgill/slop-sleuth/blob/main/examples/library-workshop/before.md), hover over “in order to” and switch from Baseline to Casual. The penalty drops from two points to one. These WebKit captures use Marked’s [Apex renderer](https://github.com/ApexMarkdown/apex) and built-in GitHub style.
 

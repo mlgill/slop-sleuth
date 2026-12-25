@@ -1,6 +1,8 @@
 # Writing profiles
 
-Select a profile for the audience and purpose of a draft:
+For email, Professional charges two points for a wordy phrase such as “in order to”, compared with one in Casual. It also gives clichés and redundant pairs two points. Leadership flags longer passages repeated twice in a status update.
+
+In the browser and Marked these settings adjust six of the 39 rules. The Python audience presets below run just those six.
 
 | Profile | Intended use | Pattern penalty | Repeated phrase threshold |
 | --- | --- | --- | --- |

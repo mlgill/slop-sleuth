@@ -272,7 +272,7 @@ def main() -> None:
     block = (
         '<div id="sleuth-review">'
         f"""<div><b class="sleuth-help" data-tip="Default flags stock wording, while Quality flags wordiness, clichés and redundancy. All combines both.">Font marks</b>{radios("font", ["Default", "Quality", "All"], "All")}</div>"""
-        f"""<div><b class="sleuth-help" data-tip="Baseline uses standard penalties, while Casual is lighter for personal writing. Professional is tuned for email, and Leadership is stricter about repetition.">Scoring</b>{radios("score", list(PIPELINES), "Baseline")}</div>"""
+        f"""<div><b class="sleuth-help" data-tip="Baseline uses standard penalties. Casual gives wordy phrases one point each. Professional gives them two for work email. Leadership flags repeated passages sooner.">Scoring</b>{radios("score", list(PIPELINES), "Baseline")}</div>"""
         f"{reports}</div>"
     )
     separator = "\n\n" if offset and source[:offset] != "\ufeff" else ""

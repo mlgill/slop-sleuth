@@ -1,4 +1,6 @@
-# Fit a rule configuration
+# Fit a Python rule configuration
+
+Fitting writes a JSONL file with custom penalties and thresholds. Load it with `slop-sleuth --config rules.fitted.jsonl draft.md`. The fonts and built-in browser and Marked profiles stay unchanged.
 
 Use positive examples of the prose you want and negative examples of the patterns to penalize. Save each set as plain text, Markdown or JSONL with one `{"text":"..."}` record per line.
 

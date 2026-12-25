@@ -33,4 +33,4 @@ uv run benchmark/font/plot_font_benchmark.py "$out"
 uv run benchmark/font/audit_misses.py "$out" "$rows" > "$out/all-misses.jsonl"
 ```
 
-The comparison counts exact span matches against the Python engine. Compiled coverage counts only spellings in the font. Full coverage includes every rule in the corresponding profile. The audit prints nearby OCR text for missed spans.
+The comparison counts exact span matches against the Python engine. Compiled coverage counts only spellings in the font. The [matrices](results/detection-agreement.png) count each character range once per page. Adjacent marked glyphs form one span, so the All counts need not add up to Default plus Quality. The [timing bars](results/processing-time.png) summarize the [individual measurements](results/font-parity-timing.csv). The audit prints nearby OCR text for missed spans.

@@ -184,6 +184,7 @@ class Demo(BaseHTTPRequestHandler):
                     "name": doc.name,
                     "revision": snapshot.revision,
                     "text": snapshot.text.replace("\r\n", "\n").replace("\r", "\n"),
+                    "readOnly": snapshot.read_only,
                     "editable": snapshot.can_replace and snapshot.newline is not None,
                 }
             ).encode(),

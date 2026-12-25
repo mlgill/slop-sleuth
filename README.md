@@ -4,8 +4,8 @@
 
 [![CI](https://github.com/mlgill/slop-sleuth/actions/workflows/ci.yml/badge.svg)](https://github.com/mlgill/slop-sleuth/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![CLI and MCP](https://img.shields.io/badge/interfaces-CLI%20%7C%20MCP%20%7C%20Hook-0A66C2)](#command-line-and-agents)
-[![Hosts](https://img.shields.io/badge/hosts-Claude%20Code%20%7C%20Codex-6E56CF)](#command-line-and-agents)
+[![CLI and MCP](https://img.shields.io/badge/interfaces-CLI%20%7C%20MCP%20%7C%20Hook-0A66C2)](#python-only)
+[![Hosts](https://img.shields.io/badge/hosts-Claude%20Code%20%7C%20Codex-6E56CF)](#python-only)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](./LICENSE)
 
 Slop Sleuth checks prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
@@ -16,17 +16,21 @@ Slop Sleuth checks prose locally. It points to phrases worth a second look, expl
 | --- | --- |
 | ![Draft with 26 findings and a score of 0](docs/assets/example-02-browser-before.png) | ![Revision with no findings and a score of 100](docs/assets/example-02-browser-after-minimal.png) |
 
-The [original announcement](examples/collaboration/before.md) has 347 words. The [revision](examples/collaboration/after.md) keeps 328. With All marks and Baseline scoring, the original has 53 penalty points. The font counts 42 of them. Both totals fall to zero in the revision.
-
-Use Python 3.11 or later, [uv](https://docs.astral.sh/uv/) and [Pandoc](https://pandoc.org/installing.html). From a source checkout, run the preview and open the local URL it prints.
+Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/). Both previews share one checkout.
 
 ```sh
 git clone https://github.com/mlgill/slop-sleuth.git
 cd slop-sleuth
+uv sync --locked --no-dev
+```
+
+For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the command below and open the local URL it prints.
+
+```sh
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). For editing, choose a UTF-8 draft up to 100,000 bytes. You must own the file and its folder. Use a folder without shared write access and a path without symbolic links. The file must have only one hard link. Choose Edit to change the source, then **Save** or ⌘S on Mac to write it back. The preview follows external saves and keeps any unsaved draft if the file changes.
+Pass your own Markdown file or omit the filename to try the examples. Choose Edit to change the source, then Save or ⌘S on Mac. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
 ## Marked on Mac
 
@@ -34,30 +38,39 @@ Pass your own Markdown file or omit the filename to try the [examples](examples/
 
 Marked uses the font for the red underlines and Python for the score. This preview uses Marked’s [Apex renderer](https://github.com/ApexMarkdown/apex) and built-in GitHub style in WebKit.
 
-Use Marked 3, Python 3.11 or later and uv. The preview embeds its font and styles. You can skip Pandoc, Font Book, custom styles and a separate Apex installation.
+Marked 3 uses the same checkout. It embeds the font and styles. You can skip Pandoc and Font Book.
 
-1. From the repository root, run these commands. Keep the checkout in place.
+1. In Marked, open **Marked → Settings → Processor → Custom Rules**. This opens [Conductor](https://markedapp.com/help/Custom_Processor).
+2. Add a **Preprocessor** named Slop Sleuth and select **Manually enabled**.
+3. Enter the following paths for a checkout at `/Users/you/slop-sleuth`. Replace that prefix in both places with the path shown by `pwd` in your checkout.
+
+   **Run Command**
 
    ```sh
-   uv sync --locked --no-dev
-   .venv/bin/python -m slop_sleuth_reader.font.marked --setup
+   "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
    ```
 
-2. In [Marked Conductor](https://markedapp.com/help/Custom_Processor), add a **Preprocessor** named **Slop Sleuth** and choose **Manually enabled**.
-3. Copy the command printed under **Run Command** into that field. Use **Insert JavaScript File** to select the file at the printed path. The script keeps your selections across saves.
-4. Open a Markdown file and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh Marked. [Try the workshop draft](docs/marked.md).
+   **Insert JavaScript File**
+
+   ```text
+   /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
+   ```
+
+4. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
+
+[Try the workshop draft](docs/marked.md).
 
 ## Marks and scores
 
 **Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
 
-**Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other preview profiles keep 39 rules, apply the settings of the corresponding six-rule CLI preset and exclude code. **Casual** gives lighter penalties to wordy personal writing. **Professional** uses the email settings. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
+**Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other preview profiles keep 39 rules, apply the settings of the corresponding six-rule CLI preset and exclude code. **Casual** gives lighter penalties to wordy personal writing. For work email, **Professional** gives wordy phrases, clichés and redundant pairs two penalty points each instead of Casual’s one. Both flag a repeated four-to-eight-word phrase on its third occurrence. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
 
 **Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The penalty total and rate per 100 words use the selected profile’s penalties before the extra repetition adjustment.
 
 In the browser preview, **Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off (hidden HTML spans lost multiword penalties in macOS WebKit). At 62.5 pixels, four extra pixels equal one point. If the phrase check fails, the preview shows “unavailable”. The font cannot check document structure or count repeated passages, and marks follow rendered text, so a phrase split across two source lines can appear underlined without adding font points.
 
-Try Leadership on the workshop draft. The engine counts 12 penalty points and scores it 23/100, while the font counts 10 points from the patterns it knows. The revision scores 100/100 because no configured rule fired. On the original announcement, the CLI’s `all` preset runs 38 rules (25 findings, 51 penalty points). Baseline adds the stock-phrase check for 26 findings and 53 points.
+The CLI’s `all` preset runs 38 rules. Baseline adds a stock-phrase check. Only Python evaluates paragraph structure and repetition across a document.
 
 | Score | Band |
 | --- | --- |
@@ -67,7 +80,7 @@ Try Leadership on the workshop draft. The engine counts 12 penalty points and sc
 | 20–39 | Heavy |
 | 0–19 | Saturated |
 
-## Command line and agents
+## Python only
 
 The CLI and MCP server use the Python engine for all detection and scoring. Neither requires fonts or Pandoc.
 
@@ -87,7 +100,9 @@ codex mcp add slop-sleuth -- slop-sleuth-mcp
 claude mcp add slop-sleuth -- slop-sleuth-mcp
 ```
 
-Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](docs/agents.md), [CLI usage](docs/get-started.md), [annotations](docs/annotations.md) and the [optional sidebar reader](docs/reader.md).
+Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](docs/agents.md), [CLI usage](docs/cli.md), [annotations](docs/annotations.md) and the [optional sidebar reader](docs/reader.md).
+
+[Fit a custom Python configuration](docs/fitting.md) to examples of your writing. This leaves the fonts and preview profiles unchanged.
 
 ## Font vs. Python
 
@@ -95,7 +110,7 @@ Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](doc
 
 ![Confusion matrices for Default, Quality and All](benchmark/font/results/detection-agreement.png)
 
-The test compares font marks with findings from the original Python engine for the same rules and spellings on [9,001 newspaper pages](benchmark/python/README.md#inputs-and-limits). A match requires the same page and exact character range. Extra marks are disagreements with Python. The test counted only spans found by at least one method, so true negatives are unknown.
+The test compares font marks with findings from Slop Sleuth’s Python engine for the same rules and spellings on [9,001 newspaper pages](benchmark/python/README.md#inputs-and-limits). A match requires the same page and exact character range. Extra marks are disagreements with Python. The test counted only spans found by at least one method, so the true-negative count is undefined.
 
 ### Processing time
 
@@ -103,7 +118,9 @@ The test compares font marks with findings from the original Python engine for t
 
 HarfBuzz turns characters into positioned glyphs and applies the font’s OpenType rules. Shaping selects the underlined glyphs. Extraction locates the marked passages. Neither step draws the page on screen.
 
-Each bar shows the median over four rounds of 128 pages on an Apple M4. Python ran the matching 5, 10 or 15 rule families, scored the text and filtered findings to the spellings in the font. The font test used the selectable marking face. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
+Each bar shows the median over four rounds of 128 pages on an Apple M4. Python ran the matching 5, 10 or 15 rule families, scored the text and filtered findings to the spellings in the font. The test shaped each page in one pass with the selectable marking font. The browser uses a weighted font and measures one line at a time. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
+
+[Python benchmarks and editing tests](benchmark/README.md) cover the engine and optional sidebar.
 
 ## Limitations
 

@@ -62,9 +62,16 @@ def agreement(folder):
         for i, (value, label, color) in enumerate(cells):
             x, y = i % 2, i // 2
             ax.add_patch(
-                plt.Rectangle((x, y), 1, 1, facecolor=color, edgecolor="white", lw=2)
+                plt.Rectangle(
+                    (x, y),
+                    1,
+                    1,
+                    facecolor=color if value else PALE,
+                    edgecolor="white",
+                    lw=2,
+                )
             )
-            ink = "white" if value is not None else INK
+            ink = "white" if value else INK
             ax.text(
                 x + 0.5,
                 y + 0.41,
@@ -94,7 +101,7 @@ def agreement(folder):
     fig.text(
         0.04,
         0.08,
-        "N/A = the test counted spans found by either method. It did not count spans missed by both.",
+        "Adjacent marked characters form one span. All can join marks that the other settings count separately.\nN/A = no set of negative spans was defined.",
         fontsize=11,
     )
     fig.savefig(folder / "detection-agreement.png", dpi=190, facecolor="white")

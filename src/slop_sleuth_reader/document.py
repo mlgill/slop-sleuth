@@ -48,11 +48,12 @@ class Snapshot:
     inode: int
     changed_ns: int
     label: bytes | None
+    read_only: str | None
 
     @property
     def can_replace(self) -> bool:
         """Only offer Save if we can retain the file's protection."""
-        return self.label is not None and bool(self.mode & stat.S_IWUSR)
+        return self.read_only is None
 
     @property
     def revision(self) -> str:
@@ -83,12 +84,8 @@ class Document:
         )
         with os.fdopen(fd, "rb") as stream:
             info = os.fstat(fd)
-            if (
-                not stat.S_ISREG(info.st_mode)
-                or info.st_nlink != 1
-                or info.st_uid != os.getuid()
-            ):
-                raise ValueError("Choose a regular file you own, without links.")
+            if not stat.S_ISREG(info.st_mode):
+                raise ValueError("Choose a regular text file.")
             data = stream.read(LIMIT + 1)
             if len(data) > LIMIT or b"\0" in data:
                 raise ValueError("Choose a text draft up to 1 MiB.")
@@ -98,6 +95,17 @@ class Document:
                     label = b""
                 elif sys.platform == "linux":
                     label = _linux_label(fd)
+            reason = None
+            if not self.edit or not os.access(
+                self.name, os.W_OK, dir_fd=self.directory
+            ):
+                reason = "Read-only file"
+            elif info.st_nlink != 1:
+                reason = "Multiple hard links · Edit a separate copy"
+            elif info.st_uid != os.geteuid() or label is None:
+                reason = "Read-only · Replacement cannot preserve file permissions"
+            elif not os.access(".", os.W_OK | os.X_OK, dir_fd=self.directory):
+                reason = "Read-only folder"
             if os.fstat(fd).st_ctime_ns != info.st_ctime_ns:
                 raise Conflict
             return Snapshot(
@@ -107,6 +115,7 @@ class Document:
                 info.st_ino,
                 info.st_ctime_ns,
                 label,
+                reason,
             )
 
     def _prepare_metadata(self, fd: int, base: Snapshot) -> None:
@@ -165,7 +174,7 @@ class Document:
         """Stage UTF-8 bytes and recheck the disk revision before replacement."""
         if revision != base.revision or base.newline is None or not base.can_replace:
             raise Conflict
-        if "\0" in text or "\r" in text or not base.mode & stat.S_IWUSR:
+        if "\0" in text or "\r" in text:
             raise ValueError("Cannot save this draft.")
         data = text.replace("\n", base.newline).encode("utf-8")
         if len(data) > LIMIT:
@@ -208,10 +217,10 @@ class Document:
 
 @contextmanager
 def open_document(path: Path, edit: bool) -> Iterator[Document]:
-    """Pin each directory component before looking up its child."""
+    """Resolve the selected target once and pin its directory against later redirects."""
     if os.name != "posix":
         raise ValueError("The browser companion requires macOS or Linux.")
-    path = path.absolute()
+    path = path.resolve(strict=True)
     flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
     directory = os.open(path.anchor, flags)
     try:
@@ -219,9 +228,6 @@ def open_document(path: Path, edit: bool) -> Iterator[Document]:
             child = os.open(name, flags, dir_fd=directory)
             os.close(directory)
             directory = child
-        parent = os.fstat(directory)
-        if edit and (parent.st_uid != os.getuid() or parent.st_mode & 0o022):
-            raise ValueError("Edit in a folder you own without shared write access.")
         document = Document(directory, path.name, edit)
         document.read()
         yield document

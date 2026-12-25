@@ -15,9 +15,13 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
     sample = root / "examples/library-workshop"
     path = tmp_path.resolve() / "Workshop.md"
     path.write_bytes((sample / "before.md").read_bytes())
+    path.parent.chmod(0o770)
+    path.chmod(0o660)
+    link = path.with_name("Selected.md")
+    link.symlink_to(path)
     edited = (sample / "after.md").read_text()
     with subprocess.Popen(
-        [sys.executable, "-m", "slop_sleuth_reader.font.browser", str(path)],
+        [sys.executable, "-m", "slop_sleuth_reader.font.browser", str(link)],
         stdout=subprocess.PIPE,
         text=True,
     ) as server:
@@ -109,6 +113,17 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 expect(article.locator("td")).to_have_count(2)
                 expect(article.locator("script,img")).to_have_count(0)
                 expect(editor).to_be_hidden()
+                assert link.is_symlink() and path.stat().st_mode & 0o777 == 0o660
+                other = path.with_name("Second.md")
+                other.hardlink_to(path)
+                edit = page.get_by_role("button", name="Edit", exact=True)
+                expect(edit).to_be_disabled()
+                expect(article.locator("blockquote")).to_contain_text("A quote")
+                assert other.samefile(path)
+                other.unlink()
+                expect(edit).to_be_enabled()
+                path.chmod(0o440)
+                expect(edit).to_be_disabled()
                 browser.close()
                 assert path.read_text() == draft
         finally:
