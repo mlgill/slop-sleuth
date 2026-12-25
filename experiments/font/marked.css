@@ -24,7 +24,7 @@ body:has(#sleuth-review) :is(#wrapper, p, li, blockquote, th, td, h1, h2, h3, h4
   border-block: 1px solid #b9c0c8;
   overflow-wrap: anywhere;
 }
-#sleuth-review > div:not([data-score]) {
+#sleuth-review > div:not(.sleuth-score-panel) {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -34,11 +34,14 @@ body:has(#sleuth-review) :is(#wrapper, p, li, blockquote, th, td, h1, h2, h3, h4
 #sleuth-review b { font-weight: 600; min-width: 6em }
 #sleuth-review label, #sleuth-review summary { cursor: pointer }
 #sleuth-review input { margin: 0 5px 0 0; accent-color: #116657 }
-#sleuth-review strong { color: #116657; font: 650 26px system-ui; margin-right: 12px }
+#sleuth-review .sleuth-score-panel > strong { color: #116657; font: 650 26px system-ui; margin-right: 12px }
 #sleuth-review summary { color: #505862; margin: 6px 0 }
 #sleuth-review ul { margin: 4px 0 12px; padding-left: 20px }
-#sleuth-review [data-score] { display: none }
-#sleuth-review:has(input[value="Baseline"]:checked) [data-score="Baseline"],
-#sleuth-review:has(input[value="Casual"]:checked) [data-score="Casual"],
-#sleuth-review:has(input[value="Professional"]:checked) [data-score="Professional"],
-#sleuth-review:has(input[value="Leadership"]:checked) [data-score="Leadership"] { display: block }
+.sleuth-score-panel { display: none !important; }
+body:has(#sleuth-score-baseline:checked) #sleuth-panel-baseline,
+body:has(#sleuth-score-casual:checked) #sleuth-panel-casual,
+body:has(#sleuth-score-professional:checked) #sleuth-panel-professional,
+body:has(#sleuth-score-leadership:checked) #sleuth-panel-leadership { display: block !important; }
+
+#sleuth-review summary strong { font-weight: 600; }
+#sleuth-review .sleuth-findings { margin-top: 8px; }

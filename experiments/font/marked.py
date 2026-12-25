@@ -8,15 +8,15 @@
 
 import re
 import sys
-from bisect import bisect_right
 from html import escape
 
 from slop_sleuth import analyze_text
+from slop_sleuth.annotations import _paragraphs
 from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
 from slop_sleuth.document import AnalysisDocument
 from slop_sleuth.models import AnalysisPayload
-from slop_sleuth.rules.prose import prose_text
-from slop_sleuth_reader.pair import LABELS, WIDE
+from slop_sleuth.rules.prose import code_spans, prose_text
+from slop_sleuth_reader.pair import LABELS, WIDE, sections, summary
 
 from .browser import PIPELINES
 
@@ -43,57 +43,51 @@ def radios(name: str, choices: list[str], selected: str) -> str:
         Labeled HTML radio buttons.
     """
     return "".join(
-        f'<label><input type="radio" name="sleuth-{name}" value="{choice}"'
+        f'<label><input type="radio" name="sleuth-{name}" value="{choice}" id="sleuth-{name}-{choice.lower()}"'
         f"{' checked' if choice == selected else ''}>{choice}</label>"
         for choice in choices
     )
 
 
-def findings(report: AnalysisPayload, headings: list[re.Match[str]]) -> str:
-    """Group findings by source position under a single disclosure.
-
-    Args:
-        report: Full analysis of the original input.
-        headings: Markdown headings outside metadata and code.
-
-    Returns:
-        HTML for nonempty groups in reading order, with aggregate checks first.
-    """
+def findings(report: AnalysisPayload, source: str) -> str:
+    """Use the reader's own single-level, source-ordered block summaries."""
     hits = report["violations"]
     if not hits:
         return ""
-    titles = [
-        "Document-wide",
-        "Opening" if headings else "Text",
-        *(h[1].strip() for h in headings),
-    ]
-    starts = [h.start() for h in headings]
-    groups: list[list[str]] = [[] for _ in titles]
-    for hit in sorted(hits, key=lambda item: item["start"]):
-        rule = hit["rule"]
-        index = 0 if rule in WIDE else 1 + bisect_right(starts, hit["start"])
-        label = LABELS[rule] if rule in LABELS else rule.replace("_", " ").capitalize()
-        match = " ".join(hit["match"].replace("_", " ").split())
-        detail = (
-            "" if rule in WIDE and rule != "phrase_reuse" else f" · {escape(match)}"
-        )
-        groups[index].append(f"<li>{escape(label)} ({hit['penalty']}){detail}</li>")
-    body = "".join(
-        f"<b>{escape(title)}</b><ul>{''.join(items)}</ul>"
-        for title, items in zip(titles, groups, strict=True)
-        if items
-    )
-    count = len(hits)
-    noun = "finding" if count == 1 else "findings"
-    return f"<details><summary>{count} {noun}</summary>{body}</details>"
+    doc = AnalysisDocument.from_text(source)
+    located = []
+    for hit in hits:
+        start = hit["start"]
+        if hit["rule"] in WIDE or not isinstance(start, int) or not 0 <= start < len(source):
+            start = None
+        located.append({**hit, "start": start})
+    groups = sections(source, {
+        "findings": located,
+        "paragraphs": _paragraphs(prose_text(doc), located),
+        "exclusions": [{"start": a, "end": b} for a, b in code_spans(doc)],
+    })
+    result = [f'<div class="sleuth-findings"><b>Findings · {len(hits)}</b>']
+    for title, block, indices in groups:
+        if not indices:
+            continue
+        rows = []
+        for i in indices:
+            hit = hits[i - 1]
+            rule = hit["rule"]
+            label = LABELS.get(rule, rule.replace("_", " ").capitalize())
+            match = " ".join(hit["match"].split())
+            detail = "" if rule in WIDE and rule != "phrase_reuse" else f" · {escape(match)}"
+            rows.append(f"<li>{escape(label)} ({hit['penalty']}){detail}</li>")
+        result.append(f"<details><summary>{summary(title, block)}</summary><ul>{''.join(rows)}</ul></details>")
+    return "".join(result) + "</div>"
 
 
-def panel(report: AnalysisPayload, headings: list[re.Match[str]]) -> str:
+def panel(report: AnalysisPayload, source: str) -> str:
     """Show the weighted score alongside raw penalty magnitudes and their rate.
 
     Args:
         report: One pipeline's result.
-        headings: Section boundaries in the input.
+        source: Original Markdown input.
 
     Returns:
         Score and findings HTML, omitting unreliable metrics on short drafts.
@@ -111,7 +105,7 @@ def panel(report: AnalysisPayload, headings: list[re.Match[str]]) -> str:
     return (
         f"<strong>{report['score']}/100</strong> {words} words · "
         f"{points} penalty {'point' if points == 1 else 'points'}{rate}"
-        + findings(report, headings)
+        + findings(report, source)
     )
 
 
@@ -121,10 +115,8 @@ def main() -> None:
     prefix = PREFIX.match(source)
     assert prefix is not None  # Even a file without metadata has an empty prefix.
     offset = prefix.end()
-    prose = prose_text(AnalysisDocument.from_text(source))
-    headings = list(re.compile(r"(?m)^ {0,3}#{1,6}[ \t]+(.+)").finditer(prose, offset))
     reports = "".join(
-        f'<div data-score="{name}">{panel(analyze_text(source, pipeline=pipeline), headings)}</div>'
+        f'<div data-score="{name}" class="sleuth-score-panel" id="sleuth-panel-{name.lower()}">{panel(analyze_text(source, pipeline=pipeline), source)}</div>'
         for name, pipeline in PIPELINES.items()
     )
     block = (
