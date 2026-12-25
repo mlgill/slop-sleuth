@@ -8,11 +8,11 @@
 [![Hosts](https://img.shields.io/badge/hosts-Claude%20Code%20%7C%20Codex-6E56CF)](#add-to-your-agent)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](./LICENSE)
 
-Slop Sleuth checks English prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
+Slop Sleuth checks prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
 
 - Check a file in Terminal or connect an agent over MCP.
 - Review individual findings in the [browser reader](docs/reader.md). Choose light or dark mode and opt in to editing.
-- On a Mac, [open two linked Marked windows](docs/integrations.md) and keep writing in your editor.
+- On a Mac, [see marks and scores in one Marked preview](#marked-on-mac) and keep writing in your editor.
 
 [See the same draft before and after editing](#visualization).
 
@@ -47,11 +47,26 @@ uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://githu
 .reader/bin/slop-sleuth --viz --watch draft.md
 ```
 
-The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked setup](docs/integrations.md).
+The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked on Mac](#marked-on-mac).
 
 ## Marked on Mac
 
-With Marked 3 and Pandoc installed, use the base installation above. The second command builds an optional app with Apple’s Command Line Tools.
+Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/). The live preview embeds the font and styles. Use a built-in Marked style. You can skip Font Book, custom styles, Pandoc and a separate Apex install.
+
+1. In a Git clone of this version of Slop Sleuth, run these commands from the repository root. Keep the clone in place. The last command prints two lines for Marked.
+
+   ```sh
+   uv sync --locked --no-dev
+   printf 'cd "%s" && "%s/.venv/bin/python" -B -m experiments.font.marked\n%s/experiments/font/marked.js\n' "$PWD" "$PWD" "$PWD"
+   ```
+
+2. In [Marked Conductor](https://markedapp.com/help/Custom_Processor), add a **Preprocessor** named **Slop Sleuth**. Choose **Manually enabled**.
+3. Paste the first line into **Run Command**. Use **Insert JavaScript File** to select the file on the second line. The script remembers your selections across saves.
+4. Open your Markdown file in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview. [Try the workshop example](experiments/font/MARKED.md).
+
+### Optional paired windows
+
+For jumps between a separate score window and the text, install Pandoc and use the CLI from [Quick start](#quick-start). The second command builds an optional app with Apple’s Command Line Tools.
 
 ```sh
 slop-sleuth-pair --watch "My draft.md"
@@ -89,7 +104,7 @@ The first sentence of paragraph 4 now stands alone as a five-word paragraph.
 
 ### Original draft in Marked
 
-In [Marked on Mac](#marked-on-mac), select M1 in Score to jump to the first highlight in Preview. The two native windows were captured separately and placed side by side.
+In the [optional paired windows](#optional-paired-windows), select M1 in Score to jump to the first highlight in Preview. The two native windows were captured separately and placed side by side.
 
 ![Marked preview with 20 numbered highlights beside the score window reporting 25 findings](docs/assets/example-02-marked-before.png)
 
@@ -99,7 +114,7 @@ With Pandoc installed, run `uv run experiments/font/browser.py draft.md` from a 
 
 Omit the filename to try the [library workshop](examples/library-workshop/before.md) and [research collaboration](examples/collaboration/before.md) samples. Choose the edited version of either sample from the menu. No font installation is needed.
 
-For a single Marked preview with live controls, see [Marked setup](experiments/font/MARKED.md). The [paired windows](#marked-on-mac) still support jumps between findings and text.
+For live controls in Marked, see [Marked on Mac](#marked-on-mac).
 
 **Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
 
@@ -273,6 +288,10 @@ review_requirements  pending semantic criteria (empty for legacy presets)
 | 0–19 | `saturated` | Severe AI-template markers throughout. |
 
 The default rule set checks stock hype vocabulary, boilerplate phrases, assistant tone markers, unattributed weasel phrasing, AI self-disclosure, placeholders, bullet/blockquote/horizontal-rule density, mid-sentence keyword bolding, sentence rhythm, em-dash or colon overuse, contrast and setup-resolution tells, pithy fragments, repeated 4–8 word phrases, copula chains, extreme sentence length, aphoristic closers, and uneven paragraph cadence.
+
+## Limitations
+
+Slop Sleuth currently supports English only.
 
 ## Benchmark snapshot
 
