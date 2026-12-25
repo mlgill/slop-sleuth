@@ -30,7 +30,7 @@ For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the c
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass your own Markdown file or omit the filename to try the examples. Choose Edit to change the source, then Save or ⌘S on Mac. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
+Pass a UTF-8 Markdown file up to 100,000 bytes or omit the filename to try the examples. Choose Edit to change the source, then Save or ⌘S on Mac. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
 ## Marked on Mac
 

@@ -303,7 +303,7 @@ def render_rule_page(doc: RuleDoc) -> str:
 
 
 def render_index_page(docs: list[RuleDoc]) -> str:
-    """Render the rule library overview page with per-level card grids."""
+    """List the rules by scope."""
     groups = _group_by_level(docs)
     total = len(docs)
     default_count = sum(1 for doc in docs if doc.dotted_path in DEFAULT_RULE_PATHS)
