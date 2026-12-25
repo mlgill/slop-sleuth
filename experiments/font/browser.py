@@ -178,15 +178,39 @@ class Demo(BaseHTTPRequestHandler):
             return
         report = analyze_text(text, pipeline=PIPELINES[choice])
         # Browser ranges use UTF-16 offsets. Keep document-wide advice in Findings.
+        if __package__:
+            from .profiles import FEATURES
+        else:
+            from profiles import FEATURES
+
         hover = []
-        for hit in report["violations"]:
+        for index, hit in enumerate(report["violations"]):
             start, end = hit["start"], hit["end"]
             if hit["rule"] in WIDE or start is None or end is None:
                 continue
             if text[start:end].casefold() != hit["match"].casefold():
                 continue
+            term = text[start:end].lower()
+            family = hit["rule"]
+            if family == "ai_disclosure" and term in FEATURES["ss03"]["disclosures"]:
+                family = "disclosures"
+            if family == "tone" and term in FEATURES["ss03"]["openers"]:
+                if text[max(0, start - 2) : start] not in (". ", "? ", "! ") or text[
+                    end : end + 1
+                ] not in (",", "!", " "):
+                    continue
+                family = "openers"
+            marks = [
+                tag
+                for tag, rules in FEATURES.items()
+                if family in rules and term in rules[family]
+            ]
+            if not marks:
+                continue
             hover.append(
                 {
+                    "index": index,
+                    "marks": marks,
                     "start": len(text[:start].encode("utf-16-le")) // 2,
                     "end": len(text[:end].encode("utf-16-le")) // 2,
                     "label": f"{hit['rule'].replace('_', ' ')} ({hit['penalty']})",

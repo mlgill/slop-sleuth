@@ -49,6 +49,11 @@ textarea { background:transparent; color:inherit; width:100%; border:none; resiz
 :focus-visible { outline:2px solid var(--jade); outline-offset:4px }
 footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
 a { color:inherit }
+@media screen and (hover:hover) and (pointer:fine) {
+  details:not(:has(summary:focus-visible)) li.on-page {
+    position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); margin:0;
+  }
+}
 #tip { position:fixed; z-index:1; pointer-events:none; max-width:min(360px,95vw);
   padding:6px 10px; border-radius:6px; background:var(--ink); color:var(--paper);
   font:14px/1.4 system-ui; white-space:pre-line }
@@ -79,7 +84,7 @@ a { color:inherit }
   <p>The score accounts for wording, context and document structure.</p>
 </nav>
 <main>
-  <section><strong id="points" role="status" tabindex="0" data-tip="Penalty points calculated from changes in the font’s character spacing."></strong><button id="edit">Edit</button></section>
+  <section><strong id="points" role="status" tabindex="0" data-tip="Penalty points for writing patterns detected by the font, weighted by the selected scoring profile."></strong><button id="edit">Edit</button></section>
   <div class="stats" role="status"></div>
   <details><summary></summary><ul></ul></details>
   <article></article>
@@ -103,7 +108,7 @@ function showTip(text, x, y) {
   const top = y - tip.offsetHeight - 12;
   tip.style.top = (top < 6 ? y + 18 : top) + 'px';
 }
-for (const label of document.querySelectorAll('[data-tip]')) {
+function explain(label) {
   const control = label.querySelector('select') || label;
   control.setAttribute('aria-description', label.dataset.tip);
   control.onfocus = () => {
@@ -112,6 +117,7 @@ for (const label of document.querySelectorAll('[data-tip]')) {
   };
   control.onblur = hideTip;
 }
+document.querySelectorAll('[data-tip]').forEach(explain);
 document.addEventListener('pointerleave', hideTip);
 document.addEventListener('scroll', hideTip, true);
 document.addEventListener('keydown', event => { if (event.key === 'Escape') hideTip(); });
@@ -122,7 +128,7 @@ function marks() {
   hideTip();
   document.body.style.setProperty('--marks', '"' + font.value + '" 1');
 }
-font.onchange = marks;
+font.onchange = () => { marks(); mapFindings(); };
 marks();
 
 // Each alias enables one scoring feature. Visible text uses only marking features.
@@ -163,11 +169,19 @@ const title = document.querySelector('h1');
 const article = document.querySelector('article');
 const edit = document.querySelector('#edit');
 let findings = [];
+let renderedSource;
+let fontReady = false;
+document.fonts.load('20px "Slop Sleuth"').then(faces => {
+  fit();
+  fontReady = faces.length > 0;
+  mapFindings();
+}, hideTip);
 let ranges = [];
 function mapFindings() {
   ranges = [];
   hideTip();
-  if (!findings.length || !editor.hidden) return;
+  for (const row of list.querySelectorAll('.on-page')) row.classList.remove('on-page');
+  if (!fontReady || !findings.length || !editor.hidden || renderedSource !== editor.value) return;
   const source = heading + editor.value;
   const lines = editor.value.split('\n');
   const offsets = [heading.length];
@@ -176,6 +190,7 @@ function mapFindings() {
   const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
     const node = walker.currentNode;
+    if (node.parentElement.closest('code,pre')) continue;
     const block = node.parentElement.closest('[data-pos]');
     const pos = block?.dataset.pos.match(/^(\d+):\d+-(\d+):(\d+)$/);
     if (!node.data.trim()) continue;
@@ -187,11 +202,14 @@ function mapFindings() {
     if (index < 0 || index !== raw.lastIndexOf(node.data)) continue;
     const start = from + index;
     for (const hit of findings) {
+      if (!hit.marks.includes(font.value)) continue;
       if (hit.start < start || hit.end > start + node.length) continue;
       const range = new Range();
       range.setStart(node, hit.start - start);
       range.setEnd(node, hit.end - start);
+      if (![...range.getClientRects()].some(rect => rect.width && rect.height)) continue;
       ranges.push({range, label:hit.label});
+      list.children[hit.index].classList.add('on-page');
     }
   }
 }
@@ -206,6 +224,8 @@ document.addEventListener('pointermove', event => {
 });
 async function preview() {
   const source = editor.value;
+  renderedSource = undefined;
+  mapFindings();
   try {
     const response = await fetch('/preview', {method:'POST', body:source});
     if (!response.ok) throw Error();
@@ -223,6 +243,7 @@ async function preview() {
     if (source !== editor.value) return;
     article.replaceChildren(template.content);
     article.normalize();
+    renderedSource = source;
     mapFindings();
   } catch {
     if (source === editor.value) article.textContent = 'Preview unavailable. Check Pandoc or use Edit to read the source.';
@@ -234,6 +255,7 @@ function editing(active) {
   article.hidden = active;
   edit.textContent = active ? (location.hash ? 'Save' : 'Done') : 'Edit';
   if (active) {
+    mapFindings();
     fit();
     editor.focus();
   } else preview();
@@ -253,6 +275,9 @@ function show(report) {
     return;
   }
   const value = document.createElement('strong');
+  value.tabIndex = 0;
+  value.dataset.tip = 'Overall writing score from 0 to 100, based on the detected patterns, their penalties and document length. Higher is better.';
+  explain(value);
   value.textContent = 'Score · ' + score + '/100';
   const points = Math.abs(penalty);
   const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
@@ -262,8 +287,7 @@ function show(report) {
     item.textContent = text;
     stats.append(item);
   }
-  findings = report.hover;
-  mapFindings();
+
   const count = violations.length;
   const guidance = review_requirements.flatMap(review => review.criteria);
   details.hidden = !count && !guidance.length;
@@ -276,6 +300,8 @@ function show(report) {
     list.append(item);
   }
   for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
+  findings = report.hover;
+  mapFindings();
   if (guidance.length) {
     add('Style guidance does not affect the score.');
     for (const c of guidance) add(c.instruction);
@@ -285,7 +311,8 @@ function show(report) {
 // Let a single request finish, discarding results superseded by edits.
 let busy = false;
 async function update() {
-  hideTip();
+  findings = [];
+  mapFindings();
   const points = document.querySelector('#points');
   const textNow = heading + editor.value, profile = scoring.value;
   const ready = await loaded;
@@ -294,8 +321,6 @@ async function update() {
   points.textContent = partial === null ? 'Font penalty points unavailable' : 'Font penalty points · ' + partial;
   if (busy) return;
   busy = true;
-  findings = [];
-  mapFindings();
   stats.textContent = 'Scoring…';
   details.style.visibility = 'hidden';
   try {
@@ -319,7 +344,7 @@ async function update() {
 editor.oninput = () => { fit(); update(); };
 scoring.onchange = update;
 window.addEventListener('resize', fit);
-document.fonts.load('20px "Slop Sleuth"').then(fit, fit);
+
 
 async function watchFile() {
   const status = sample.parentElement;

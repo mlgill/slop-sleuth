@@ -7,11 +7,7 @@
 """Compile local Sleuth patterns into independent or selectable Literata faces."""
 
 from string import ascii_lowercase, ascii_uppercase
-from typing import TypeAlias
-
-from build import base_face
-from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
-from fontTools.ttLib import TTFont
+from typing import TYPE_CHECKING, TypeAlias
 
 from slop_sleuth.rules.presets import PRESET_CHOICES, load_preset
 from slop_sleuth.rules.sentence.ai_disclosure import (
@@ -35,6 +31,9 @@ from slop_sleuth.rules.word.ecstatic_adjective import _ECSTATIC_TERMS
 from slop_sleuth.rules.word.pretentious_word import _PRETENTIOUS_BY_WORD
 from slop_sleuth.rules.word.qualifier_word import _QUALIFIER_TERMS
 from slop_sleuth.rules.word.slop_word import _ALL_SLOP_WORDS
+
+if TYPE_CHECKING:
+    from fontTools.ttLib import TTFont
 
 # The only two disclosure regexes have five finite alternatives.
 DISCLOSURES = (
@@ -95,6 +94,13 @@ def local(profile: str) -> Rules:
 PROFILES = {p: local(p) for p in PRESET_CHOICES}
 
 
+DEFAULT = PROFILES["default"]
+QUALITY = PROFILES["writing_quality"] | {
+    "substantial_prose_style": PROFILES["professional-email"]["substantial_prose_style"]
+}
+FEATURES = {"ss01": DEFAULT, "ss02": QUALITY, "ss03": DEFAULT | QUALITY}
+
+
 def substitutions(rules: Rules) -> list[str]:
     """Apply phrase priority, longest first per group, marking glyphs once."""
     lines = []
@@ -141,8 +147,11 @@ def substitutions(rules: Rules) -> list[str]:
     return lines
 
 
-def compile_face(family: str, features: dict[str, Rules]) -> TTFont:
+def compile_face(family: str, features: dict[str, Rules]) -> "TTFont":
     """Compile a named Literata derivative without writing any kit files."""
+    from build import base_face
+    from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
+
     chars = "".join(
         sorted(
             set(

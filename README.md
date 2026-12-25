@@ -101,7 +101,7 @@ Omit the filename to try the [library workshop](examples/library-workshop/before
 
 For a single Marked preview with live controls, see [Marked setup](experiments/font/MARKED.md). The [paired windows](#marked-on-mac) still support jumps between findings and text.
 
-**Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. The Findings section lists every result, including document-wide patterns.
+**Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
 
 **Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other profiles adjust those rules for prose and exclude code. **Casual** gives lighter penalties to wordy personal writing. **Professional** uses the email profile. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
 

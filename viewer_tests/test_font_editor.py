@@ -58,10 +58,25 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 page.mouse.move(phrase.bounding_box()["x"] + 3, point[1])
                 expect(tip).to_be_hidden()
                 page.locator("#points").focus()
-                expect(tip).to_contain_text("character spacing")
+                expect(tip).to_contain_text("weighted by the selected scoring profile")
+                score.focus()
+                expect(tip).to_contain_text("Higher is better")
                 page.keyboard.press("Escape")
                 expect(tip).to_be_hidden()
+                page.locator("summary").click()
+                rows = page.locator("details li")
+
+                def listed(term):
+                    return rows.filter(has_text=term).evaluate(
+                        "li => li.getBoundingClientRect().width > 1"
+                    )
+
+                assert not listed("· unlock") and not listed("· in order to")
                 page.select_option("#font", "ss01")
+                assert listed("· in order to") and not listed("· robust")
+                page.select_option("#font", "ss02")
+                assert listed("· robust") and not listed("· in order to")
+                expect(page.locator("summary")).to_contain_text("5 findings")
                 expect(score).to_contain_text("42/100")
                 page.select_option("#scoring", "Baseline")
                 path.write_text(edited)

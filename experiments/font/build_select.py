@@ -7,13 +7,11 @@
 """Build the marking face used for the newspaper comparison."""
 
 from build import HERE
-from profiles import PROFILES, compile_face
+from profiles import DEFAULT as DEFAULT
+from profiles import FEATURES as FEATURES
+from profiles import QUALITY as QUALITY
+from profiles import compile_face
 
-DEFAULT = PROFILES["default"]
-QUALITY = PROFILES["writing_quality"] | {
-    "substantial_prose_style": PROFILES["professional-email"]["substantial_prose_style"]
-}
-FEATURES = {"ss01": DEFAULT, "ss02": QUALITY, "ss03": DEFAULT | QUALITY}
 ASSET = HERE / "SlopSleuthSelect.ttf"
 
 if __name__ == "__main__":
