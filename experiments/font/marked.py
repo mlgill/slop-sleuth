@@ -132,7 +132,7 @@ def findings(reports: dict[str, AnalysisPayload], source: str, spans) -> str:
         result.append(f'<b data-show="{name}">Findings · {count}</b>')
     result.append("</summary>")
     for title in titles:
-        labels, lists, profiles = [], [], []
+        labels, lists, profiles, flat = [], [], [], []
         for name, groups in by_profile.items():
             block, hits = groups[title]
             if not hits:
@@ -140,6 +140,7 @@ def findings(reports: dict[str, AnalysisPayload], source: str, spans) -> str:
             profiles.append(name)
             labels.append(f'<span data-show="{name}">{summary(title, block)}</span>')
             rows = []
+            covered = {"all", "ss01", "ss02"}
             for hit in hits:
                 rule = hit["rule"]
                 label = LABELS.get(rule, rule.replace("_", " ").capitalize())
@@ -154,12 +155,18 @@ def findings(reports: dict[str, AnalysisPayload], source: str, spans) -> str:
                 attr = ""
                 if span and span[1].get(name) == f"{label} ({hit['penalty']})":
                     attr = f' class="row-{span[0]}"'
+                    covered.intersection_update(("all", span[0]))
+                else:
+                    covered.clear()
                 rows.append(f"<li{attr}>{text}</li>")
+            flat.extend(f"flat-{name.lower()}-{tag}" for tag in sorted(covered))
             lists.append(f'<ul data-show="{name}">{"".join(rows)}</ul>')
         if profiles:
             result.append(
-                f'<details data-group="{escape(title)}" data-show="{" ".join(profiles)}"><summary>{"".join(labels)}</summary>{"".join(lists)}</details>'
+                f'<details data-group="{escape(title)}" class="{" ".join(flat)}" data-show="{" ".join(profiles)}"><summary>{"".join(labels)}</summary>{"".join(lists)}</details>'
             )
+            if flat:
+                result.append(f'<div class="sleuth-flat">{"".join(labels)}</div>')
     return "".join(result) + "</details>"
 
 
@@ -217,11 +224,22 @@ def main() -> None:
         "ascii"
     )
     url = "data:font/ttf;base64," + data.replace("+", "%2B").replace("=", "%3D")
+    # Keep each disclosure intact while its metrics appear as plain text.
+    flat = ",\n".join(
+        f"#sleuth-review:not(:has(summary:focus-visible)):has(#sleuth-score-{name.lower()}:checked):has(#sleuth-font-{mode}:checked) .flat-{name.lower()}-{tag}"
+        for name in scores
+        for mode, tag in (("default", "ss01"), ("quality", "ss02"), ("all", "all"))
+    )
     style = (
         '<style>\n@font-face{font-family:"Slop Sleuth - Weighted";src:url('
         + url
         + ")}\n"
         + (HERE / "marked.css").read_text()
+        + "\n@media screen and (hover:hover) and (pointer:fine) {\n"
+        + flat
+        + " { display:none; }\n"
+        + flat.replace(",\n", " + .sleuth-flat,\n")
+        + " + .sleuth-flat { display:block; }\n}"
         + "\n</style>\n\n"
     )
     block = (
@@ -233,11 +251,12 @@ def main() -> None:
     separator = "\n\n" if offset and source[:offset] != "\ufeff" else ""
     parts = [source[:offset], separator, style, block, "\n\n"]
     for (a, b), (group, tips) in spans.items():
+        active = " ".join("has-" + name.lower() for name in tips)
         attrs = " ".join(f'data-{k.lower()}="{escape(v)}"' for k, v in tips.items())
         parts.extend(
             (
                 source[offset:a],
-                f'<span class="sleuth-hit {group}" {attrs}>',
+                f'<span class="sleuth-hit {group} {active}" {attrs}>',
                 source[a:b],
                 "</span>",
             )
