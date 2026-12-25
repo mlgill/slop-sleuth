@@ -14,7 +14,9 @@ from pathlib import Path
 import uharfbuzz as hb
 from browser import PIPELINES, ROOT
 from build_select import ASSET, FEATURES
+from fontTools.colorLib.builder import buildCOLR, buildCPAL
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
+from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 from profiles import SUBSTRINGS
 
@@ -62,6 +64,33 @@ def position_rules(family, terms, points):
                 if term.isalpha():
                     yield f"ignore pos @stop {name} space {title}, {title} space {name} @stop;"
         yield f"pos {action};"
+
+
+def color_marks(font: TTFont) -> None:
+    """Layer the original text color over red bars, with a heavier monochrome fallback."""
+    layers = {}
+    for flag in list(font.getGlyphOrder()):
+        if not flag.endswith(".flag"):
+            continue
+        base = flag.removesuffix(".flag")
+        bar = base + ".bar"
+        width, bearing = font["hmtx"][flag]
+        for name in (bar, flag):
+            pen = TTGlyphPen(font.getGlyphSet())
+            if name == flag:
+                font.getGlyphSet()[base].draw(pen)
+            pen.moveTo((20, -328))
+            pen.lineTo((20, -218))
+            pen.lineTo((width - 20, -218))
+            pen.lineTo((width - 20, -328))
+            pen.closePath()
+            font["glyf"][name] = pen.glyph()
+            font["hmtx"][name] = width, bearing if name == flag else 20
+            font["vmtx"][name] = font["vmtx"][flag]
+        layers[flag] = [(base, 0xFFFF), (bar, 0)]
+    font.setGlyphOrder(font["glyf"].glyphOrder)
+    font["COLR"] = buildCOLR(layers, version=0)
+    font["CPAL"] = buildCPAL([[(0.85, 0.08, 0.09, 1.0)]])
 
 
 def build(path):
@@ -163,6 +192,7 @@ def build(path):
         6: "SlopSleuthWeighted-Regular",
     }.items():
         font["name"].setName(val, key, 3, 1, 1033)
+    color_marks(font)
     font.save(path)
 
 
