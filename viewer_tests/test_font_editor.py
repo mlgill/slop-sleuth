@@ -58,7 +58,7 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 page.mouse.move(phrase.bounding_box()["x"] + 3, point[1])
                 expect(tip).to_be_hidden()
                 page.locator("#points").focus()
-                expect(tip).to_contain_text("Spacing changes")
+                expect(tip).to_contain_text("character spacing")
                 page.keyboard.press("Escape")
                 expect(tip).to_be_hidden()
                 page.select_option("#font", "ss01")
