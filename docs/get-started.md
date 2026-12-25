@@ -34,7 +34,7 @@ Run `pwd` in the folder where you ran `uv sync --locked --no-dev`. Replace `/Use
    "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
    ```
 
-   `uv sync --locked --no-dev` creates `.venv` and installs Slop Sleuth there. The command runs the installed Marked module with `.venv/bin/python`, which uv creates locally. The Python executable is outside version control.
+   `uv sync --locked --no-dev` creates the local `.venv` folder and installs Slop Sleuth there. Run Command uses `.venv/bin/python` from that folder to run the installed Marked module. The folder stays out of Git.
 
 4. Click **+ Action** again and choose **Insert JavaScript File**. Select `src/slop_sleuth_reader/font/marked.js` from the repository.
 
