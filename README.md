@@ -42,13 +42,14 @@ Install [Pandoc](https://pandoc.org/installing.html). From a Git clone of this v
 ```sh
 uv run experiments/font/browser.py draft.md
 ```
+
 The browser renders the Markdown and follows external saves. Choose **Edit** to change the source. **Save** or **⌘S** writes to the selected file. If another editor saves while you have unsaved changes, Slop Sleuth keeps your draft and offers to load the saved version.
 
 Omit the filename to try the [library workshop](examples/library-workshop/before.md) and [research collaboration](examples/collaboration/before.md) samples. Choose the edited version of either sample from the menu. No font installation is needed.
 
 ## Marked on Mac
 
-Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/). The live preview embeds the font and styles. Use a built-in Marked style. You can skip Font Book, custom styles, Pandoc and a separate Apex install.
+Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/). The live preview embeds the font and styles. Use a built-in Marked style. The live preview needs no separate Apex, Pandoc, Style Manager or Font Book setup. Install the standalone font only for use in other apps.
 
 1. In a Git clone of this version of Slop Sleuth, run these commands from the repository root. Keep the clone in place. The last command prints two lines for Marked.
 
@@ -75,7 +76,7 @@ We used **All** font marks and **Baseline** scoring on two versions of a synthet
 
 A score of 100 means only that none of the configured patterns matched. It says nothing about writing quality or authorship.
 
-To reproduce the comparison, run the [browser preview](#browser-preview) without a filename and select the research collaboration samples. Baseline adds a stock-phrase check to the CLI’s `all` preset. On this draft the extra check accounts for one finding and two points.
+To reproduce the comparison, run the [browser preview](#browser-preview) without a filename and select the research collaboration samples. The CLI’s `all` preset uses 38 rules and reports 25 findings and 51 points on this draft. Baseline adds a stock-phrase check that accounts for the extra finding and two points.
 
 ### Before editing
 

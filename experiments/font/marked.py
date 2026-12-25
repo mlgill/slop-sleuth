@@ -82,9 +82,10 @@ def hover_spans(reports, source, offset):
         match.span()
         for match in re.finditer(
             r"<!--.*?(?:-->|\Z)|<(pre|script|style|textarea)\b.*?(?:</\1\s*>|\Z)"
-            r"|<[a-z][^>]*(?:>|\Z)|\$\$.*?(?:\$\$|\Z)",
+            r"|<[a-z][^>]*(?:>|\Z)|\$\$.*?(?:\$\$|\Z)"
+            r"|^[ \t>]*(~{3,})[^\n]*\n.*?(?:^[ \t>]*\2~*[ \t]*\r?$|\Z)",
             source,
-            re.I | re.S,
+            re.I | re.S | re.M,
         )
     )
     for name, report in reports.items():

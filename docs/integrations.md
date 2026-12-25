@@ -67,7 +67,7 @@ sheet refers to that buffer. It never opens the named file. No JavaScript,
 update hook, custom stylesheet or extra permissions are necessary. The App
 Store sandbox may prevent external commands. Use the browser reader if so.
 
-See [Marked custom processors](https://marked2app.com/help/Custom_Processor.html)
+See [Marked custom processors](https://markedapp.com/help/Custom_Processor)
 and [custom styles](https://marked2app.com/help/Custom_Styles.html).
 
 ## Local passage experiment

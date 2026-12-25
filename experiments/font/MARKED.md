@@ -3,10 +3,10 @@
 Follow [Marked on Mac](../../README.md#marked-on-mac) to set up the live preview. To try it on a disposable draft, run this command from the repository root.
 
 ```sh
-cp -n examples/library-workshop/before.md "$HOME/Workshop.sleuth.md"
+cp -n examples/library-workshop/before.md "$HOME/Workshop.md"
 ```
 
-Open the copy in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Install a standalone font only if you want to use it in another app.
+Open the copy in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**.
 
 Select **Default**, **Quality** or **All** for underlines. The scoring profile controls the full engine independently. The panel reports the source word count. Marked’s footer can include generated preview content.
 
