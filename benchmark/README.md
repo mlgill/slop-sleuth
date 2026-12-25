@@ -48,7 +48,7 @@ Tramel's timing script generates word streams (seed 7, lengths 1–10,000 by def
 
 ## Inputs and limits
 
-- Slop Sleuth at `643f56a6e36773c63d12ec1d59616eb9c8c0ec32`.
+- [Slop Sleuth source](https://github.com/mlgill/slop-sleuth/tree/0996b23429c29b009b10718c36d60c9e7a236834) for the recorded run (`643f56a6`).
 - [Upstream slop-guard](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) at `7ef2113c52f1b4765287f90ac0741b2051d66fcb`.
 - [PleIAs/US-PD-Newspapers](https://huggingface.co/datasets/PleIAs/US-PD-Newspapers/tree/39dc0a2a0113609fdcc2f865a25a6d8bafd1f5e6), revision `39dc0a2a0113609fdcc2f865a25a6d8bafd1f5e6`, CC0-1.0. Pierre-Carl Langlais compiled this collection from Library of Congress Chronicling America scans. The benchmark used only `ak_albatross_ver01.parquet` (112,513,250 bytes, SHA-256 `4793ceb090143d6bfe2507a026e3eef3c406d98e33c4e7ae1f5bba129c3bf054`).
 - Every row has a string in `text`. The benchmark used all 9,001 in file order, without cleaning, deduplication, truncation or random selection. Four processes scored each project's pages. The CSV column `words` is the default analyzer's word count. The histogram counts each integer score separately. The scatter includes every page, with overlapping points. Percentiles use NumPy's linear interpolation.

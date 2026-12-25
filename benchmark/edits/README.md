@@ -4,7 +4,7 @@ The [newspaper replay](../README.md) checks compatibility. This benchmark asks h
 
 ## Scope and comparison
 
-The benchmark compared Eric W. Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) with Slop Sleuth at revision `fa0d18e1`. Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
+The benchmark compared Eric W. Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) with [Slop Sleuth](https://github.com/mlgill/slop-sleuth/tree/9b27bdf7723f672487dc5d9bdd6f4330011f4cf3) (recorded as `fa0d18e1`). Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
 
 | Area | Shared baseline | Additions under evaluation |
 | --- | --- | --- |
