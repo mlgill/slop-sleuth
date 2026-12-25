@@ -124,6 +124,15 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 assert other.samefile(path)
                 other.unlink()
                 expect(edit).to_be_enabled()
+                assert path.read_text() == draft
+                # A long appendix used to save but leave preview and scoring unavailable.
+                draft += "\n\n" + "".join(
+                    f"Field note {i} records the morning temperature at station {i}.\n\n"
+                    for i in range(1700)
+                )
+                path.write_text(draft)
+                expect(article.locator("p").last).to_contain_text("station 1699")
+                expect(score).to_contain_text("/100")
                 path.chmod(0o440)
                 expect(edit).to_be_disabled()
                 browser.close()

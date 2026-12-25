@@ -74,6 +74,7 @@ class Document:
     directory: int
     name: str
     edit: bool
+    limit: int | None
 
     def read(self) -> Snapshot:
         """Open one regular file without following links or blocking on FIFOs."""
@@ -86,8 +87,10 @@ class Document:
             info = os.fstat(fd)
             if not stat.S_ISREG(info.st_mode):
                 raise ValueError("Choose a regular text file.")
-            data = stream.read(LIMIT + 1)
-            if len(data) > LIMIT or b"\0" in data:
+            data = stream.read() if self.limit is None else stream.read(self.limit + 1)
+            if b"\0" in data:
+                raise ValueError("Choose a text draft.")
+            if self.limit is not None and len(data) > self.limit:
                 raise ValueError("Choose a text draft up to 1 MiB.")
             label = None
             if self.edit and not info.st_mode & 0o7000:
@@ -177,7 +180,7 @@ class Document:
         if "\0" in text or "\r" in text:
             raise ValueError("Cannot save this draft.")
         data = text.replace("\n", base.newline).encode("utf-8")
-        if len(data) > LIMIT:
+        if self.limit is not None and len(data) > self.limit:
             raise ValueError("Draft too large.")
         stage = ".sleuth-" + secrets.token_hex(16)
         fd = os.open(
@@ -216,7 +219,9 @@ class Document:
 
 
 @contextmanager
-def open_document(path: Path, edit: bool) -> Iterator[Document]:
+def open_document(
+    path: Path, edit: bool, *, limit: int | None = LIMIT
+) -> Iterator[Document]:
     """Resolve the selected target once and pin its directory against later redirects."""
     if os.name != "posix":
         raise ValueError("The browser companion requires macOS or Linux.")
@@ -238,7 +243,7 @@ def open_document(path: Path, edit: bool) -> Iterator[Document]:
                     edit = False
             os.close(directory)
             directory = child
-        document = Document(directory, path.name, edit)
+        document = Document(directory, path.name, edit, limit)
         document.read()
         yield document
     finally:

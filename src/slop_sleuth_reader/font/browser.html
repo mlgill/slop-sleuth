@@ -145,6 +145,8 @@ const fontSpec = face => '62.5px Meter' + face;
 const loaded = Promise.all(faces.map(face => document.fonts.load(fontSpec(face))))
   .then(matches => matches.every(list => list.length > 0), () => false);
 
+let measuredProfile;
+let measuredLines = new Map();
 function fontPoints(text, profile) {
   function width(face, line) {
     meter.font = fontSpec(face);
@@ -154,7 +156,17 @@ function fontPoints(text, profile) {
   const points = line => (width(profile, line) - width('Off', line)) / 4;
   const probe = profile === 'Casual' ? 1 : 2;
   if (!meter || points('in order to') !== probe) return null;
-  const total = text.split('\n').reduce((sum, line) => sum + points(line), 0);
+  // Keep only the current draft's line measurements for the next edit.
+  const next = new Map();
+  let total = 0;
+  for (const line of text.split('\n')) {
+    const prior = profile === measuredProfile ? measuredLines.get(line) : undefined;
+    const value = prior ?? next.get(line) ?? points(line);
+    next.set(line, value);
+    total += value;
+  }
+  measuredProfile = profile;
+  measuredLines = next;
   return Number.isInteger(total) && total >= 0 ? total : null;
 }
 
@@ -228,10 +240,6 @@ async function preview() {
   mapFindings();
   try {
     const response = await fetch('/preview', {method:'POST', body:source});
-    if (response.status === 413) {
-      if (source === editor.value) article.textContent = 'Preview limited to 100,000 bytes.';
-      return;
-    }
     if (!response.ok) throw Error();
     const template = document.createElement('template');
     template.innerHTML = await response.text();
@@ -339,7 +347,7 @@ async function update() {
     }
   } catch (error) {
     details.hidden = true;
-    stats.textContent = error.message === '413' ? 'Draft exceeds 100,000 bytes.' : 'Score unavailable. Check the local server.';
+    stats.textContent = 'Score unavailable. Check the local server.';
   } finally {
     details.style.visibility = '';
     busy = false;

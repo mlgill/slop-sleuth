@@ -192,14 +192,21 @@ def find_repeated_ngrams_from_tokens(
     sorted_grams: list[NGram] = sorted(
         repeated, key=lambda gram: len(gram), reverse=True
     )
-    for index, longer in enumerate(sorted_grams):
+    # A substring can start or end partway through a word, but its interior
+    # words must match exactly. Index only later candidates in the original order.
+    by_interior: dict[NGram, list[NGram]] = {}
+    for longer in reversed(sorted_grams):
         longer_str = " ".join(longer)
-        for shorter in sorted_grams[index + 1 :]:
-            if shorter in to_remove:
-                continue
-            shorter_str = " ".join(shorter)
-            if shorter_str in longer_str and repeated[longer] >= repeated[shorter]:
-                to_remove.add(shorter)
+        for size in range(min_n, len(longer) + 1):
+            for start in range(len(longer) - size + 1):
+                interior = longer[start : start + size][1:-1]
+                for shorter in by_interior.get(interior, ()):
+                    if (
+                        repeated[longer] >= repeated[shorter]
+                        and " ".join(shorter) in longer_str
+                    ):
+                        to_remove.add(shorter)
+        by_interior.setdefault(longer[1:-1], []).append(longer)
 
     results: list[NGramHit] = []
     for gram in sorted(repeated.keys(), key=lambda item: (-len(item), -repeated[item])):

@@ -30,7 +30,7 @@ For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the c
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass a UTF-8 Markdown file up to 100,000 bytes or omit the filename to try the examples. Choose Edit to change the source, then Save. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
+Pass a UTF-8 Markdown file or omit the filename to try the examples. Choose Edit to change the source, then Save. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
 ## Marked on Mac
 
@@ -42,20 +42,10 @@ Run `pwd` in your Slop Sleuth folder. Replace `/Users/you/slop-sleuth` in both e
 
 | Conductor setup |
 | --- |
-| 1. Choose Marked → Settings → Processor → Custom Rules to open [Conductor](https://markedapp.com/help/Custom_Processor).<br>2. Add Slop Sleuth, select Pre and check Enabled. Remove any filename condition. Keep only Manually enabled.<br>3. Click + Action and choose Run Command. Add Insert JavaScript File the same way, in that order. Use the values below. |
+| 1. Choose Marked → Settings → Processor → Custom Rules to open [Conductor](https://markedapp.com/help/Custom_Processor).<br>2. Add Slop Sleuth, select Pre and check Enabled. Remove any filename condition. Keep only Manually enabled.<br>3. Click **+ Action** for each action, in this order. Keep the quotes around the Python path.<br>**Run Command**<br>`"/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked`<br>**Insert JavaScript File**<br>`/Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js` |
 | ![Slop Sleuth with Pre and Enabled selected, Manually enabled as the only condition, Run Command first and Insert JavaScript File second](docs/assets/marked-conductor.png)<br>*Anonymized screenshot with fields widened to show both example paths.* |
 
-`uv sync --locked --no-dev` installs Slop Sleuth’s [Marked module](src/slop_sleuth_reader/font/marked.py) in the `.venv` virtual environment. In **Run Command**, enter the following to run it. Keep the quotes around the path.
-
-```sh
-"/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
-```
-
-**Insert JavaScript File** uses [marked.js](src/slop_sleuth_reader/font/marked.js) from the repository.
-
-```text
-/Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
-```
+`uv sync --locked --no-dev` installs Slop Sleuth’s [Marked module](src/slop_sleuth_reader/font/marked.py) in the `.venv` virtual environment. The [JavaScript file](src/slop_sleuth_reader/font/marked.js) comes with the repository.
 
 Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
 

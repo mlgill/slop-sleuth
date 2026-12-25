@@ -17,7 +17,7 @@ from slop_sleuth.rules.passage.substantial_prose_style import SubstantialProseSt
 from slop_sleuth.rules.pipeline import Pipeline
 from slop_sleuth.rules.presets import load_preset
 from slop_sleuth.rules.prose import ProsePipeline
-from slop_sleuth_reader.document import LIMIT, Conflict, Document, open_document
+from slop_sleuth_reader.document import Conflict, Document, open_document
 
 from .findings import WIDE
 
@@ -157,23 +157,38 @@ class Demo(BaseHTTPRequestHandler):
         else:
             self.send_error(404)
 
+    def read_text(self) -> str:
+        """Read one complete UTF-8 body without allocating the advertised length."""
+        lengths = self.headers.get_all("Content-Length")
+        if not lengths or len(lengths) != 1 or "Transfer-Encoding" in self.headers:
+            raise ValueError
+        length = lengths[0]
+        if not length.isascii() or not length.isdecimal():
+            raise ValueError
+        remaining = int(length)
+        data = bytearray()
+        while remaining:
+            chunk = self.rfile.read(min(remaining, 65536))
+            if not chunk:
+                raise ValueError
+            data.extend(chunk)
+            remaining -= len(chunk)
+        return data.decode()
+
     def file_request(self, save: bool) -> None:
         """Read or explicitly save the single document opened on the command line."""
         doc = self.document
         if doc is None or self.headers.get("X-Sleuth") != self.token:
             self.send_error(403)
             return
+        if save:
+            try:
+                text = self.read_text()
+            except ValueError:
+                self.send_error(400)
+                return
         try:
-            if save:
-                size = int(self.headers["Content-Length"])
-                if not 0 <= size <= LIMIT:
-                    self.send_error(413)
-                    return
-                snapshot = doc.save(
-                    self.headers["If-Match"], self.rfile.read(size).decode()
-                )
-            else:
-                snapshot = doc.read()
+            snapshot = doc.save(self.headers["If-Match"], text) if save else doc.read()
         except (OSError, TypeError, ValueError, Conflict):
             self.send_error(409)
             return
@@ -208,12 +223,8 @@ class Demo(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         try:
-            size = int(self.headers["Content-Length"])
-            if not 0 <= size <= 100_000:
-                self.send_error(413)
-                return
-            text = self.rfile.read(size).decode()
-        except (ValueError, TypeError):
+            text = self.read_text()
+        except ValueError:
             self.send_error(400)
             return
         if self.path == "/preview":
@@ -249,7 +260,7 @@ def main() -> None:
     parser.add_argument("document", nargs="?", type=Path)
     path = parser.parse_args().document
     fragment = f"#{Demo.token}" if path else ""
-    with open_document(path, edit=True) if path else nullcontext() as doc:
+    with open_document(path, edit=True, limit=None) if path else nullcontext() as doc:
         Demo.document = doc
         with ThreadingHTTPServer((ADDRESS[0], 0) if path else ADDRESS, Demo) as server:
             HOST = f"{ADDRESS[0]}:{server.server_port}"
