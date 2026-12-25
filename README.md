@@ -16,7 +16,7 @@ Slop Sleuth checks prose locally. It points to phrases worth a second look, expl
 | --- | --- |
 | ![Draft with 26 findings and a score of 0](docs/assets/example-02-browser-before.png) | ![Revision with no findings and a score of 100](docs/assets/example-02-browser-after-minimal.png) |
 
-The [original announcement](examples/collaboration/before.md) has 347 words. The [revision](examples/collaboration/after.md) keeps 328. With **All** marks and **Baseline** scoring, the original has 53 penalty points. The font counts 42 of them. Both totals fall to zero in the revision.
+The [original announcement](examples/collaboration/before.md) has 347 words. The [revision](examples/collaboration/after.md) keeps 328. With All marks and Baseline scoring, the original has 53 penalty points. The font counts 42 of them. Both totals fall to zero in the revision.
 
 Use Python 3.11 or later, [uv](https://docs.astral.sh/uv/) and [Pandoc](https://pandoc.org/installing.html). From a source checkout, run the preview and open the local URL it prints.
 
@@ -26,7 +26,7 @@ cd slop-sleuth
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). Choose **Edit** to change the source. **Save** or **⌘S** writes to the selected file. The preview follows external saves and keeps any unsaved draft if the file changes.
+Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). Choose Edit to change the source. **Save** or ⌘S writes to the selected file. The preview follows external saves and keeps any unsaved draft if the file changes.
 
 ## Marked on Mac
 
@@ -97,19 +97,19 @@ Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](doc
 
 ![Exact matches, missed findings and extra font marks](benchmark/font/results/font-compiled-coverage.png)
 
-Across [9,001 newspaper pages](benchmark/README.md#inputs-and-limits), the left panel shows the fraction of Python findings the font marked for patterns encoded in that setting. The right panel shows the fraction of font marks that matched a Python finding. Extra marks are disagreements with Python.
+The sample covers [9,001 newspaper pages](benchmark/README.md#inputs-and-limits) from one collection of uncorrected OCR (1898–1918). The left panel shows the fraction of Python findings the font marked for patterns encoded in that setting. The right panel shows the fraction of font marks that matched a Python finding. Extra marks are disagreements with Python.
 
-[Across all rules](benchmark/font/results/font-comparison.png), Default reproduced 19.0% of findings from 24 rules, Quality 49.5% from 15 and All 39.9% from 39. Quality includes the stock-phrase rule in addition to the 14 writing quality rules. All matched 40,536 of 101,594 distinct spans. The engine also evaluates context and document-wide patterns.
+[Across all rules](benchmark/font/results/font-comparison.png), Default reproduced 19.0% of findings from 24 rules, Quality 49.5% from 15 and All 39.9% from 39. Quality includes the stock-phrase rule alongside the 14 writing quality rules. All matched 40,536 of 101,594 distinct spans. The engine also evaluates context and document-wide patterns.
 
 ![Median processing time per page in milliseconds](benchmark/font/results/font-parity-timing.png)
 
-Each bar summarizes four rounds on the same 128 pages on an Apple M4. Python ran the corresponding 5, 10 or 15 rule families, including scoring and filtering to the spellings in the font. HarfBuzz shaped each page as one text run using the selectable marking font. Only Quality was faster than Python after extracting the marks.
+Each bar summarizes four rounds on the same 128 pages on an Apple M4. Python ran the corresponding 5, 10 or 15 rule families, including scoring and filtering to the spellings in the font. HarfBuzz shaped each page as one text run using the selectable marking font. With mark extraction, the median time was lower than Python’s for Quality, similar for All and higher for Default.
 
-The weighted font matched Python’s raw penalties for encoded patterns on 182 of 200 sampled pages per profile. Those patterns accounted for 20.5% to 22.2% of total Python penalty points. See [measurements, font credits and reproduction](benchmark/font/BENCHMARKS.md) and the [editing benchmark](benchmark/edits/README.md).
+The weighted font matched Python’s raw penalties for encoded patterns on 182 of 200 sampled pages in each profile. The same 18 pages differed each time, with 42 points of absolute error per profile. Those patterns accounted for 20.5% to 22.2% of total Python penalty points. See [measurements, font credits and reproduction](benchmark/font/BENCHMARKS.md) and the [editing benchmark](benchmark/edits/README.md).
 
 ## Limitations
 
-Slop Sleuth currently supports English only. A rule can flag a deliberate choice or miss an awkward passage. Use the findings to decide what to edit.
+Slop Sleuth currently supports English only. A rule can flag a phrase you meant to use or miss an awkward passage. Use the findings to decide what to edit.
 
 ## Credits
 

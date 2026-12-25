@@ -14,7 +14,7 @@ uv run benchmark/font/weighted_score.py
 
 The marking comparison shapes each page as a single HarfBuzz run with `SlopSleuthSelect.ttf`. The weighted check measures individual lines. The previews use `SlopSleuthWeighted.ttf`. The profile definitions come from [the reader](../../src/slop_sleuth_reader/font/profiles.py).
 
-[Recorded results](results/) include warm timings on Apple M4, macOS 27.3.1 and HarfBuzz 12.3.2. Each mode used eight warmups and four rounds of 128 pages. To redraw the figures run `uv run benchmark/font/plot_font_benchmark.py benchmark/font/results`.
+[Recorded results](results/) include warm timings on Apple M4, macOS 27.3.1 and HarfBuzz 12.3.2. Each of four rounds used eight warmup pages per mode followed by the same 128 timed pages. The order of modes reversed each round. The chart shows the median of 512 measurements per bar. To redraw the figures run `uv run benchmark/font/plot_font_benchmark.py benchmark/font/results`.
 
 To repeat the measurements, use the [pinned public-domain shard](../../benchmark/README.md#inputs-and-limits). The extractor checks its hash and the 9,001 rows. The weighted sample uses seed 20261225.
 
@@ -33,4 +33,4 @@ uv run benchmark/font/plot_font_benchmark.py "$out"
 uv run benchmark/font/audit_misses.py "$out" "$rows" > "$out/all-misses.jsonl"
 ```
 
-The comparison counts exact span matches against Slop Sleuth. Compiled coverage counts only spellings in the font. Full coverage includes every engine rule. The pages have no human labels. The audit prints nearby OCR text for missed spans.
+The comparison counts exact span matches against the Python engine. Compiled coverage counts only spellings in the font. Full coverage includes every rule in the corresponding profile. The audit prints nearby OCR text for missed spans.

@@ -42,6 +42,9 @@ def agreement(folder, full=False):
     names = ["Default", "Quality", "All"]
     fig, axes = plt.subplots(1, 2, figsize=(12, 4.9), sharey=True)
     fig.subplots_adjust(left=0.14, right=0.97, top=0.71, bottom=0.17, wspace=0.17)
+    if full:
+        axes[1].remove()
+        axes[0].set_position([0.14, 0.17, 0.81, 0.54])
     title = (
         "Coverage across all Python rules"
         if full
@@ -64,6 +67,8 @@ def agreement(folder, full=False):
         ),
         (axes[1], "marks", "Font marks matching Python findings", "extra", ORANGE),
     ):
+        if full and denominator == "marks":
+            continue
         for y, name in enumerate(names):
             c = counts[name]
             matched = c["matched" if full else "compiled_matched"]
@@ -135,25 +140,19 @@ def parity_timing(folder):
         "128 newspaper pages   ·   Four rounds   ·   Apple M4   ·   Matching rule families",
         fontsize=12,
     )
-    p90s = {
-        k: statistics.quantiles(v, n=10, method="inclusive")[8] for k, v in data.items()
-    }
-    xmax = max(p90s.values())
+    xmax = max(statistics.median(v) for v in data.values())
     for profile, y in zip(profiles, [0, 1.65, 3.3]):
         for offset, (name, color) in zip([-0.42, 0, 0.42], styles.items()):
             med = statistics.median(data[(profile, name)])
-            p90 = p90s[(profile, name)]
             ax.barh(y + offset, med, height=0.31, color=color)
-            ax.plot([med, p90], [y + offset, y + offset], linewidth=1.7, color=color)
-            ax.scatter([p90], [y + offset], s=18, color=color, zorder=3)
             ax.text(
-                p90 + xmax * 0.02, y + offset, f"{med:.2f} ms", va="center", fontsize=11
+                med + xmax * 0.02, y + offset, f"{med:.2f} ms", va="center", fontsize=11
             )
     ax.set_yticks([0, 1.65, 3.3], labels=profiles)
     ax.set_ylim(4, -0.7)
     ax.set_xlim(0, xmax * 1.28)
     ax.set_xlabel(
-        "Milliseconds per page     ·     Bar = median     ·     Dot = 90th percentile"
+        "Median milliseconds per page"
     )
     ax.tick_params(axis="both", length=0)
     ax.legend(
@@ -164,7 +163,7 @@ def parity_timing(folder):
                 1,
                 color=c,
                 label={
-                    "Engine matched rules": "Python engine",
+                    "Engine matched rules": "Python (matching rules)",
                     "Font shaping": "Font shaping",
                     "Font + extraction": "Shaping + mark extraction",
                 }[k],
