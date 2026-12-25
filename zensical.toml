@@ -16,9 +16,9 @@ nav = [
   { "Writing profiles" = "writing-profiles.md" },
   { "Local reader" = "reader.md" },
   { "Integrations" = "integrations.md" },
-  { "Annotations" = "annotations.md" },
   { "Python only" = [
     { "Command line" = "cli.md" },
+    { "Annotations" = "annotations.md" },
     { "Agents and MCP" = "agents.md" },
     { "Fit a rule configuration" = "fitting.md" },
   ] },

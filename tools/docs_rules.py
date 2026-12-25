@@ -315,14 +315,14 @@ def render_index_page(docs: list[RuleDoc]) -> str:
         "---",
         "icon: lucide/list-checks",
         "title: Rule library",
-        "description: Catalog of the rules that Slop Sleuth runs on every check.",
+        "description: Python rules, examples and scoring settings.",
         "---",
         "",
         "# Rule library",
         "",
-        "Slop Sleuth ships a pipeline of small, independently scored rules. "
-        "Each rule targets one formulaic pattern, flags the exact matching "
-        "spans, and contributes a penalty toward the final score.",
+        "Python checks individual phrases and patterns across the document. "
+        "The font can underline selected phrases, including AI disclosures such as "
+        "“as of my knowledge cutoff”.",
         "",
         f"The library lists **{total} rules** across four scopes — "
         f"**{default_count}** in the default `ai_slop` pipeline, "

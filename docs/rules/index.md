@@ -1,12 +1,12 @@
 ---
 icon: lucide/list-checks
 title: Rule library
-description: Catalog of the rules that Slop Sleuth runs on every check.
+description: Python rules, examples and scoring settings.
 ---
 
 # Rule library
 
-Slop Sleuth ships a pipeline of small, independently scored rules. Each rule targets one formulaic pattern, flags the exact matching spans, and contributes a penalty toward the final score.
+Python checks individual phrases and patterns across the document. The font can underline selected phrases, including AI disclosures such as “as of my knowledge cutoff”.
 
 The library lists **39 rules** across four scopes — **24** in the default `ai_slop` pipeline, **14** in the opt-in `writing_quality` preset, and **1** additional rule for audience profiles. Select a rule to read the full rule page, including example violations, default thresholds, and a link to the source file.
 
