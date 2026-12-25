@@ -462,7 +462,9 @@ def render_rule_page(doc: RuleDoc) -> str:
         lines.extend([f"## {extra.title}", "", extra.body, ""])
     lines.extend(
         [
-            "## Default configuration",
+            "## Casual configuration"
+            if doc.dotted_path.endswith(".SubstantialProseStyleRule")
+            else "## Default configuration",
             "",
             _render_defaults(doc.defaults),
             "",
@@ -515,7 +517,7 @@ def render_index_page(docs: list[RuleDoc]) -> str:
         "spans, and contributes a penalty toward the final score.",
         "",
         f"The library lists **{total} rules** across four scopes — "
-        f"**{default_count}** in the default `ai_slop` pipeline and "
+        f"**{default_count}** in the default `ai_slop` pipeline, "
         f"**{optional_count}** in the opt-in `writing_quality` preset, and "
         f"**{profile_count}** additional rule for audience profiles. "
         "Open a card to read the full rule page, including example "

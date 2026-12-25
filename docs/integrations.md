@@ -16,7 +16,7 @@ For a read-only view of the Markdown source, use this separate processor.
 The processor underlines findings in escaped Markdown source. Hover for
 advice. The list includes findings without a precise location.
 
-1. Install the [reader extra](reader.md). From the repository root, try the processor with a synthetic buffer and copy its absolute path.
+1. Install the [local reader](reader.md) environment. From the repository root, test the processor on a sample buffer and print its absolute path.
 
    ```sh
    MARKED_PHASE=PROCESS MARKED_PATH=example.sleuth.md \
@@ -39,21 +39,10 @@ and [custom styles](https://marked2app.com/help/Custom_Styles.html).
 
 ## Local passage experiment
 
-Supply a local JSON file. Use only data you have permission to use and follow its license.
-The adapter reads a numeric `threshold` and a `weights` map from case-sensitive character
-sequences of lengths one through six to finite numbers. Use regular files you own, without symlinks, up
-to 1 MiB. Place the independently verified lowercase SHA-256 digest in
-`rank.json.sha256` beside `rank.json`. A single line of shasum output with the digest first also works. The check detects changed bytes.
-It cannot establish origin or rights.
+Pass a local JSON weights file with `--model`, using only data you have permission to use under its license. The adapter reads a numeric `threshold` and a `weights` map from case-sensitive 1–6 character sequences to finite numbers. Both the JSON file and its sidecar digest must be regular files you own (up to 1 MiB, with no symlinks or hard links). Put the lowercase SHA-256 digest in `rank.json.sha256` beside `rank.json`; a single line of `shasum` output with the digest first also works. The digest detects changed bytes; it does not establish origin or rights.
 
 ```sh
 slop-sleuth --viz --model /absolute/path/rank.json draft.md
 ```
 
-The first 160 whitespace-separated words include Markdown and code. The
-adapter skips passages with fewer than 45 words containing ASCII letters.
-Use English only. It converts digit runs to zero, limits punctuation, pads
-the text and adds each matching character weight at each position. The sidebar compares that sum with the threshold in your file. It cannot establish authorship or predict which changes
-will improve an email or technical report. A short sample, a different genre
-or a code-heavy file can make the comparison misleading. No finding,
-paragraph penalty, semantic review, lint score or exit status uses the value.
+The adapter inspects the first 160 whitespace-separated words (including Markdown and code) and skips passages with fewer than 45 words containing ASCII letters. Use English only. It collapses digit runs to `0`, filters punctuation, pads the text, sums matching character weights at each position, and compares the total with `threshold`. This experimental signal stays separate from linting. No finding, paragraph penalty, semantic review, score, or exit status uses it, and it cannot establish authorship or tell you what to edit. Short drafts, genre shifts, or heavy code can skew the total.

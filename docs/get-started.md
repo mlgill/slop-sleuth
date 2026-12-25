@@ -12,11 +12,9 @@ For an interactive preview, follow the [browser](https://github.com/mlgill/slop-
 uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth README.md
 ```
 
-That command selects `mlgill/slop-sleuth`, runs the linter, and exits without installing a long-lived tool. Install Slop Sleuth from Git. It has no PyPI release. Append `@<full-commit-sha>` to the Git URL to pin a revision.
+This runs the linter from Git without installing it permanently. Append `@<full-commit-sha>` to the URL to pin a revision.
 
 ## Install the CLI
-
-For a fresh install, use a `uv` tool.
 
 ```bash
 uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
@@ -45,25 +43,13 @@ Add `-v` to inspect individual hits, or `-j` when you want JSON output for scrip
 
 Slop Sleuth has six presets. Three [audience profiles](writing-profiles.md) cover casual writing, professional email and leadership updates. The default targets model-generated tells. Pass `--preset writing_quality` for opinionated style checks, or `--preset all` to run both pipelines together.
 
-Run the default preset.
-
 ```bash
-slop-sleuth README.md
+slop-sleuth README.md                           # default (24 rules)
+slop-sleuth --preset writing_quality README.md  # opinionated style (14 rules)
+slop-sleuth --preset all README.md              # both pipelines (38 rules)
 ```
 
-Run the `writing_quality` preset.
-
-```bash
-slop-sleuth --preset writing_quality README.md
-```
-
-Run both presets in one pass.
-
-```bash
-slop-sleuth --preset all README.md
-```
-
-When the active pipeline includes any non-default preset, each violation in the JSON output carries a `category` field set to the preset that registered the rule, and the result includes `category_counts` aggregating violations per category. The default-only `ai_slop` output omits both fields.
+When the active pipeline includes any rule outside the default `ai_slop` category, each violation in the JSON output includes a `category` field (`"ai_slop"` or `"writing_quality"`), and the result includes `category_counts`. Default-only runs omit both fields.
 
 ## Work from source
 

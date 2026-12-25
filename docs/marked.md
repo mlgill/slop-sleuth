@@ -12,6 +12,6 @@ Select Default, Quality or All for underlines and set the scoring profile indepe
 
 When a finding maps to an underlined phrase, hover over it to see the rule and penalty. Findings shows the totals, paragraph summaries and any details that cannot appear on hover.
 
-For drafts longer than five paragraphs, Findings starts collapsed. Ordinary saves keep your selections, though a full reload can reset them. Group choices follow block type and number, so inserting a paragraph can shift them.
+For drafts longer than five paragraphs, Findings starts collapsed. Ordinary saves keep your selections, though a full reload can reset them. Expanded groups track block type and number, so inserting a paragraph can shift which ones stay open.
 
 With Casual selected, the workshop scores 42/100. Replace “robust” with “sturdy” and save to see 54/100. Undo and save to return to 42/100.

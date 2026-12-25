@@ -7,7 +7,7 @@ repo_url = "https://github.com/mlgill/slop-sleuth"
 repo_name = "mlgill/slop-sleuth"
 edit_uri = "edit/main/docs/"
 copyright = """
-Copyright &copy; 2026 Eric Tramel
+Copyright &copy; 2026 Eric Tramel and Michelle Gill
 """
 nav = [
   { "Overview" = "index.md" },

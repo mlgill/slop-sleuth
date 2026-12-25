@@ -14,13 +14,13 @@ The benchmark compared Eric W. Tramel’s [revision](https://github.com/eric-tra
 | Workflow | CLI, Python API and stdio tools | Per-call profile selection, absolute-path option, mixed batch failure status, report-only Stop hook, legacy aliases and Git install |
 | Review | Text diagnostics | Optional watch and edit, paragraph groups, overlap selection, whole-document findings, theme preference and Marked proof sheet |
 
-The [notices](../../THIRD_PARTY_NOTICES.md) credit earlier work on hooks and review guidance. These comparisons concern the pinned main branch. They do not claim priority over open contributions. We did not evaluate learned weights, fitting quality or the accuracy of a human or agent performing semantic review.
+The [notices](../../THIRD_PARTY_NOTICES.md) credit earlier work on hooks and review guidance. These comparisons concern the pinned main branch. They do not claim priority over open contributions. This benchmark did not evaluate learned weights, fitting quality, or human or agent semantic review.
 
 ## Blind editing task
 
 An independent GPT-6.3 Astra reviewer created the [30 synthetic pairs](gold.json) before scoring. It had no access to code or results. Each audience has ten pairs with a clean draft, one local change, target substring, rationale and ambiguity flag. The labels are a model’s editorial judgments. They lack independent human validation. All pairs are short enough to miss the 50-word review threshold.
 
-A hit requires a legacy violation whose literal match equals the reported slice ignoring case and overlaps the labeled span. That is a proxy for a useful warning. An unrelated rule can overlap an unchanged word inside the label. Whole-document advice gets no credit. We inspected the five clear hits from all. They cover a stock ending, exaggerated praise, passive wording, jargon and a stock lead-in. Each appears on changed wording.
+A hit requires a legacy violation whose literal match equals the reported slice ignoring case and overlaps the labeled span. That is a proxy for a useful warning. An unrelated rule can overlap an unchanged word inside the label. Whole-document advice gets no credit. The five clear hits from `all` cover a stock ending, exaggerated praise, passive wording, jargon, and a stock lead-in. Each lands on changed wording.
 
 | Preset | Clear hits / 24 | Misses | Clean drafts flagged / 24 | Lower score / 24 | Mean score change | Ambiguous hits / 6 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

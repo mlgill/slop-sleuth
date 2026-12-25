@@ -26,7 +26,7 @@ cd slop-sleuth
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). For file editing, use a UTF-8 draft of up to 100,000 bytes in a folder you own without shared write access. Use the original file you own, with no hard links or symbolic links in the path. Choose Edit to change the source. **Save** or ⌘S writes to the selected file. The preview follows external saves and keeps any unsaved draft if the file changes.
+Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). For editing, choose a UTF-8 draft up to 100,000 bytes. You must own the file and its folder. Use a folder without shared write access and a path without symbolic links. The file must have only one hard link. Choose Edit to change the source, then **Save** or ⌘S on Mac to write it back. The preview follows external saves and keeps any unsaved draft if the file changes.
 
 ## Marked on Mac
 
@@ -55,13 +55,9 @@ Use Marked 3, Python 3.11 or later and uv. The preview embeds its font and style
 
 **Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The penalty total and rate per 100 words use the selected profile’s penalties before the extra repetition adjustment.
 
-**Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off. At a font size of 62.5 pixels, four extra pixels equal one point. The font cannot check document structure or count repeated passages. Marks follow the rendered text. A phrase split across two source lines can appear underlined when Markdown joins the lines, yet add no font points.
+In the browser preview, **Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off (hidden HTML spans lost multiword penalties in macOS WebKit). At 62.5 pixels, four extra pixels equal one point. If the phrase check fails, the preview shows “unavailable”. The font cannot check document structure or count repeated passages, and marks follow rendered text, so a phrase split across two source lines can appear underlined without adding font points.
 
-Try Leadership on the workshop draft. The engine counts 12 penalty points and scores it 23/100. The font counts 10 points from the patterns it knows. The revision scores 100/100 because no configured rule fired.
-
-The browser uses Canvas to measure font points because hidden HTML spans lost multiword penalties in macOS WebKit. If the phrase check fails, the preview shows “unavailable”.
-
-The CLI’s `all` preset runs 38 rules, so it reports 25 findings and 51 penalty points on the original announcement. Baseline adds a stock-phrase check.
+Try Leadership on the workshop draft. The engine counts 12 penalty points and scores it 23/100, while the font counts 10 points from the patterns it knows. The revision scores 100/100 because no configured rule fired. On the original announcement, the CLI’s `all` preset runs 38 rules (25 findings, 51 penalty points). Baseline adds the stock-phrase check for 26 findings and 53 points.
 
 | Score | Band |
 | --- | --- |
@@ -111,7 +107,7 @@ In a separate HarfBuzz test, the weighted font matched Python’s raw penalties 
 
 ## Limitations
 
-Slop Sleuth currently supports English only. A rule can flag a phrase you meant to use or miss an awkward passage. Use the findings to decide what to edit.
+Slop Sleuth checks English only. The browser preview was tested in WebKit on macOS. Marked requires a Mac. A rule can flag a phrase you meant to use or miss an awkward passage. Use the findings to decide what to edit.
 
 ## Credits
 

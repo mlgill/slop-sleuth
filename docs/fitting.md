@@ -8,6 +8,6 @@ slop-sleuth-fit --output rules.fitted.jsonl --negative-dataset bad.jsonl \
 slop-sleuth -c rules.fitted.jsonl draft.md
 ```
 
-Start from your own rules with `--init JSONL`. For several training files, specify `--output JSONL` and list the positive files last. You can repeat `--negative-dataset`. Each row in those files receives label 0. The separator in the example keeps good.md out of the negative set. To skip contrastive calibration on a large corpus, add `--no-calibration`.
+Start from your own rules with `--init JSONL`. For several training files, pass `--output JSONL` and list positive files last. Repeat `--negative-dataset` as needed. Every row in those files gets label 0. The `--` separator keeps `good.md` out of the negative set. Add `--no-calibration` to skip contrastive calibration on a large corpus.
 
 For a single labeled corpus, use `slop-sleuth-fit data.jsonl rules.fitted.jsonl` with both positive and negative rows (labels 1 and 0).

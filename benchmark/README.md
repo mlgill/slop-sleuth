@@ -38,7 +38,7 @@ The table pools each project's times separately. Subtracting those two medians c
 
 The script drew 136 distinct zero-based row numbers with CPython 3.13.17's `random.Random(7).sample(range(9001), 136)`. Each fresh process warmed up on the first eight and timed the next 128 in that order. Four paired rounds ran serially. Upstream went first in rounds 1 and 4, Slop Sleuth in 2 and 3. Each side has 512 measurements on 128 unique pages.
 
-The script timed one default `analyze_text` call at a time with `perf_counter_ns`, including document construction, scoring and result creation. Imports, file reads, warmup, CLI startup, output and result disposal fall outside the interval. Garbage collection stayed on. We paired by round and row. We report the median of the individual differences and the median of their ratios relative to upstream. Repeats share pages, so the observations are dependent. Core placement, clock speed and background load varied freely on one machine. Small differences may be noise.
+The script timed one default `analyze_text` call at a time with `perf_counter_ns`, including document construction, scoring and result creation. Imports, file reads, warmup, CLI startup, output and result disposal fall outside the interval. Garbage collection stayed on. Pairing by round and row gives the median of individual differences and the median of their ratios relative to upstream. Repeats share pages, so the observations are dependent. Core placement, clock speed and background load varied freely on one machine. Small differences may be noise.
 
 ![Warm rule timings by page length](output/rule_compute_time_curves.png)
 

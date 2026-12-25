@@ -15,13 +15,11 @@ slop-sleuth --viz --watch draft.md
 slop-sleuth --viz --watch --edit draft.md
 ```
 
-If you used the separate slop-sleuth-viz distribution, keep that environment for rollback. Never install the two distributions together. They both own the Marked script. In a fresh environment run `uv pip check`, preview the example and point launchers at this environment’s executables. If the packages already overlap, rebuild in a clean directory. Removing one package in place can remove the other’s command.
-
-Choose a trusted browser via BROWSER if the launcher cannot open. Keep the sandbox enabled. Reloading clears the session key. Close the tab and press Ctrl+C to end the session.
+Set `BROWSER` to a trusted browser if the tab does not open automatically, and keep the browser sandbox enabled. Reloading clears the session key and discards unsaved edits, so copy any work before reloading or closing the tab. Press Ctrl+C in the terminal to stop the server.
 
 ## Appearance
 
-Choose **System**, **Light** or **Dark** in the header. System follows live OS changes and is the initial setting. The reader saves only that choice in `~/.config/slop-sleuth-viz/theme` for future launches on this machine, including from read-only previews. If saving fails the current tab keeps the change. Reload clears access to the draft and discards unsaved edits. Copy your work before reloading or closing the tab. Use a modern browser supporting CSS `light-dark()`.
+Choose **System**, **Light**, or **Dark** in the header (requires CSS `light-dark()` support). System follows OS appearance changes by default. The reader stores only that preference in `~/.config/slop-sleuth-viz/theme`, even from read-only sessions. If saving fails, the current tab still updates.
 
 ## Read the results
 
@@ -44,6 +42,8 @@ The reader checks the exact UTF-8 revision and slices by Unicode code point. Mar
 - Save checks the disk revision again before atomic replacement. Concurrent companion saves take a directory lock. An unrelated editor can still write between the last check and replacement. Finish external edits before saving here. On conflict, copy your unsaved text before choosing Cancel. Reopen the merged draft in your editor.
 
 ## Verify
+
+Install [Pandoc](https://pandoc.org/installing.html) first. The browser preview test requires it.
 
 ```sh
 uv sync --locked --extra viz --group viewer-test

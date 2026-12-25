@@ -35,9 +35,9 @@ description: Check substantial prose and request contextual review.
 
 ## Severity
 
-Configurable per phrase. Semantic review does not change the score. Adapted from Eric Tramel's MIT-licensed substantial prose rule in PR 125; see THIRD_PARTY_NOTICES.md for the source revision and scope of adaptation.
+Configurable per phrase. Semantic review does not change the score. Adapted from Sam Havens’s MIT-licensed substantial prose rule in PR 125. See THIRD_PARTY_NOTICES.md for the source revision and scope of adaptation.
 
-## Default configuration
+## Casual configuration
 
 <div class="sleuth-defaults">
   <div class="sleuth-defaults__item"><span class="sleuth-defaults__label">context_window_chars</span><span class="sleuth-defaults__value">80</span></div>

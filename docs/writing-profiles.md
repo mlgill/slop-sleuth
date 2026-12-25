@@ -10,7 +10,7 @@ Select a profile for the audience and purpose of a draft:
 
 Each profile combines five existing rules with the substantial-prose rule:
 setup/resolution, phrase reuse, verbose phrases, redundant pairs, and clichés.
-The new phrase inventory has no duplicates of the existing cliché inventory.
+The substantial-prose phrase list does not duplicate the cliché list.
 The JSONL assets explicitly specify penalties, thresholds, caps, and review criteria.
 Their `{"prose_only": true}` header excludes backtick code and paired HTML code and pre elements from all
 profile rules, word counts, and fitting. Saved configurations retain this header.

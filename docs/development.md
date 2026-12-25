@@ -1,6 +1,6 @@
 # Development and verification
 
-From a local checkout, run the tools directly via `uv run` (`uv run slop-sleuth README.md`, `uv run slop-sleuth-mcp`, `uv run slop-sleuth-fit --help`, `uv run slop-sleuth-hook --help`). The tracked `.mcp.json` launches `uv run slop-sleuth-mcp` against the local checkout with no machine-specific paths.
+From a local checkout, run the tools directly via `uv run` (`uv run slop-sleuth README.md`, `uv run slop-sleuth-browser`, `uv run slop-sleuth-mcp`, `uv run slop-sleuth-fit --help`, `uv run slop-sleuth-hook --help`). The tracked `.mcp.json` and `.codex/config.toml` launch `uv run slop-sleuth-mcp` against the local checkout with no machine-specific paths.
 
 After installing or upgrading the MCP server, verify `--help` lists `--preset`, reconnect your client, and call both `check_slop` and `check_slop_file` on a short sample to confirm structured output validation.
 

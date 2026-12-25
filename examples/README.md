@@ -12,3 +12,5 @@ them in the [browser preview](../README.md#browser-preview).
 
 Both revised drafts receive 100/100 under the preview scoring profiles.
 That means no configured patterns were detected, not that the writing is perfect.
+
+A third synthetic draft, [ferry.md](ferry.md), is used in the [local reader](../docs/reader.md) and [Marked proof-sheet](../docs/integrations.md#optional-source-proof-sheet) guides.

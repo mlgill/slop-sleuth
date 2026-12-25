@@ -15,8 +15,8 @@ Example Non-Violations:
 
 Severity: Configurable per phrase. Semantic review does not change the score.
 
-Adapted from Eric Tramel's MIT-licensed substantial prose rule in PR 125;
-see THIRD_PARTY_NOTICES.md for the source revision and scope of adaptation.
+Adapted from Sam Havens’s MIT-licensed substantial prose rule in PR 125.
+See THIRD_PARTY_NOTICES.md for the source revision and scope of adaptation.
 """
 
 import re
