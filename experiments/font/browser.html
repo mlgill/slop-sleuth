@@ -63,20 +63,20 @@ a { color:inherit }
 </header>
 <h1></h1>
 <nav aria-label="Review settings">
-  <label>Font marks
+  <label title="Choose which patterns the font underlines.">Font marks
     <select id="font">
       <option value="ss01">Default</option>
       <option value="ss02">Quality</option>
       <option value="ss03" selected>All</option>
     </select>
   </label>
-  <label>Scoring profile
+  <label title="Change penalties without changing which patterns the font marks.">Scoring profile
     <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
   </label>
   <p>Font penalty points count only rules encoded in the font. The score also accounts for context and document structure.</p>
 </nav>
 <main>
-  <section><strong id="points" role="status"></strong><button id="edit">Edit</button></section>
+  <section><strong id="points" role="status" title="Spacing changes measure penalties only for rules encoded in the font."></strong><button id="edit">Edit</button></section>
   <div class="stats" role="status"></div>
   <details><summary></summary><ul></ul></details>
   <article></article>
@@ -165,7 +165,7 @@ function mapFindings() {
   }
 }
 article.onmousemove = event => {
-  const labels = ranges.filter(({range}) => [...range.getClientRects()].some(r =>
+  const labels = ranges.filter(({range}) => event.target.contains(range.startContainer) && [...range.getClientRects()].some(r =>
     r.left <= event.clientX && event.clientX <= r.right && r.top <= event.clientY && event.clientY <= r.bottom
   )).map(hit => hit.label);
   const title = labels.join('\n');
