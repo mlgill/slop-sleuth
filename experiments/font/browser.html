@@ -49,6 +49,9 @@ textarea { background:transparent; color:inherit; width:100%; border:none; resiz
 :focus-visible { outline:2px solid var(--jade); outline-offset:4px }
 footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
 a { color:inherit }
+#tip { position:fixed; z-index:1; pointer-events:none; max-width:min(300px,95vw);
+  padding:6px 10px; border-radius:6px; background:var(--ink); color:var(--paper);
+  font:14px/1.4 system-ui; white-space:pre-line }
 </style>
 <header>
   <span>Slop Sleuth</span>
@@ -63,20 +66,20 @@ a { color:inherit }
 </header>
 <h1></h1>
 <nav aria-label="Review settings">
-  <label title="Choose which patterns the font underlines.">Font marks
+  <label data-tip="Choose which patterns the font underlines.">Font marks
     <select id="font">
       <option value="ss01">Default</option>
       <option value="ss02">Quality</option>
       <option value="ss03" selected>All</option>
     </select>
   </label>
-  <label title="Change penalties without changing which patterns the font marks.">Scoring profile
+  <label data-tip="Change penalties without changing which patterns the font marks.">Scoring profile
     <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
   </label>
   <p>Font penalty points count only rules encoded in the font. The score also accounts for context and document structure.</p>
 </nav>
 <main>
-  <section><strong id="points" role="status" title="Spacing changes measure penalties only for rules encoded in the font."></strong><button id="edit">Edit</button></section>
+  <section><strong id="points" role="status" tabindex="0" data-tip="Spacing changes measure penalties only for rules encoded in the font."></strong><button id="edit">Edit</button></section>
   <div class="stats" role="status"></div>
   <details><summary></summary><ul></ul></details>
   <article></article>
@@ -86,10 +89,37 @@ a { color:inherit }
   Reloading restores the samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
   Synthetic samples · Research collaboration by Michelle Gill · Based on Literata by The Literata Project Authors · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a> · <a href="/credits">Credits</a>
 </footer>
+<div id="tip" role="tooltip" hidden></div>
 <script type="module">
+const tip = document.querySelector('#tip');
+function hideTip() {
+  tip.hidden = true;
+}
+function showTip(text, x, y) {
+  if (!text) return hideTip();
+  if (tip.textContent !== text) tip.textContent = text;
+  tip.hidden = false;
+  tip.style.left = Math.max(6, Math.min(x, innerWidth - tip.offsetWidth - 6)) + 'px';
+  const top = y - tip.offsetHeight - 12;
+  tip.style.top = (top < 6 ? y + 18 : top) + 'px';
+}
+for (const label of document.querySelectorAll('[data-tip]')) {
+  const control = label.querySelector('select') || label;
+  control.setAttribute('aria-description', label.dataset.tip);
+  control.onfocus = () => {
+    const box = label.getBoundingClientRect();
+    showTip(label.dataset.tip, box.left, box.top);
+  };
+  control.onblur = hideTip;
+}
+document.addEventListener('pointerleave', hideTip);
+document.addEventListener('scroll', hideTip, true);
+document.addEventListener('keydown', event => { if (event.key === 'Escape') hideTip(); });
+window.addEventListener('blur', hideTip);
 const font = document.querySelector('#font');
 const scoring = document.querySelector('#scoring');
 function marks() {
+  hideTip();
   document.body.style.setProperty('--marks', '"' + font.value + '" 1');
 }
 font.onchange = marks;
@@ -136,7 +166,7 @@ let findings = [];
 let ranges = [];
 function mapFindings() {
   ranges = [];
-  article.removeAttribute('title');
+  hideTip();
   if (!findings.length || !editor.hidden) return;
   const source = heading + editor.value;
   const lines = editor.value.split('\n');
@@ -165,13 +195,15 @@ function mapFindings() {
     }
   }
 }
-article.onmousemove = event => {
+document.addEventListener('pointermove', event => {
+  const hint = event.target.closest('[data-tip]');
+  if (hint) return showTip(hint.dataset.tip, event.clientX, event.clientY);
+  if (!article.contains(event.target)) return hideTip();
   const labels = ranges.filter(({range}) => event.target.contains(range.startContainer) && [...range.getClientRects()].some(r =>
     r.left <= event.clientX && event.clientX <= r.right && r.top <= event.clientY && event.clientY <= r.bottom
   )).map(hit => hit.label);
-  const title = labels.join('\n');
-  if (article.title !== title) article.title = title;
-};
+  showTip(labels.join('\n'), event.clientX, event.clientY);
+});
 async function preview() {
   const source = editor.value;
   try {
@@ -197,6 +229,7 @@ async function preview() {
   }
 }
 function editing(active) {
+  hideTip();
   editor.hidden = !active;
   article.hidden = active;
   edit.textContent = active ? (location.hash ? 'Save' : 'Done') : 'Edit';
@@ -252,6 +285,7 @@ function show(report) {
 // Let a single request finish, discarding results superseded by edits.
 let busy = false;
 async function update() {
+  hideTip();
   const points = document.querySelector('#points');
   const textNow = heading + editor.value, profile = scoring.value;
   const ready = await loaded;
