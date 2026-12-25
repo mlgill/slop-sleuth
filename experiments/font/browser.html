@@ -148,9 +148,10 @@ function mapFindings() {
     const node = walker.currentNode;
     const block = node.parentElement.closest('[data-pos]');
     const pos = block?.dataset.pos.match(/^(\d+):\d+-(\d+):(\d+)$/);
-    if (!pos || !node.data.trim()) continue;
-    const from = offsets[pos[1]-1];
-    const to = offsets[pos[2]-1] + Number(pos[3]) - 1;
+    if (!node.data.trim()) continue;
+    // Some Pandoc versions omit block positions. Require a unique source match then.
+    const from = pos ? offsets[pos[1]-1] : heading.length;
+    const to = pos ? offsets[pos[2]-1] + Number(pos[3]) - 1 : source.length;
     const raw = source.slice(from, to);
     const index = raw.indexOf(node.data);
     if (index < 0 || index !== raw.lastIndexOf(node.data)) continue;
@@ -179,7 +180,7 @@ async function preview() {
     const template = document.createElement('template');
     template.innerHTML = await response.text();
     // Pandoc can pass raw HTML blocks through. Allow only inert formatting.
-    const tags = 'p h1 h2 h3 h4 h5 h6 ul ol li blockquote table thead tbody tfoot tr th td caption strong em del code pre hr br sub sup'.split(' ');
+    const tags = 'div p h1 h2 h3 h4 h5 h6 ul ol li blockquote table thead tbody tfoot tr th td caption strong em del code pre hr br sub sup'.split(' ');
     for (const node of template.content.querySelectorAll('*')) {
       if (node.localName === 'img') node.replaceWith(node.alt || '');
       else if (!tags.includes(node.localName)) node.replaceWith(...node.childNodes);

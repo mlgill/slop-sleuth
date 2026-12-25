@@ -37,6 +37,7 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                     "The night the library stayed open"
                 )
                 expect(editor).to_be_hidden()
+                page.evaluate("document.fonts.ready")
                 phrase = article.locator("p").first
                 point = phrase.evaluate("""p => {
                     const r = new Range(), i = p.firstChild.data.indexOf('order');
