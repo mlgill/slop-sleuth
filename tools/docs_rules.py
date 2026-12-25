@@ -484,16 +484,11 @@ def render_rule_page(doc: RuleDoc) -> str:
 def _render_index_card(doc: RuleDoc) -> str:
     """Render one rule as a compact card on the landing page."""
     summary = doc.parsed.summary or doc.parsed.objective or ""
-    return "\n".join(
-        [
-            '<div class="sleuth-rule-card">',
-            f'  <a class="sleuth-rule-card__link" href="./{doc.slug}/">',
-            f'    <div class="sleuth-rule-card__head">'
-            f'<span class="sleuth-rule-card__title">{doc.title}</span></div>',
-            f'    <p class="sleuth-rule-card__summary">{summary}</p>',
-            "  </a>",
-            "</div>",
-        ]
+    return (
+        '<div class="sleuth-rule-card" markdown="span">\n\n'
+        f'[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">'
+        f'{doc.title}</span></span><span class="sleuth-rule-card__summary">'
+        f"{summary}</span>](./{doc.slug}.md)\n\n</div>"
     )
 
 
@@ -536,7 +531,7 @@ def render_index_page(docs: list[RuleDoc]) -> str:
         body.append("")
         body.append(_LEVEL_BLURB[level])
         body.append("")
-        body.append('<div class="sleuth-rule-grid">')
+        body.append('<div class="sleuth-rule-grid" markdown="1">')
         for doc in level_docs:
             body.append(_render_index_card(doc))
         body.append("</div>")

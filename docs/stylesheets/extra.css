@@ -436,16 +436,16 @@
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
-.md-typeset .sleuth-rule-card__link,
-.md-typeset .sleuth-rule-card__link:visited,
-.md-typeset .sleuth-rule-card__link:hover,
-.md-typeset .sleuth-rule-card__link *,
-.md-typeset .sleuth-rule-card__link:hover * {
+.md-typeset .sleuth-rule-card > a,
+.md-typeset .sleuth-rule-card > a:visited,
+.md-typeset .sleuth-rule-card > a:hover,
+.md-typeset .sleuth-rule-card > a *,
+.md-typeset .sleuth-rule-card > a:hover * {
   text-decoration: none !important;
   border-bottom: 0 !important;
 }
 
-.md-typeset .sleuth-rule-card__link {
+.md-typeset .sleuth-rule-card > a {
   display: block;
   padding: 0.85rem 1rem;
   color: inherit;
@@ -466,6 +466,7 @@
 }
 
 .sleuth-rule-card__summary {
+  display: block;
   margin: 0;
   font-size: 0.84rem;
   line-height: 1.4;

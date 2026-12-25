@@ -14,30 +14,26 @@ The library lists **39 rules** across four scopes — **24** in the default `ai_
 
 Single-token checks. These are the cheapest rules and fire on individual AI-associated words.
 
-<div class="sleuth-rule-grid">
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./slop-word/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Slop Word</span></div>
-    <p class="sleuth-rule-card__summary">Detect overused AI-associated slop words.</p>
-  </a>
+<div class="sleuth-rule-grid" markdown="1">
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Slop Word</span></span><span class="sleuth-rule-card__summary">Detect overused AI-associated slop words.</span>](./slop-word.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./qualifier-word/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Qualifier Word</span></div>
-    <p class="sleuth-rule-card__summary">Detect weakening qualifier words and phrases.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Qualifier Word</span></span><span class="sleuth-rule-card__summary">Detect weakening qualifier words and phrases.</span>](./qualifier-word.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./pretentious-word/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Pretentious Word</span></div>
-    <p class="sleuth-rule-card__summary">Detect pretentious vocabulary with concrete plain-English replacements.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Pretentious Word</span></span><span class="sleuth-rule-card__summary">Detect pretentious vocabulary with concrete plain-English replacements.</span>](./pretentious-word.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./ecstatic-adjective/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Ecstatic Adjective</span></div>
-    <p class="sleuth-rule-card__summary">Detect vague high-praise adjectives.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Ecstatic Adjective</span></span><span class="sleuth-rule-card__summary">Detect vague high-praise adjectives.</span>](./ecstatic-adjective.md)
+
 </div>
 </div>
 
@@ -45,102 +41,86 @@ Single-token checks. These are the cheapest rules and fire on individual AI-asso
 
 One sentence at a time. Catches canned phrases, disclosures, tone markers, and templated pivots.
 
-<div class="sleuth-rule-grid">
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./slop-phrase/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Slop Phrase</span></div>
-    <p class="sleuth-rule-card__summary">Detect stock slop phrases and transition templates.</p>
-  </a>
+<div class="sleuth-rule-grid" markdown="1">
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Slop Phrase</span></span><span class="sleuth-rule-card__summary">Detect stock slop phrases and transition templates.</span>](./slop-phrase.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./tone-marker/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Tone Marker</span></div>
-    <p class="sleuth-rule-card__summary">Detect AI-style tone markers and opener tells.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Tone Marker</span></span><span class="sleuth-rule-card__summary">Detect AI-style tone markers and opener tells.</span>](./tone-marker.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./weasel-phrase/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Weasel Phrase</span></div>
-    <p class="sleuth-rule-card__summary">Detect unattributed weasel phrases.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Weasel Phrase</span></span><span class="sleuth-rule-card__summary">Detect unattributed weasel phrases.</span>](./weasel-phrase.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./ai-disclosure/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">AI Disclosure</span></div>
-    <p class="sleuth-rule-card__summary">Detect direct AI self-disclosure statements.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">AI Disclosure</span></span><span class="sleuth-rule-card__summary">Detect direct AI self-disclosure statements.</span>](./ai-disclosure.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./placeholder/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Placeholder</span></div>
-    <p class="sleuth-rule-card__summary">Detect unfinished placeholder markers.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Placeholder</span></span><span class="sleuth-rule-card__summary">Detect unfinished placeholder markers.</span>](./placeholder.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./contrast-pair/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Contrast Pair</span></div>
-    <p class="sleuth-rule-card__summary">Detect repeated contrast constructions that stage a binary opposition.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Contrast Pair</span></span><span class="sleuth-rule-card__summary">Detect repeated contrast constructions that stage a binary opposition.</span>](./contrast-pair.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./intrasentence-keyword-bold/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Intrasentence Keyword Bold</span></div>
-    <p class="sleuth-rule-card__summary">Detect short, mid-sentence keyword bold spans (LLM emphasis tic).</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Intrasentence Keyword Bold</span></span><span class="sleuth-rule-card__summary">Detect short, mid-sentence keyword bold spans (LLM emphasis tic).</span>](./intrasentence-keyword-bold.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./setup-resolution/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Setup Resolution</span></div>
-    <p class="sleuth-rule-card__summary">Detect setup-resolution rhetorical flips.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Setup Resolution</span></span><span class="sleuth-rule-card__summary">Detect setup-resolution rhetorical flips.</span>](./setup-resolution.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./pithy-fragment/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Pithy Fragment</span></div>
-    <p class="sleuth-rule-card__summary">Detect short evaluative pivot fragments.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Pithy Fragment</span></span><span class="sleuth-rule-card__summary">Detect short evaluative pivot fragments.</span>](./pithy-fragment.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./verbose-phrase/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Verbose Phrase</span></div>
-    <p class="sleuth-rule-card__summary">Detect wordy phrases with shorter equivalents.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Verbose Phrase</span></span><span class="sleuth-rule-card__summary">Detect wordy phrases with shorter equivalents.</span>](./verbose-phrase.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./throat-clearing/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Throat Clearing</span></div>
-    <p class="sleuth-rule-card__summary">Detect throat-clearing phrases that delay the actual point.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Throat Clearing</span></span><span class="sleuth-rule-card__summary">Detect throat-clearing phrases that delay the actual point.</span>](./throat-clearing.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./over-explanation/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Over Explanation</span></div>
-    <p class="sleuth-rule-card__summary">Detect over-explanation phrases that announce the obvious.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Over Explanation</span></span><span class="sleuth-rule-card__summary">Detect over-explanation phrases that announce the obvious.</span>](./over-explanation.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./redundant-pair/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Redundant Pair</span></div>
-    <p class="sleuth-rule-card__summary">Detect redundant word pairs where one word implies the other.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Redundant Pair</span></span><span class="sleuth-rule-card__summary">Detect redundant word pairs where one word implies the other.</span>](./redundant-pair.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./cliche-phrase/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Cliche Phrase</span></div>
-    <p class="sleuth-rule-card__summary">Detect worn metaphorical clichés.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Cliche Phrase</span></span><span class="sleuth-rule-card__summary">Detect worn metaphorical clichés.</span>](./cliche-phrase.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./foreign-phrase/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Foreign Phrase</span></div>
-    <p class="sleuth-rule-card__summary">Detect foreign and Latin phrases with plain-English equivalents.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Foreign Phrase</span></span><span class="sleuth-rule-card__summary">Detect foreign and Latin phrases with plain-English equivalents.</span>](./foreign-phrase.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./passive-voice/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Passive Voice</span></div>
-    <p class="sleuth-rule-card__summary">Detect passive voice constructions with a two-tier confidence model.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Passive Voice</span></span><span class="sleuth-rule-card__summary">Detect passive voice constructions with a two-tier confidence model.</span>](./passive-voice.md)
+
 </div>
 </div>
 
@@ -148,42 +128,36 @@ One sentence at a time. Catches canned phrases, disclosures, tone markers, and t
 
 Adjacent-line structure. Catches bullet runs, blockquotes, horizontal rules, and listicle layouts.
 
-<div class="sleuth-rule-grid">
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./structural-pattern/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Structural Pattern</span></div>
-    <p class="sleuth-rule-card__summary">Detect listicle-like structural patterns in paragraphs.</p>
-  </a>
+<div class="sleuth-rule-grid" markdown="1">
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Structural Pattern</span></span><span class="sleuth-rule-card__summary">Detect listicle-like structural patterns in paragraphs.</span>](./structural-pattern.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./bullet-density/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Bullet Density</span></div>
-    <p class="sleuth-rule-card__summary">Detect bullet-heavy document formatting.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Bullet Density</span></span><span class="sleuth-rule-card__summary">Detect bullet-heavy document formatting.</span>](./bullet-density.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./blockquote-density/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Blockquote Density</span></div>
-    <p class="sleuth-rule-card__summary">Detect excessive thesis-style blockquote usage.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Blockquote Density</span></span><span class="sleuth-rule-card__summary">Detect excessive thesis-style blockquote usage.</span>](./blockquote-density.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./bold-term-bullet-run/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Bold Term Bullet Run</span></div>
-    <p class="sleuth-rule-card__summary">Detect runs of bullets that start with bold terms.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Bold Term Bullet Run</span></span><span class="sleuth-rule-card__summary">Detect runs of bullets that start with bold terms.</span>](./bold-term-bullet-run.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./horizontal-rule-overuse/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Horizontal Rule Overuse</span></div>
-    <p class="sleuth-rule-card__summary">Detect overuse of horizontal rule separators.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Horizontal Rule Overuse</span></span><span class="sleuth-rule-card__summary">Detect overuse of horizontal rule separators.</span>](./horizontal-rule-overuse.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./narrative-heading/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Narrative Heading</span></div>
-    <p class="sleuth-rule-card__summary">Detect narrative-poetic Markdown headings.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Narrative Heading</span></span><span class="sleuth-rule-card__summary">Detect narrative-poetic Markdown headings.</span>](./narrative-heading.md)
+
 </div>
 </div>
 
@@ -191,83 +165,70 @@ Adjacent-line structure. Catches bullet runs, blockquotes, horizontal rules, and
 
 Whole-document signals. Catches rhythm, density, and repetition across the full text.
 
-<div class="sleuth-rule-grid">
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./rhythm/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Rhythm</span></div>
-    <p class="sleuth-rule-card__summary">Detect monotonous sentence-length rhythm.</p>
-  </a>
+<div class="sleuth-rule-grid" markdown="1">
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Rhythm</span></span><span class="sleuth-rule-card__summary">Detect monotonous sentence-length rhythm.</span>](./rhythm.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./em-dash-density/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Em Dash Density</span></div>
-    <p class="sleuth-rule-card__summary">Detect overuse of em dashes across a passage.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Em Dash Density</span></span><span class="sleuth-rule-card__summary">Detect overuse of em dashes across a passage.</span>](./em-dash-density.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./colon-density/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Colon Density</span></div>
-    <p class="sleuth-rule-card__summary">Detect elaboration-colon overuse in prose passages.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Colon Density</span></span><span class="sleuth-rule-card__summary">Detect elaboration-colon overuse in prose passages.</span>](./colon-density.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./phrase-reuse/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Phrase Reuse</span></div>
-    <p class="sleuth-rule-card__summary">Detect repeated long n-gram phrase reuse.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Phrase Reuse</span></span><span class="sleuth-rule-card__summary">Detect repeated long n-gram phrase reuse.</span>](./phrase-reuse.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./copula-chain/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Copula Chain</span></div>
-    <p class="sleuth-rule-card__summary">Detect high copula-sentence density - an encyclopedic AI chain pattern.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Copula Chain</span></span><span class="sleuth-rule-card__summary">Detect high copula-sentence density - an encyclopedic AI chain pattern.</span>](./copula-chain.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./extreme-sentence/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Extreme Sentence</span></div>
-    <p class="sleuth-rule-card__summary">Detect extremely long run-on sentences.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Extreme Sentence</span></span><span class="sleuth-rule-card__summary">Detect extremely long run-on sentences.</span>](./extreme-sentence.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./closing-aphorism/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Closing Aphorism</span></div>
-    <p class="sleuth-rule-card__summary">Detect moralizing or generalizing closing sentences.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Closing Aphorism</span></span><span class="sleuth-rule-card__summary">Detect moralizing or generalizing closing sentences.</span>](./closing-aphorism.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./paragraph-balance/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Paragraph Balance</span></div>
-    <p class="sleuth-rule-card__summary">Detect suspiciously uniform paragraph lengths.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Paragraph Balance</span></span><span class="sleuth-rule-card__summary">Detect suspiciously uniform paragraph lengths.</span>](./paragraph-balance.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./paragraph-cv/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Paragraph CV</span></div>
-    <p class="sleuth-rule-card__summary">Detect suspiciously uniform paragraph lengths.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Paragraph CV</span></span><span class="sleuth-rule-card__summary">Detect suspiciously uniform paragraph lengths.</span>](./paragraph-cv.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./long-sentence/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Long Sentence</span></div>
-    <p class="sleuth-rule-card__summary">Detect moderately long sentences with a per-document cap.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Long Sentence</span></span><span class="sleuth-rule-card__summary">Detect moderately long sentences with a per-document cap.</span>](./long-sentence.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./exclamation-density/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Exclamation Density</span></div>
-    <p class="sleuth-rule-card__summary">Detect excessive exclamation marks across a passage.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Exclamation Density</span></span><span class="sleuth-rule-card__summary">Detect excessive exclamation marks across a passage.</span>](./exclamation-density.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./emoji-in-prose/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Emoji In Prose</span></div>
-    <p class="sleuth-rule-card__summary">Detect emoji embedded in prose.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Emoji In Prose</span></span><span class="sleuth-rule-card__summary">Detect emoji embedded in prose.</span>](./emoji-in-prose.md)
+
 </div>
-<div class="sleuth-rule-card">
-  <a class="sleuth-rule-card__link" href="./substantial-prose-style/">
-    <div class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Substantial Prose Style</span></div>
-    <p class="sleuth-rule-card__summary">Check substantial prose and request contextual review.</p>
-  </a>
+<div class="sleuth-rule-card" markdown="span">
+
+[<span class="sleuth-rule-card__head"><span class="sleuth-rule-card__title">Substantial Prose Style</span></span><span class="sleuth-rule-card__summary">Check substantial prose and request contextual review.</span>](./substantial-prose-style.md)
+
 </div>
 </div>
