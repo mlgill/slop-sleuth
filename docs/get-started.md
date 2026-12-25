@@ -2,7 +2,7 @@
 
 Choose the browser to edit Markdown directly or Marked on Mac to follow saves from your editor.
 
-Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/). Both previews share one checkout.
+Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/).
 
 ```sh
 git clone https://github.com/mlgill/slop-sleuth.git
@@ -18,11 +18,11 @@ For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the c
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass a UTF-8 Markdown file up to 100,000 bytes or omit the filename to try the examples. Choose Edit to change the source, then Save or ⌘S on Mac. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
+Pass a UTF-8 Markdown file up to 100,000 bytes or omit the filename to try the examples. Choose Edit to change the source, then Save. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
 ## Marked on Mac
 
-Marked 3 uses the same checkout. Slop Sleuth embeds the font and styles, so you can skip Font Book, custom CSS and Pandoc.
+Slop Sleuth embeds the font and styles, so you can skip Font Book, custom CSS and Pandoc.
 
 Run `pwd` in the folder where you ran `uv sync --locked --no-dev`. Replace `/Users/you/slop-sleuth` in both examples below with the path it prints.
 
