@@ -47,7 +47,7 @@ def agreement(folder):
     fig.text(
         0.04,
         0.79,
-        "9,001 newspaper pages   ·   Exact spans for the same patterns   ·   Percentages use each mode’s Python findings",
+        "9,001 pages   ·   Matched + missed = 100% of Python findings. Extra marks use the same denominator.",
         fontsize=12,
     )
     for ax, name in zip(axes, ("Default", "Quality", "All"), strict=True):
@@ -93,7 +93,12 @@ def agreement(folder):
                 fontsize=10,
             )
         ax.set(xlim=(0, 2), ylim=(2, 0))
-        ax.set_title(f"{name} · {reference:,} Python findings", fontsize=13, weight="bold", pad=10)
+        ax.set_title(
+            f"{name} · {reference:,} Python findings",
+            fontsize=13,
+            weight="bold",
+            pad=10,
+        )
         ax.set_xticks([0.5, 1.5], ["Python yes", "Python no"])
         ax.set_yticks([0.5, 1.5], ["Font yes", "Font no"])
         ax.tick_params(
@@ -102,7 +107,7 @@ def agreement(folder):
     fig.text(
         0.04,
         0.08,
-        "Adjacent marked characters form one span. All can join marks that the other settings count separately.\n—   Spans found by neither method were not counted.",
+        "Adjacent marked characters form one span. All can join marks that the other settings count separately.\n—   The number of spans found by neither method is undefined.",
         fontsize=11,
     )
     fig.savefig(folder / "detection-agreement.png", dpi=190, facecolor="white")

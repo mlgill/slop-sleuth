@@ -117,9 +117,9 @@ The test compares font marks with findings from Slop Sleuth’s Python engine fo
 
 ![Median milliseconds per page](benchmark/font/results/processing-time.png)
 
-Python was faster for Default. The font was faster for Quality. For All, the times were close. Python took 11.68 ms per page, font shaping took 11.41 ms and shaping plus locating the marks took 12.48 ms.
+Python was faster for Default. The font was faster for Quality. For All, the median times were close at 11.68 ms per page for Python, 11.41 ms for font shaping and 12.48 ms for shaping plus locating the marks.
 
-Each bar shows the median for 128 pages timed four times on an Apple M4. Python ran the corresponding rules, scored the text and filtered findings to the font’s spellings. The font processed each page in one pass. These timings exclude drawing the page. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
+Each bar shows the median for 128 pages timed four times on an Apple M4. Python ran the corresponding rules, scored the text and filtered findings to the font’s spellings. The test used SlopSleuthSelect in one pass per page. The browser uses a weighted font one line at a time. These timings exclude drawing the page. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
 
 [Python benchmarks and editing tests](benchmark/README.md) cover the engine and optional sidebar.
 
