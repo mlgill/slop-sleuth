@@ -4,7 +4,7 @@ The [newspaper replay](../README.md) checks compatibility. Here we ask how often
 
 ## Scope and comparison
 
-We compared Eric W. Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) on December 24, 2026 with Slop Sleuth at [the revision before the package rename](https://github.com/mlgill/slop-sleuth-history-2026-12-24/tree/fa0d18e15f5ecc8f4a66a978c4b8d9ee52aa63d1). Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
+We compared Eric W. Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) on December 24, 2026 with Slop Sleuth at revision `fa0d18e1`. Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
 
 | Area | Shared baseline | Additions under evaluation |
 | --- | --- | --- |
@@ -65,6 +65,4 @@ In a separate headless Chromium run, opening a preview took a median 79.266 ms a
 
 ## Reproduce
 
-Run `sh benchmark/edits/replay.sh` from a current checkout. It prints a temporary directory, downloads the [pinned shard](../README.md#inputs-and-limits), verifies its digest and installs the locked analyzers and Chromium for the browser measurement. It leaves JSON files for each project with per-pair scores, weighted densities, clean flags and target hits in fixture order. The viewer and browser files contain timings. The [recorded summary](results.json) covers every preset. Inspect the [individual all results](pairs.json) for the 30 paired scores, clean alerts and exact hit ranges. The measured source predates a label correction for user-supplied weights. No measurement loads weights. The boundary rows give requested and observed words, skipped and pending review flags, paragraph points, rate and score.
-
-We used an Apple M2 Max with 96 GiB RAM, macOS 27.2.1 arm64, uv 0.14.0, CPython 3.13.17, MCP 1.26.0, orjson 3.13.0, Playwright 1.63.0 and Chromium 153.0.8010.12. Extraction used Python 3.10.15, PyArrow 17.0.0 and NumPy 1.26.4. The hash seed was zero for the analyzer processes. Expect runtime variation.
+Run `sh benchmark/edits/replay.sh` from a clean checkout to repeat the Slop Sleuth measurements. It downloads the [pinned shard](../README.md#inputs-and-limits), installs Chromium for the sidebar reader and writes results to the printed temporary directory. Compare the [recorded summary](results.json) and [individual results](pairs.json). The historical upstream comparison uses the revision listed above.

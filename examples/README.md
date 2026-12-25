@@ -10,5 +10,5 @@ them in the [browser preview](../README.md#browser-preview).
   [revision](collaboration/after.md). An intentionally exaggerated example
   useful for seeing many findings at once.
 
-Both revised drafts receive 100/100 under the experimental scoring profiles.
+Both revised drafts receive 100/100 under the preview scoring profiles.
 That means no configured patterns were detected, not that the writing is perfect.

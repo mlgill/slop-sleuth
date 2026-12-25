@@ -67,7 +67,7 @@ Issue prefix: `fit: `
 
 Do install flows and docs match actual behavior?
 
-- Install paths: `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth`, `uv tool install git+https://github.com/mlgill/slop-sleuth@v0.1.0`, `uv run slop-sleuth`
+- Install paths: `uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth`, `uv tool install git+https://github.com/mlgill/slop-sleuth.git`, `uv run slop-sleuth`
 - MCP setup snippets for Claude and Codex
 - Custom config examples
 - Whether documented commands, flags, and tool names match reality

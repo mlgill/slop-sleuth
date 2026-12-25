@@ -1,6 +1,6 @@
 # Live controls in Marked
 
-Follow [Marked on Mac](../../README.md#marked-on-mac) to set up the live preview. To try it on a disposable draft, run this command from the repository root.
+Follow [Marked on Mac](../README.md#marked-on-mac) to set up the live preview. To try it on a disposable draft, run this command from the repository root.
 
 ```sh
 cp -n examples/library-workshop/before.md "$HOME/Workshop.md"
