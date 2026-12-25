@@ -8,9 +8,9 @@ curl -q -fsSL --max-filesize 112513250 \
     -o "$scratch/paper.parquet"
 uv run --python 3.10.15 benchmark/extract.py "$scratch/paper.parquet" "$scratch/rows.json"
 uv sync --locked
-uv run --no-sync python benchmark/measure.py "$scratch/rows.json" scores > "$scratch/sleuth.csv"
-cmp benchmark/results/sleuth.csv "$scratch/sleuth.csv"
+uv run --no-sync python benchmark/python/measure.py "$scratch/rows.json" scores > "$scratch/sleuth.csv"
+cmp benchmark/python/results/sleuth.csv "$scratch/sleuth.csv"
 for round in 1 2 3 4; do
-    uv run --no-sync python benchmark/measure.py "$scratch/rows.json" time > "$scratch/sleuth-$round.csv"
+    uv run --no-sync python benchmark/python/measure.py "$scratch/rows.json" time > "$scratch/sleuth-$round.csv"
 done
-uv run --no-sync python benchmark/rule_times.py "$scratch/rows.json" > "$scratch/rules.csv"
+uv run --no-sync python benchmark/python/rule_times.py "$scratch/rows.json" > "$scratch/rules.csv"

@@ -89,21 +89,21 @@ claude mcp add slop-sleuth -- slop-sleuth-mcp
 
 Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](docs/agents.md), [CLI usage](docs/get-started.md), [annotations](docs/annotations.md) and the [optional sidebar reader](docs/reader.md).
 
-## How closely the font matches Python
+## Font vs. Python
 
-![Share of Python findings marked across each full rule set](benchmark/font/results/font-comparison.png)
+### Detection agreement
 
-The sample covers [9,001 newspaper pages](benchmark/README.md#inputs-and-limits) from one collection of uncorrected OCR (1898–1918). Default reproduced 19.0% of the distinct spans Python flagged with 24 rules, Quality 49.5% with 15 and All 39.9% with 39. Quality adds the stock-phrase rule (`substantial_prose_style`) to the 14 rules in `writing_quality`. The engine also evaluates context and document-wide patterns.
+![Confusion matrices for Default, Quality and All](benchmark/font/results/detection-agreement.png)
 
-![Exact matches, missed findings and extra font marks](benchmark/font/results/font-compiled-coverage.png)
+The test compares font marks with findings from the original Python engine for the same rules and spellings on [9,001 newspaper pages](benchmark/python/README.md#inputs-and-limits). A match requires the same page and exact character range. Extra marks are disagreements with Python. The test counted only spans found by at least one method, so true negatives are unknown.
 
-Restricting the comparison to spellings encoded in each setting changes the denominator. For All, the font matched 40,536 of 40,989 Python findings on the left. On the right, those same matches account for 40,536 of 41,026 font marks. The 490 extra marks are disagreements with Python.
+### Processing time
 
-![Median processing time per page in milliseconds](benchmark/font/results/font-parity-timing.png)
+![Median milliseconds per page](benchmark/font/results/processing-time.png)
 
-Each bar shows the median for four rounds on the same 128 pages on an Apple M4. Python ran the corresponding 5, 10 or 15 rule families, including scoring and filtering to the spellings in the font. HarfBuzz shaped each page as one text run using `SlopSleuthSelect.ttf`. The chart measures processing, excluding browser layout and painting. With mark extraction, the median time was lower than Python’s for Quality, similar for All and higher for Default.
+HarfBuzz turns characters into positioned glyphs and applies the font’s OpenType rules. Shaping selects the underlined glyphs. Extraction locates the marked passages. Neither step draws the page on screen.
 
-In a separate HarfBuzz test, the weighted font matched Python’s raw penalties for encoded patterns on 182 of 200 sampled pages in each profile. The same 18 pages differed each time, with 42 points of absolute error per profile. Those patterns accounted for 20.5% to 22.2% of total Python penalty points. See [measurements, font credits and reproduction](benchmark/font/BENCHMARKS.md) and the [editing benchmark](benchmark/edits/README.md).
+Each bar shows the median over four rounds of 128 pages on an Apple M4. Python ran the matching 5, 10 or 15 rule families, scored the text and filtered findings to the spellings in the font. The font test used the selectable marking face. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
 
 ## Limitations
 
@@ -111,7 +111,7 @@ Slop Sleuth checks English only. The browser preview was tested in WebKit on mac
 
 ## Credits
 
-Slop Sleuth builds on [Eric W. Tramel’s slop-guard](https://github.com/eric-tramel/slop-guard) and its contributors. It retains the rule engine, command line, Python API, MCP server and [MIT license](LICENSE). [Third-party notices](THIRD_PARTY_NOTICES.md) trace the semantic review work to Sam Havens and the report-only hook to Eric Tramel. Tramel also designed the newspaper and per-rule benchmarks. Slop Sleuth adds audience profiles and a revision-aware annotation format.
+Slop Sleuth builds on [Eric Tramel’s slop-guard](https://github.com/eric-tramel/slop-guard) and its contributors. It retains the rule engine, command line, Python API, MCP server and [MIT license](LICENSE). [Third-party notices](THIRD_PARTY_NOTICES.md) trace the semantic review work to Sam Havens and the report-only hook to Eric Tramel. Tramel also designed the newspaper and per-rule benchmarks. Slop Sleuth adds audience profiles and a revision-aware annotation format.
 
 [Slop Sans by Context.dev](https://github.com/context-dot-dev/slopsans/blob/5773ac559bea48bc2d12abc88c2ef1474c092f9d/DESIGN.md) inspired the idea of keeping passage signals separate from underlined phrases.
 

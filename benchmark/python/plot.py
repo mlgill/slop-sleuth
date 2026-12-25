@@ -76,7 +76,7 @@ def save_scores(fig, stem: str) -> None:
     fig.savefig(OUTPUT / f"{stem}.png", dpi=160, transparent=True)
     white = OUTPUT / f"{stem}.white.png"
     fig.savefig(white, dpi=160, facecolor="white")
-    shutil.copyfile(white, ROOT.parent / "landing/assets/images" / white.name)
+    shutil.copyfile(white, ROOT.parent.parent / "landing/assets/images" / white.name)
     plt.close(fig)
 
 

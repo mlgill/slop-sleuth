@@ -1,10 +1,10 @@
 # What changed for an editor?
 
-The [newspaper replay](../README.md) checks compatibility. This benchmark asks how often an edit gets a useful warning, where it lands, how sensitive the score is to length and what a preview costs. No experiment measures authorship.
+The [newspaper replay](../python/README.md) checks compatibility. This benchmark asks how often an edit gets a useful warning, where it lands, how sensitive the score is to length and what a preview costs. No experiment measures authorship.
 
 ## Scope and comparison
 
-The benchmark compared Eric W. Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) with [Slop Sleuth](https://github.com/mlgill/slop-sleuth/tree/9b27bdf7723f672487dc5d9bdd6f4330011f4cf3) (recorded as `fa0d18e1`). Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
+The benchmark compared Eric Tramel’s [revision](https://github.com/eric-tramel/slop-guard/tree/7ef2113c52f1b4765287f90ac0741b2051d66fcb) with [Slop Sleuth](https://github.com/mlgill/slop-sleuth/tree/9b27bdf7723f672487dc5d9bdd6f4330011f4cf3) (recorded as `fa0d18e1`). Only the defaults have directly comparable settings. The other rows describe features in the measured Slop Sleuth revision.
 
 | Area | Shared baseline | Additions under evaluation |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Every drop in the clear set coincided with increased weighted density. The other
 
 ## A positive control on public text
 
-The script drew 64 pages without replacement using CPython’s `random.Random(27).sample(range(9001), 64)` on the [same CC0 newspaper shard](../README.md#inputs-and-limits). This reuses Pierre-Carl Langlais’s data and Tramel’s choice of corpus. The benchmark compared each original to a copy prefixed with “In order to check the date, we read the paper again.” and a blank line.
+The script drew 64 pages without replacement using CPython’s `random.Random(27).sample(range(9001), 64)` on the [same CC0 newspaper shard](../python/README.md#inputs-and-limits). This reuses Pierre-Carl Langlais’s data and Tramel’s choice of corpus. The benchmark compared each original to a copy prefixed with “In order to check the date, we read the paper again.” and a blank line.
 
 Both defaults returned identical baseline digests over scores, density and ordered rule, offset and penalty tuples. Neither includes the verbose phrase rule. All five additional presets located the inserted phrase at [0, 11) on every page. Casual scored 62 copies lower. Each other additional preset scored all 64 lower. The added words also change the denominator. This is one repeated known trigger in different contexts. The original newspaper pages have no editorial labels.
 
@@ -65,4 +65,4 @@ In a separate headless Chromium run, opening a preview took a median 79.266 ms a
 
 ## Reproduce
 
-Run `sh benchmark/edits/replay.sh` from a clean checkout to repeat the Slop Sleuth measurements. It downloads the [pinned shard](../README.md#inputs-and-limits), installs Chromium for the sidebar reader and writes results to the printed temporary directory. Compare the [recorded summary](results.json) and [individual results](pairs.json). The historical upstream comparison uses the revision listed above.
+Run `sh benchmark/edits/replay.sh` from a clean checkout to repeat the Slop Sleuth measurements. It downloads the [pinned shard](../python/README.md#inputs-and-limits), installs Chromium for the sidebar reader and writes results to the printed temporary directory. Compare the [recorded summary](results.json) and [individual results](pairs.json). The historical upstream comparison uses the revision listed above.

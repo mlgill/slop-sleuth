@@ -2,7 +2,7 @@
 
 The preview loads `SlopSleuthWeighted.ttf`. It adds four positioning features (ss04–ss07) to the marking features (ss01–ss03) in `SlopSleuthSelect.ttf`. Only the offscreen Canvas uses scoring features. The weighted face draws a thicker red bar beneath each marked glyph using COLR and CPAL. A monochrome outline carries the same bar for renderers without color layers. Each point adds 64 font units, or four pixels at 62.5 px. The original two-rule `SleuthDefault.ttf` serves as a historical control.
 
-All three derive from [Literata](../../benchmark/assets/fonts/Literata-Variable.ttf) at weight 400 and optical size 12. Copyright 2017 The Literata Project Authors, [SIL Open Font License 1.1](../../src/slop_sleuth_reader/font/OFL.txt). See [credits](../../THIRD_PARTY_NOTICES.md) for Eric W. Tramel’s upstream work. The scripts pin fontTools and HarfBuzz bindings separately from the main package.
+All three derive from [Literata](../../benchmark/assets/fonts/Literata-Variable.ttf) at weight 400 and optical size 12. Copyright 2017 The Literata Project Authors, [SIL Open Font License 1.1](../../src/slop_sleuth_reader/font/OFL.txt). See [credits](../../THIRD_PARTY_NOTICES.md) for Eric Tramel’s upstream work. The scripts pin fontTools and HarfBuzz bindings separately from the main package.
 
 Run from the repository root. The fonts are included. To rebuild them, run these commands in order.
 
@@ -16,7 +16,7 @@ The marking comparison shapes each page as a single HarfBuzz run with `SlopSleut
 
 [Recorded results](results/) include warm timings on Apple M4, macOS 27.3.1 and HarfBuzz 12.3.2. Each of four rounds used eight warmup pages per mode followed by the same 128 timed pages. The order of modes reversed each round. The chart shows the median of 512 measurements per bar. To redraw the figures run `uv run benchmark/font/plot_font_benchmark.py benchmark/font/results`.
 
-To repeat the measurements, use the [pinned public-domain shard](../../benchmark/README.md#inputs-and-limits). The extractor checks its hash and the 9,001 rows. The weighted sample uses seed 20261225.
+To repeat the measurements, use the [pinned public-domain shard](../../benchmark/python/README.md#inputs-and-limits). The extractor checks its hash and the 9,001 rows. The weighted sample uses seed 20261225.
 
 ```sh
 export PYTHONHASHSEED=0

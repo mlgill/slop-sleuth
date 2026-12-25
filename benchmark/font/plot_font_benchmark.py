@@ -14,7 +14,6 @@ import matplotlib
 
 matplotlib.use("Agg")
 from matplotlib import pyplot as plt
-from matplotlib.ticker import PercentFormatter
 
 INK = "#192f42"
 TEAL = "#08786e"
@@ -37,78 +36,68 @@ plt.rcParams.update(
 )
 
 
-def agreement(folder, full=False):
+def agreement(folder):
+    """Compare distinct page and character spans for encoded spellings."""
     counts = json.loads((folder / "font-comparison.json").read_text())["counts"]
-    names = ["Default", "Quality", "All"]
-    fig, axes = plt.subplots(1, 2, figsize=(12, 4.9), sharey=True)
-    fig.subplots_adjust(left=0.14, right=0.97, top=0.71, bottom=0.17, wspace=0.17)
-    if full:
-        axes[1].remove()
-        axes[0].set_position([0.14, 0.17, 0.81, 0.54])
-    title = (
-        "Coverage across all Python rules"
-        if full
-        else "How closely do the font and Python agree?"
+    fig, axes = plt.subplots(1, 3, figsize=(12, 4.7))
+    fig.subplots_adjust(left=0.10, right=0.98, top=0.63, bottom=0.22, wspace=0.47)
+    fig.text(
+        0.04, 0.89, "Font vs. Python: detection agreement", fontsize=20, weight="bold"
     )
-    fig.text(0.04, 0.90, title, fontsize=21, weight="bold")
-    scope = (
-        "All rules in the corresponding Python profile"
-        if full
-        else "Only patterns encoded in each setting"
-    )
-    fig.text(0.04, 0.81, "9,001 newspaper pages   ·   " + scope, fontsize=13)
-    for ax, denominator, heading, gap, color in (
-        (
-            axes[0],
-            "engine" if full else "compiled_reference",
-            "Python findings marked by the font",
-            "missed",
-            "#57748d",
-        ),
-        (axes[1], "marks", "Font marks matching Python findings", "extra", ORANGE),
-    ):
-        if full and denominator == "marks":
-            continue
-        for y, name in enumerate(names):
-            c = counts[name]
-            matched = c["matched" if full else "compiled_matched"]
-            total = c[denominator]
-            pct = 100 * matched / total
-            ax.barh(y, pct, height=0.29, color=TEAL)
-            ax.barh(y, 100 - pct, left=pct, height=0.29, color=color)
-            ax.text(0, y - 0.25, f"{matched:,} matched", color=TEAL, fontsize=11, va="bottom")
-            ax.text(
-                49,
-                y - 0.25,
-                f"{total - matched:,} {gap}",
-                fontsize=11,
-                color=color,
-                va="bottom",
-            )
-            ax.text(
-                100,
-                y - 0.25,
-                f"{pct:.2f}%",
-                fontsize=12,
-                ha="right",
-                va="bottom",
-                weight="bold",
-            )
-        ax.set_title(heading, loc="left", fontsize=14, weight="bold", pad=8)
-        ax.set_xlim(0, 100)
-        ax.set_ylim(2.45, -0.75)
-        ax.set_yticks(range(3), labels=names, weight="bold")
-        ax.set_xticks([0, 25, 50, 75, 100])
-        ax.xaxis.set_major_formatter(PercentFormatter(100))
-        ax.tick_params(axis="both", length=0, pad=7)
     fig.text(
         0.04,
-        0.035,
-        "A match requires the same page and exact character range. Adjacent marked glyphs count as one span.",
+        0.79,
+        "9,001 newspaper pages   ·   Exact spans for the same patterns   ·   Python across, font down",
+        fontsize=12,
+    )
+    for ax, name in zip(axes, ("Default", "Quality", "All"), strict=True):
+        c = counts[name]
+        matched = c["compiled_matched"]
+        cells = [
+            (matched, "Matched", TEAL),
+            (c["marks"] - matched, "Extra", ORANGE),
+            (c["compiled_reference"] - matched, "Missed", "#476583"),
+            (None, "Neither", PALE),
+        ]
+        for i, (value, label, color) in enumerate(cells):
+            x, y = i % 2, i // 2
+            ax.add_patch(
+                plt.Rectangle((x, y), 1, 1, facecolor=color, edgecolor="white", lw=2)
+            )
+            ink = "white" if value is not None else INK
+            ax.text(
+                x + 0.5,
+                y + 0.41,
+                f"{value:,}" if value is not None else "N/A",
+                ha="center",
+                va="center",
+                color=ink,
+                fontsize=17,
+                weight="bold",
+            )
+            ax.text(
+                x + 0.5,
+                y + 0.72,
+                label,
+                ha="center",
+                va="center",
+                color=ink,
+                fontsize=11,
+            )
+        ax.set(xlim=(0, 2), ylim=(2, 0))
+        ax.set_title(name, weight="bold", pad=10)
+        ax.set_xticks([0.5, 1.5], ["Python yes", "Python no"])
+        ax.set_yticks([0.5, 1.5], ["Font yes", "Font no"])
+        ax.tick_params(
+            length=0, labelsize=10, top=True, labeltop=True, labelbottom=False
+        )
+    fig.text(
+        0.04,
+        0.08,
+        "N/A = the test counted spans found by either method. It did not count spans missed by both.",
         fontsize=11,
     )
-    filename = "font-comparison" if full else "font-compiled-coverage"
-    fig.savefig(folder / (filename + ".png"), dpi=190, facecolor="white")
+    fig.savefig(folder / "detection-agreement.png", dpi=190, facecolor="white")
     plt.close(fig)
 
 
@@ -130,7 +119,7 @@ def parity_timing(folder):
     fig.text(
         0.055,
         0.94,
-        "Processing time per page",
+        "Font vs. Python: processing time per page",
         fontsize=20,
         weight="bold",
     )
@@ -151,9 +140,7 @@ def parity_timing(folder):
     ax.set_yticks([0, 1.65, 3.3], labels=profiles)
     ax.set_ylim(4, -0.7)
     ax.set_xlim(0, xmax * 1.28)
-    ax.set_xlabel(
-        "Median milliseconds per page"
-    )
+    ax.set_xlabel("Median milliseconds per page")
     ax.tick_params(axis="both", length=0)
     ax.legend(
         handles=[
@@ -182,12 +169,11 @@ def parity_timing(folder):
         "Python checks context and scores the text. Shaping selects marked glyphs.\nExtraction locates the marked spans. The timings exclude screen rendering.",
         fontsize=10,
     )
-    fig.savefig(folder / "font-parity-timing.png", dpi=190, facecolor="white")
+    fig.savefig(folder / "processing-time.png", dpi=190, facecolor="white")
     plt.close(fig)
 
 
 if __name__ == "__main__":
     folder = Path(sys.argv[1])
     agreement(folder)
-    agreement(folder, full=True)
     parity_timing(folder)
