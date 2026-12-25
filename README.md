@@ -30,7 +30,7 @@ For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the c
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass a UTF-8 Markdown file or omit the filename to try the examples. Choose Edit to change the source, then Save. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
+Pass a UTF-8 Markdown file or omit the filename to try the examples. The live browser was tested end to end with a 1 MB draft. Choose Edit to change the source, then Save. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
 ## Marked on Mac
 
@@ -118,6 +118,8 @@ For Default, font shaping plus mark extraction took about 3.7 times as long as P
 Each bar shows the median for 128 pages timed four times on an Apple M4. Python ran the corresponding rules, scored the text and filtered findings to the font’s spellings. The test used SlopSleuthSelect in one pass per page. The browser uses a weighted font one line at a time. These timings exclude drawing the page. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
 
 [Python benchmarks and editing tests](benchmark/README.md) cover the engine and optional sidebar.
+
+In a separate test with a generated 1 MB draft, narrowing Python’s search for repeated phrases cut scoring time from about 116 seconds to 3 seconds. Reusing font measurements for unchanged lines cut the time to type eight characters from about 41 seconds to 0.5 seconds.
 
 ## Limitations
 
