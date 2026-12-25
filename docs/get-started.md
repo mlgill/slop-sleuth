@@ -30,17 +30,17 @@ Run `pwd` in the folder where you ran `uv sync --locked --no-dev`. Replace `/Use
 2. Add a rule named **Slop Sleuth**. Select **Pre** (preprocessor) and check **Enabled**. Remove the default filename condition if present and keep only **Manually enabled**.
 3. Click **+ Action** and choose **Run Command**. Keep the quotes around the Python path.
 
-   ```sh
-   "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
-   ```
+    ```sh
+    "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
+    ```
 
-   `uv sync --locked --no-dev` creates the local `.venv` folder and installs Slop Sleuth there. Run Command uses `.venv/bin/python` from that folder to run the installed Marked module. The folder stays out of Git.
+    `uv sync --locked --no-dev` creates the local `.venv` folder and installs Slop Sleuth there. Run Command uses `.venv/bin/python` from that folder to run the installed Marked module. The folder stays out of Git.
 
 4. Click **+ Action** again and choose **Insert JavaScript File**. Select `src/slop_sleuth_reader/font/marked.js` from the repository.
 
-   ```text
-   /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
-   ```
+    ```text
+    /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
+    ```
 
 5. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
 
