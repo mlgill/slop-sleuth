@@ -8,7 +8,7 @@
 [![Hosts](https://img.shields.io/badge/hosts-Claude%20Code%20%7C%20Codex-6E56CF)](#python-only)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](./LICENSE)
 
-Slop Sleuth checks prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
+Slop Sleuth checks your writing locally. See flagged phrases and your score update as you edit in a browser or save a draft in [Marked](https://markedapp.com/) on Mac. Scores are not a definitive indicator of whether text was written by a human or AI.
 
 ## Browser preview
 
@@ -36,39 +36,34 @@ Pass a UTF-8 Markdown file up to 100,000 bytes or omit the filename to try the e
 
 ![Marked preview showing the penalty for “unlock”](docs/assets/example-02-marked-before.png)
 
-Marked uses the font for the red underlines and Python for the score. This preview uses Marked’s [Apex renderer](https://github.com/ApexMarkdown/apex) and built-in GitHub style in WebKit.
+Marked 3 uses the same checkout and font as the browser. The font marks phrases in red and Python calculates the overall score.
 
-Marked 3 uses the same checkout. Slop Sleuth embeds the font and styles, so you can skip Font Book, custom CSS and Pandoc.
+Run `pwd` in your Slop Sleuth checkout. Replace `/Users/you/slop-sleuth` in both examples below with the path it prints.
 
-Run `pwd` in the folder where you ran `uv sync --locked --no-dev`. Replace `/Users/you/slop-sleuth` in both examples below with the path it prints.
+| Conductor setup |
+| --- |
+| 1. Choose Marked → Settings → Processor → Custom Rules to open [Conductor](https://markedapp.com/help/Custom_Processor).<br>2. Add Slop Sleuth, select Pre and check Enabled. Remove any filename condition. Keep only Manually enabled.<br>3. Click + Action and choose Run Command. Add Insert JavaScript File the same way, in that order. Use the values below. |
+| ![Slop Sleuth with Pre and Enabled selected, Manually enabled as the only condition, Run Command first and Insert JavaScript File second](docs/assets/marked-conductor.png)<br>*Anonymized screenshot with fields widened to show both example paths.* |
 
-1. In Marked, choose **Marked → Settings → Processor → Custom Rules** to open [Conductor](https://markedapp.com/help/Custom_Processor).
-2. Add a rule named **Slop Sleuth**. Select **Pre** (preprocessor) and check **Enabled**. Remove the default filename condition if present and keep only **Manually enabled**.
-3. Click **+ Action** and choose **Run Command**. Keep the quotes around the Python path.
+**Run Command** runs the installed Marked module. The setup command `uv sync --locked --no-dev` creates `.venv` locally and installs Slop Sleuth there. Keep the quotes around the path.
 
-   ```sh
-   "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
-   ```
+```sh
+"/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
+```
 
-   `uv sync --locked --no-dev` creates the local `.venv` folder and installs Slop Sleuth there. Run Command uses `.venv/bin/python` from that folder to run the installed Marked module. The folder stays out of Git.
+**Insert JavaScript File** uses [marked.js](src/slop_sleuth_reader/font/marked.js) from the repository.
 
-4. Click **+ Action** again and choose **Insert JavaScript File**. Select [src/slop_sleuth_reader/font/marked.js](src/slop_sleuth_reader/font/marked.js) from the repository.
+```text
+/Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
+```
 
-   ```text
-   /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
-   ```
-
-5. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
-
-![Slop Sleuth in Conductor with Pre and Enabled selected, Manually enabled as the only condition, and Run Command above Insert JavaScript File](docs/assets/marked-conductor.png)
-
-*This screenshot was anonymized and the fields widened to show both example paths in full.*
+Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
 
 [Try the workshop draft](docs/marked.md).
 
 ## Marks and scores
 
-**Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
+**Font marks** control the red underlines. **Default** marks words from the [original rule engine](#credits), including “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
 
 **Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other preview profiles keep 39 rules, apply the settings of the corresponding six-rule CLI preset and exclude code. **Casual** gives lighter penalties to wordy personal writing. For work email, **Professional** doubles the penalty from one point to two for each of the six profile rules, including wordy phrases, clichés and redundant pairs. Both flag a repeated four-to-eight-word phrase on its third occurrence. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
 
@@ -122,9 +117,9 @@ The test compares font marks with findings from Slop Sleuth’s Python engine fo
 
 ![Median milliseconds per page](benchmark/font/results/processing-time.png)
 
-HarfBuzz turns characters into positioned glyphs and applies the font’s OpenType rules. Shaping selects the underlined glyphs. Extraction locates the marked passages. Neither step draws the page on screen.
+Python was faster for Default. The font was faster for Quality. For All, the times were close. Python took 11.68 ms per page, font shaping took 11.41 ms and shaping plus locating the marks took 12.48 ms.
 
-Each bar shows the median over four rounds of 128 pages on an Apple M4. Python ran the matching 5, 10 or 15 rule families, scored the text and filtered findings to the spellings in the font. The test shaped each page in one pass with the selectable marking font. The browser uses a weighted font and measures one line at a time. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
+Each bar shows the median for 128 pages timed four times on an Apple M4. Python ran the corresponding rules, scored the text and filtered findings to the font’s spellings. The font processed each page in one pass. These timings exclude drawing the page. See the [methods and measured data](benchmark/font/BENCHMARKS.md).
 
 [Python benchmarks and editing tests](benchmark/README.md) cover the engine and optional sidebar.
 

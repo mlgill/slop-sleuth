@@ -40,24 +40,25 @@ def agreement(folder):
     """Compare distinct page and character spans for encoded spellings."""
     counts = json.loads((folder / "font-comparison.json").read_text())["counts"]
     fig, axes = plt.subplots(1, 3, figsize=(12, 4.7))
-    fig.subplots_adjust(left=0.10, right=0.98, top=0.63, bottom=0.22, wspace=0.47)
+    fig.subplots_adjust(left=0.10, right=0.98, top=0.63, bottom=0.22, wspace=0.40)
     fig.text(
         0.04, 0.89, "Font vs. Python: detection agreement", fontsize=20, weight="bold"
     )
     fig.text(
         0.04,
         0.79,
-        "9,001 newspaper pages   ·   Exact spans for the same patterns   ·   Python across, font down",
+        "9,001 newspaper pages   ·   Exact spans for the same patterns   ·   Percentages use each mode’s Python findings",
         fontsize=12,
     )
     for ax, name in zip(axes, ("Default", "Quality", "All"), strict=True):
         c = counts[name]
         matched = c["compiled_matched"]
+        reference = c["compiled_reference"]
         cells = [
             (matched, "Matched", TEAL),
             (c["marks"] - matched, "Extra", ORANGE),
-            (c["compiled_reference"] - matched, "Missed", "#476583"),
-            (None, "Neither", PALE),
+            (reference - matched, "Missed", "#476583"),
+            (None, "", PALE),
         ]
         for i, (value, label, color) in enumerate(cells):
             x, y = i % 2, i // 2
@@ -74,8 +75,8 @@ def agreement(folder):
             ink = "white" if value else INK
             ax.text(
                 x + 0.5,
-                y + 0.41,
-                f"{value:,}" if value is not None else "N/A",
+                y + (0.34 if value is not None else 0.5),
+                f"{value:,}" if value is not None else "—",
                 ha="center",
                 va="center",
                 color=ink,
@@ -85,14 +86,14 @@ def agreement(folder):
             ax.text(
                 x + 0.5,
                 y + 0.72,
-                label,
+                f"{label} {value / reference:.2%}" if value is not None else "",
                 ha="center",
                 va="center",
                 color=ink,
-                fontsize=11,
+                fontsize=10,
             )
         ax.set(xlim=(0, 2), ylim=(2, 0))
-        ax.set_title(name, weight="bold", pad=10)
+        ax.set_title(f"{name} · {reference:,} Python findings", fontsize=13, weight="bold", pad=10)
         ax.set_xticks([0.5, 1.5], ["Python yes", "Python no"])
         ax.set_yticks([0.5, 1.5], ["Font yes", "Font no"])
         ax.tick_params(
@@ -101,7 +102,7 @@ def agreement(folder):
     fig.text(
         0.04,
         0.08,
-        "Adjacent marked characters form one span. All can join marks that the other settings count separately.\nN/A = no set of negative spans was defined.",
+        "Adjacent marked characters form one span. All can join marks that the other settings count separately.\n—   Spans found by neither method were not counted.",
         fontsize=11,
     )
     fig.savefig(folder / "detection-agreement.png", dpi=190, facecolor="white")
