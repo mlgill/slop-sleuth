@@ -1,7 +1,7 @@
 # Worked examples
 
 Both pairs are synthetic examples, with a minimally corrected revision. Try
-them in the experimental [font and scoring browser demo](../README.md#optional-review-font).
+them in the [browser preview](../README.md#browser-preview).
 
 - **Library workshop:** [original](library-workshop/before.md) and
   [revision](library-workshop/after.md). The original produces different marks

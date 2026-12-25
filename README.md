@@ -11,14 +11,18 @@
 Slop Sleuth checks prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
 
 - Check a file in Terminal or connect an agent over MCP.
-- Open a Markdown file in the [browser preview](#optional-review-font) to see underlines, compare scoring profiles and edit the source.
+- Open a Markdown file in the [browser preview](#browser-preview) to see underlines, compare scoring profiles and edit the source.
 - On a Mac, [see marks and scores in one Marked preview](#marked-on-mac) and keep writing in your editor.
 
 [See the same draft before and after editing](#visualization).
 
 ## Quick start
 
-Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). Install from Git. Slop Sleuth has no PyPI release.
+Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). For the [browser preview](#browser-preview) or [Marked](#marked-on-mac), use a Git clone of this version. Each preview runs from the source directory.
+
+### Command line
+
+Install the CLI from Git.
 
 If you already have an earlier installation, follow the [migration guide](docs/get-started.md#migrate-an-existing-installation) to avoid command conflicts. For a fresh installation, run the following commands.
 
@@ -31,23 +35,16 @@ slop-sleuth -t 60 docs/*.md
 
 You can also run a single command without installing persistently via `uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth README.md`.
 
-## Local annotations and preview
+## Browser preview
+
+Install [Pandoc](https://pandoc.org/installing.html). From a Git clone of this version, run the following command and open the local URL it prints.
 
 ```sh
-slop-sleuth --annotations --preset professional-email draft.md
+uv run experiments/font/browser.py draft.md
 ```
+The browser renders the Markdown and follows external saves. Choose **Edit** to change the source. **Save** or **⌘S** writes to the selected file. If another editor saves while you have unsaved changes, Slop Sleuth keeps your draft and offers to load the saved version.
 
-[Annotation JSON](docs/annotations.md) omits the draft, its path and excerpts. The revision hash covers the original bytes, including line endings. Keep reports private. The standard `slop-sleuth -j` report can include source text and paths.
-
-For a separate sidebar with clickable findings, install the [optional local reader](docs/reader.md) in a fresh environment.
-
-```sh
-uv venv --python 3.13 .reader
-uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://github.com/mlgill/slop-sleuth@v0.1.0'
-.reader/bin/slop-sleuth --viz --watch draft.md
-```
-
-The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves. See [Marked on Mac](#marked-on-mac).
+Omit the filename to try the [library workshop](examples/library-workshop/before.md) and [research collaboration](examples/collaboration/before.md) samples. Choose the edited version of either sample from the menu. No font installation is needed.
 
 ## Marked on Mac
 
@@ -64,17 +61,6 @@ Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/). The live previe
 3. Paste the first line into **Run Command**. Use **Insert JavaScript File** to select the file on the second line. The script remembers your selections across saves.
 4. Open your Markdown file in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview. [Try the workshop example](experiments/font/MARKED.md).
 
-### Optional paired windows
-
-For jumps between a separate score window and the text, install Pandoc and use the CLI from [Quick start](#quick-start). The second command builds an optional app with Apple’s Command Line Tools.
-
-```sh
-slop-sleuth-pair --watch "My draft.md"
-slop-sleuth-pair --install-app
-```
-
-Drop one Markdown or text file on **Slop Sleuth Marked** in your home Applications folder, or double-click the app to choose a file. [Setup and cleanup](docs/integrations.md) cover the private copies and the separate preprocessor.
-
 ## Visualization
 
 We used **All** font marks and **Baseline** scoring on two versions of a synthetic research announcement. The [original](examples/collaboration/before.md) has six paragraphs. The [revision](examples/collaboration/after.md) keeps most of the wording, replaces flagged phrases and varies the rhythm with one shorter sentence and one extra paragraph break.
@@ -89,7 +75,7 @@ We used **All** font marks and **Baseline** scoring on two versions of a synthet
 
 A score of 100 means only that none of the configured patterns matched. It says nothing about writing quality or authorship.
 
-To reproduce the comparison, run the [browser preview](#optional-review-font) without a filename and select the research collaboration samples. Baseline adds a stock-phrase check to the CLI’s `all` preset. On this draft the extra check accounts for one finding and two points.
+To reproduce the comparison, run the [browser preview](#browser-preview) without a filename and select the research collaboration samples. Baseline adds a stock-phrase check to the CLI’s `all` preset. On this draft the extra check accounts for one finding and two points.
 
 ### Before editing
 
@@ -109,13 +95,7 @@ The [live preview](#marked-on-mac) shows the same engine score. This capture use
 
 ![Single Marked preview with All and Baseline selected and the penalty for “unlock” visible](docs/assets/example-02-marked-before.png)
 
-## Optional review font
-
-With Pandoc installed, run `uv run experiments/font/browser.py draft.md` from a checkout and open the URL it prints. The browser renders the Markdown and follows external saves. Choose **Edit** to change the source. **Save** or **⌘S** writes to the selected file. If another editor saves while you have unsaved changes, Slop Sleuth keeps your draft and offers to load the saved version.
-
-Omit the filename to try the [library workshop](examples/library-workshop/before.md) and [research collaboration](examples/collaboration/before.md) samples. Choose the edited version of either sample from the menu. No font installation is needed.
-
-For live controls in Marked, see [Marked on Mac](#marked-on-mac).
+## Marks and scores
 
 **Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. Findings counts every result. On a desktop, it lists unmarked passages, uncertain matches and document-wide patterns. Tab to the Findings summary to see the full list.
 
@@ -156,6 +136,35 @@ On 128 sampled pages, median times in milliseconds on an Apple M4 were:
 Only Quality was faster with extraction. Engine timings include parsing, context checks and scoring. Shaping omits explanations and browser layout.
 
 On a separate 200-page sample, the font matched the engine’s raw penalties for compiled spellings on 182 pages per profile (91%). That comparison excludes other spellings and document-wide rules. See the [measurements, font credits and reproduction steps](experiments/font/BENCHMARKS.md).
+
+## Optional annotations and sidebar reader
+
+```sh
+slop-sleuth --annotations --preset professional-email draft.md
+```
+
+[Annotation JSON](docs/annotations.md) omits the draft, its path and excerpts. The revision hash covers the original bytes, including line endings. Keep reports private. The standard `slop-sleuth -j` report can include source text and paths.
+
+For a separate sidebar with clickable findings, install the [optional local reader](docs/reader.md) in a fresh environment.
+
+```sh
+uv venv --python 3.13 .reader
+uv pip install --python .reader/bin/python 'slop-sleuth[viz] @ git+https://github.com/mlgill/slop-sleuth@v0.1.0'
+.reader/bin/slop-sleuth --viz --watch draft.md
+```
+
+The reader groups related findings by paragraph and shows the source beside them. Watch mode follows external changes. Add `--edit` for explicit saves.
+
+## Optional paired windows
+
+For jumps between a separate score window and the text, install Pandoc and use the CLI from [Quick start](#quick-start). The second command builds an optional app with Apple’s Command Line Tools.
+
+```sh
+slop-sleuth-pair --watch "My draft.md"
+slop-sleuth-pair --install-app
+```
+
+Drop one Markdown or text file on **Slop Sleuth Marked** in your home Applications folder, or double-click the app to choose a file. [Setup and cleanup](docs/integrations.md) cover the private copies and the separate preprocessor.
 
 ## Add to your agent
 
