@@ -111,7 +111,15 @@ Use `check_slop` for text or `check_slop_file` for a file. See [agent setup](doc
 
 ![Confusion matrices for Default, Quality and All](benchmark/font/results/detection-agreement.png)
 
-The test compares font marks with findings from Slop Sleuth’s Python engine for the same rules and spellings on [9,001 newspaper pages](benchmark/python/README.md#inputs-and-limits). A match requires the same page and exact character range. Extra marks are disagreements with Python. The test counted only spans found by at least one method, so the true-negative count is undefined.
+The test compares font marks with Python findings for the same rules and spellings on [9,001 newspaper pages](benchmark/python/README.md#inputs-and-limits). A match requires the same page and exact character range. True negatives are undefined in this span-level comparison.
+
+| Font marks | Precision | Recall | F1 |
+| --- | ---: | ---: | ---: |
+| Default | 93.93% | 94.90% | 94.41% |
+| Quality | 100.00% | 99.87% | 99.94% |
+| All | 98.81% | 98.89% | 98.85% |
+
+Precision is the share of font marks that matched Python findings. Recall is the share of Python findings the font matched. F1 is their harmonic mean. These metrics measure agreement with the Python engine, not human judgments of writing quality. [CoNLL-2003](https://aclanthology.org/W03-0419/) used exact matches to evaluate named entities.
 
 ### Processing time
 
