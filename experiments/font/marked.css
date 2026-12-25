@@ -1,0 +1,44 @@
+body:has(#sleuth-review) {
+  background: white;
+  color: #20242a;
+  color-scheme: only light;
+}
+body:has(#sleuth-review input[value="Default"]:checked) { --sleuth-set: "ss01" 1 }
+body:has(#sleuth-review input[value="Quality"]:checked) { --sleuth-set: "ss02" 1 }
+body:has(#sleuth-review input[value="All"]:checked) { --sleuth-set: "ss03" 1 }
+
+body:has(#sleuth-review) :is(#wrapper, p, li, blockquote, th, td, h1, h2, h3, h4, h5, h6):not(#sleuth-review *) {
+  font-family: "Slop Sleuth - Select", Georgia, serif;
+  font-feature-settings: var(--sleuth-set);
+}
+
+#sleuth-review, #sleuth-review * {
+  font: 14px/1.55 system-ui;
+  font-feature-settings: normal;
+  color: #20242a;
+}
+#sleuth-review {
+  background: white;
+  padding: 12px 0;
+  margin-bottom: 1.5em;
+  border-block: 1px solid #b9c0c8;
+  overflow-wrap: anywhere;
+}
+#sleuth-review > div:not([data-score]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 6px;
+}
+#sleuth-review b { font-weight: 600; min-width: 6em }
+#sleuth-review label, #sleuth-review summary { cursor: pointer }
+#sleuth-review input { margin: 0 5px 0 0; accent-color: #116657 }
+#sleuth-review strong { color: #116657; font: 650 26px system-ui; margin-right: 12px }
+#sleuth-review summary { color: #505862; margin: 6px 0 }
+#sleuth-review ul { margin: 4px 0 12px; padding-left: 20px }
+#sleuth-review [data-score] { display: none }
+#sleuth-review:has(input[value="Baseline"]:checked) [data-score="Baseline"],
+#sleuth-review:has(input[value="Casual"]:checked) [data-score="Casual"],
+#sleuth-review:has(input[value="Professional"]:checked) [data-score="Professional"],
+#sleuth-review:has(input[value="Leadership"]:checked) [data-score="Leadership"] { display: block }
