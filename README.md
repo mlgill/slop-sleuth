@@ -107,7 +107,7 @@ For a single Marked preview with live controls, see [Marked setup](experiments/f
 
 **Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The displayed penalty total and rate per 100 words use unweighted points.
 
-**Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off. At a font size of 62.5 pixels, four extra pixels equal one point. The font cannot check document structure or count repeated passages.
+**Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off. At a font size of 62.5 pixels, four extra pixels equal one point. The font cannot check document structure or count repeated passages. Marks follow the rendered text. A phrase split across two source lines can appear underlined when Markdown joins the lines, yet add no font points.
 
 The [rule engine](#credits) comes from Eric W. Tramel’s slop-guard. Context’s Slop Sans inspired the separation of inline marks and passage feedback. Slop Sleuth compiles its pattern lists and profile penalties into [Literata](experiments/font/BENCHMARKS.md).
 
