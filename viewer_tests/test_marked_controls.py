@@ -1,4 +1,4 @@
-"""Regression checks for the experimental Marked preprocessor entry point."""
+"""Regression checks for the live Marked preprocessor entry point."""
 
 import re
 import subprocess
@@ -82,3 +82,13 @@ def test_marked_keeps_code_links_and_repeated_matches_intact():
     assert result.endswith(protected)
     assert b">robust</span> bridge" in result
     assert b"<li>Vague word (-2) " in result
+
+
+def test_marked_keeps_both_rules_in_findings_when_one_phrase_has_two_penalties():
+    workshop = (ROOT / "examples/library-workshop/before.md").read_bytes()
+    page = preview(b"A game-changing development.\n\n" + workshop)
+    assert b">game-changing</span>" not in page
+    casual = page.split(b'<ul data-show="Casual">', 1)[1].split(b"</ul>", 1)[0]
+    assert sorted(
+        re.findall(rb"<li>[^<]+?\((-\d+)\) [^<]*game-changing</li>", casual)
+    ) == [b"-1", b"-2"]

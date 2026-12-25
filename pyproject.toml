@@ -12,8 +12,8 @@ dependencies = [
   "mcp==1.26.0",
   "typing-extensions==4.15.0; python_version < '3.12'",
 ]
-license = "MIT"
-license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+license = "MIT AND OFL-1.1"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "src/slop_sleuth_reader/font/OFL.txt"]
 authors = [
   { name = "Michelle Gill" },
   { name = "Eric Tramel" },
@@ -21,7 +21,6 @@ authors = [
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",

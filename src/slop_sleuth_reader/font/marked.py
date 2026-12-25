@@ -32,7 +32,7 @@ def radios(name: str, choices: list[str], selected: str) -> str:
 
     Args:
         name: Group identifier.
-        choices: Fixed labels from the experiment.
+        choices: Available settings.
         selected: Initial choice for a new preview.
 
     Returns:
@@ -76,6 +76,7 @@ def grouped(report: AnalysisPayload, source: str) -> dict:
 def hover_spans(reports, source, offset):
     """Only wrap literal prose. Keep uncertain Markdown and overlaps in Findings."""
     spans = {}
+    ambiguous = set()
     protected = list(code_spans(AnalysisDocument.from_text(source)))
     # Raw blocks can span blank lines. A link title can follow its reference.
     protected.extend(
@@ -124,12 +125,14 @@ def hover_spans(reports, source, offset):
                 continue
             rule = hit["rule"]
             label = LABELS.get(rule, rule.replace("_", " ").capitalize())
-            _, tips = spans.setdefault((a, b), (marks[0], {}))
+            group, tips = spans.setdefault((a, b), (marks[0], {}))
+            if group != marks[0] or name in tips:
+                ambiguous.add((a, b))
             tips[name] = f"{label} ({hit['penalty']})"
     safe = {}
     last = offset
     for (a, b), data in sorted(spans.items()):
-        if a >= last:
+        if a >= last and (a, b) not in ambiguous:
             safe[a, b] = data
             last = b
     return safe
