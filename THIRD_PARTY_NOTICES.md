@@ -23,4 +23,4 @@ from [Slop Sans by Context](https://github.com/context-dot-dev/slopsans).
 
 ## Repository artwork and fonts
 
-The inherited landing and benchmark trees contain Literata and Rubik Wet Paint under the [SIL Open Font License](FONT-LICENSE.txt). Neither ships in the Python packages. The documentation icon comes from the upstream MIT repository.
+The inherited landing and benchmark trees contain Literata and Rubik Wet Paint under the [SIL Open Font License](FONT-LICENSE.txt). The Python package includes a modified Literata face, Slop Sleuth Weighted, with its [OFL notice](src/slop_sleuth_reader/font/OFL.txt). The documentation icon comes from the upstream MIT repository.

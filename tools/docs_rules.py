@@ -46,7 +46,7 @@ _KNOWN_SECTIONS: frozenset[str] = frozenset(
     }
 )
 _GH_ICON_SVG = (
-    '<svg class="sg-source-chip__icon" viewBox="0 0 24 24" width="14" '
+    '<svg class="sleuth-source-chip__icon" viewBox="0 0 24 24" width="14" '
     'height="14" aria-hidden="true" focusable="false">'
     '<path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 '
     "9.39 7.86 10.91.58.11.79-.25.79-.56v-2.02c-3.2.7-3.87-1.54-3.87-1.54-"
@@ -314,16 +314,16 @@ def _render_header(doc: RuleDoc, summary: str, source_url: str) -> str:
     level_label = _LEVEL_LABEL[level].upper()
     title = html.escape(doc.title)
     lines = [
-        f'<header class="sg-rule-page__header sg-rule-page__header--{level}">',
-        f'  <div class="sg-rule-page__eyebrow">{level_label}</div>',
-        '  <div class="sg-rule-page__titlebar">',
-        f'    <h1 class="sg-rule-page__title">{title}</h1>',
-        f'    <a class="sg-source-chip" href="{html.escape(source_url)}">'
+        f'<header class="sleuth-rule-page__header sleuth-rule-page__header--{level}">',
+        f'  <div class="sleuth-rule-page__eyebrow">{level_label}</div>',
+        '  <div class="sleuth-rule-page__titlebar">',
+        f'    <h1 class="sleuth-rule-page__title">{title}</h1>',
+        f'    <a class="sleuth-source-chip" href="{html.escape(source_url)}">'
         f"{_GH_ICON_SVG}<span>source</span></a>",
         "  </div>",
     ]
     if summary:
-        lines.append(f'  <p class="sg-rule-page__lede" markdown>{summary}</p>')
+        lines.append(f'  <p class="sleuth-rule-page__lede" markdown>{summary}</p>')
     lines.append("</header>")
     return "\n".join(lines)
 
@@ -335,10 +335,10 @@ def _render_meta_row(doc: RuleDoc) -> str:
         ("Rule name", doc.rule_type.name),
         ("Count key", doc.rule_type.count_key),
     ]
-    parts = ['<dl class="sg-rule-meta">']
+    parts = ['<dl class="sleuth-rule-meta">']
     for label, value in items:
         parts.append(
-            '  <div class="sg-rule-meta__item">'
+            '  <div class="sleuth-rule-meta__item">'
             f"<dt>{html.escape(label)}</dt>"
             f"<dd><code>{html.escape(value)}</code></dd>"
             "</div>"
@@ -358,10 +358,10 @@ def _render_behavior_table(doc: RuleDoc) -> str:
         return "_No behavior examples documented._"
     return "\n".join(
         [
-            '<table class="sg-behavior">',
+            '<table class="sleuth-behavior">',
             "  <thead>",
             "    <tr>"
-            '<th class="sg-behavior__th-result">Result</th>'
+            '<th class="sleuth-behavior__th-result">Result</th>'
             "<th>Input text</th>"
             "<th>Why</th>"
             "</tr>",
@@ -379,13 +379,13 @@ def _render_behavior_row(variant: str, label: str, item: Example) -> str:
     text_html = _format_inline(item.text)
     note_html = _format_inline(item.note) if item.note else ""
     return (
-        f'<tr class="sg-behavior__row sg-behavior__row--{variant}">'
-        '<td class="sg-behavior__result">'
-        f'<span class="sg-status sg-status--{variant}">'
-        '<span class="sg-status__dot" aria-hidden="true"></span>'
+        f'<tr class="sleuth-behavior__row sleuth-behavior__row--{variant}">'
+        '<td class="sleuth-behavior__result">'
+        f'<span class="sleuth-status sleuth-status--{variant}">'
+        '<span class="sleuth-status__dot" aria-hidden="true"></span>'
         f"{label}</span></td>"
-        f'<td><code class="sg-behavior__input">{text_html}</code></td>'
-        f'<td class="sg-behavior__why">{note_html}</td>'
+        f'<td><code class="sleuth-behavior__input">{text_html}</code></td>'
+        f'<td class="sleuth-behavior__why">{note_html}</td>'
         "</tr>"
     )
 
@@ -394,13 +394,13 @@ def _render_defaults(defaults: ConfigMap) -> str:
     """Render the default-configuration grid."""
     if not defaults:
         return "_No configurable parameters._"
-    parts = ['<div class="sg-defaults">']
+    parts = ['<div class="sleuth-defaults">']
     for key in sorted(defaults):
         value = defaults[key]
         parts.append(
-            '  <div class="sg-defaults__item">'
-            f'<span class="sg-defaults__label">{html.escape(key)}</span>'
-            f'<span class="sg-defaults__value">{html.escape(str(value))}</span>'
+            '  <div class="sleuth-defaults__item">'
+            f'<span class="sleuth-defaults__label">{html.escape(key)}</span>'
+            f'<span class="sleuth-defaults__value">{html.escape(str(value))}</span>'
             "</div>"
         )
     parts.append("</div>")
@@ -411,14 +411,14 @@ def _render_contributors(contributors: tuple[Contributor, ...]) -> str:
     """Render the upstream contributor chips."""
     if not contributors:
         return "_No contributors detected._"
-    parts = ['<div class="sg-contributors">']
+    parts = ['<div class="sleuth-contributors">']
     for c in contributors:
         avatar = f"https://github.com/{c.login}.png?size=72"
         parts.append(
-            f'  <a class="sg-contrib" href="https://github.com/{c.login}">'
-            f'<img class="sg-contrib__avatar" src="{avatar}" '
+            f'  <a class="sleuth-contrib" href="https://github.com/{c.login}">'
+            f'<img class="sleuth-contrib__avatar" src="{avatar}" '
             'alt="" loading="lazy" width="24" height="24" />'
-            f'<span class="sg-contrib__name">@{c.login}</span>'
+            f'<span class="sleuth-contrib__name">@{c.login}</span>'
             "</a>"
         )
     parts.append("</div>")
@@ -445,7 +445,7 @@ def render_rule_page(doc: RuleDoc) -> str:
         f"description: {summary}",
         "---",
         "",
-        '<div class="sg-rule-page" markdown>',
+        '<div class="sleuth-rule-page" markdown>',
         "",
         _render_header(doc, summary, source_url),
         "",
@@ -486,11 +486,11 @@ def _render_index_card(doc: RuleDoc) -> str:
     summary = doc.parsed.summary or doc.parsed.objective or ""
     return "\n".join(
         [
-            '<div class="sg-rule-card">',
-            f'  <a class="sg-rule-card__link" href="./{doc.slug}/">',
-            f'    <div class="sg-rule-card__head">'
-            f'<span class="sg-rule-card__title">{doc.title}</span></div>',
-            f'    <p class="sg-rule-card__summary">{summary}</p>',
+            '<div class="sleuth-rule-card">',
+            f'  <a class="sleuth-rule-card__link" href="./{doc.slug}/">',
+            f'    <div class="sleuth-rule-card__head">'
+            f'<span class="sleuth-rule-card__title">{doc.title}</span></div>',
+            f'    <p class="sleuth-rule-card__summary">{summary}</p>',
             "  </a>",
             "</div>",
         ]
@@ -536,7 +536,7 @@ def render_index_page(docs: list[RuleDoc]) -> str:
         body.append("")
         body.append(_LEVEL_BLURB[level])
         body.append("")
-        body.append('<div class="sg-rule-grid">')
+        body.append('<div class="sleuth-rule-grid">')
         for doc in level_docs:
             body.append(_render_index_card(doc))
         body.append("</div>")

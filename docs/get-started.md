@@ -4,7 +4,7 @@ icon: lucide/rocket
 
 # Get started
 
-For an interactive preview, follow the [browser](../README.md#browser-preview) or [Marked](../README.md#marked-on-mac) setup. To try the command line without installing a tool, use `uvx`.
+For an interactive preview, follow the [browser](https://github.com/mlgill/slop-sleuth#browser-preview) or [Marked](https://github.com/mlgill/slop-sleuth#marked-on-mac) setup. To try the command line without installing a tool, use `uvx`.
 
 ## Run once
 
@@ -63,7 +63,7 @@ Run both presets in one pass.
 slop-sleuth --preset all README.md
 ```
 
-When the active pipeline includes any non-default preset, each violation in the JSON output carries a `category` field set to the preset that registered the rule, and the result includes `category_counts` aggregating violations per category. The default-only `ai_slop` output omits both fields and matches the pre-preset release schema.
+When the active pipeline includes any non-default preset, each violation in the JSON output carries a `category` field set to the preset that registered the rule, and the result includes `category_counts` aggregating violations per category. The default-only `ai_slop` output omits both fields.
 
 ## Work from source
 

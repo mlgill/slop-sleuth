@@ -26,7 +26,7 @@ cd slop-sleuth
 uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). Choose Edit to change the source. **Save** or ⌘S writes to the selected file. The preview follows external saves and keeps any unsaved draft if the file changes.
+Pass your own Markdown file or omit the filename to try the [examples](examples/README.md). For file editing, use a UTF-8 draft of up to 100,000 bytes in a folder you own without shared write access. Use the original file you own, with no hard links or symbolic links in the path. Choose Edit to change the source. **Save** or ⌘S writes to the selected file. The preview follows external saves and keeps any unsaved draft if the file changes.
 
 ## Marked on Mac
 

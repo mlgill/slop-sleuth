@@ -6,7 +6,7 @@ icon: lucide/book-open-text
 
 Slop Sleuth checks English prose locally with deterministic rules. It scores text from 0 to 100, marks phrases to review, and returns plain rewrite advice.
 
-Open a draft in the [browser preview](../README.md#browser-preview) or [Marked on macOS](integrations.md#marked-on-macos). For a separate sidebar, see the [optional reader](reader.md).
+Open a draft in the [browser preview](https://github.com/mlgill/slop-sleuth#browser-preview) or [Marked on macOS](integrations.md#marked-on-macos). For a separate sidebar, see the [optional reader](reader.md).
 
 ## Hello world
 

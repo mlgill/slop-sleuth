@@ -8,7 +8,7 @@ After installing or upgrading the MCP server, verify `--help` lists `--preset`, 
 make sync          # Install project and dev dependencies with uv
 make check         # Ruff format/lint, ty type check, pytest (80% coverage minimum, including branches)
 make docs-check    # Build Zensical docs and lint README.md + docs/*.md at threshold 60
-make verify-wheel  # Build sdist/wheel and verify slop_sleuth/py.typed is packaged
+make verify-wheel  # Build sdist/wheel, verify packaged reader assets and sdist contents
 ```
 
-CI runs `make check` across Python 3.11, 3.12, and 3.13, `make docs-check`, and `make verify-wheel` on every pull request.
+CI runs `make check` across Python 3.11, 3.12, and 3.13, `make docs-check`, the installed reader tests in `viewer_tests` and `make verify-wheel` on every pull request.

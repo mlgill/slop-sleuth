@@ -12,6 +12,7 @@ Copyright &copy; 2026 Eric Tramel
 nav = [
   { "Overview" = "index.md" },
   { "Get Started" = "get-started.md" },
+  { "Marked" = "marked.md" },
   { "Agents" = "agents.md" },
   { "Writing profiles" = "writing-profiles.md" },
   { "Local reader" = "reader.md" },

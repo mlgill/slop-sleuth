@@ -1,6 +1,6 @@
 # Slop Sleuth reader
 
-For inline font marks and scoring profiles, use the [single-document preview](../README.md#browser-preview). This guide covers the optional sidebar reader. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
+For inline font marks and scoring profiles, use the [single-document preview](https://github.com/mlgill/slop-sleuth#browser-preview). This guide covers the optional sidebar reader. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
 
 ## Install from source
 

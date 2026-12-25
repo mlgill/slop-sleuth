@@ -15,6 +15,9 @@ for item in report["findings"]:
         print(text[item["start"]:item["end"]], item["advice"])
 ```
 
+From a shell, `slop-sleuth --annotations --preset professional-email draft.md`
+prints the same report as JSON.
+
 The report omits the path, source, excerpts and quoted advice. A hash can
 still identify a known draft. Keep reports local. The example prints excerpts
 from the original text to your terminal.

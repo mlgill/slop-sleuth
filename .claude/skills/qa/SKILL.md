@@ -41,7 +41,7 @@ Issue prefix: `mcp: `
 
 Does `uv run slop-sleuth` behave predictably?
 
-- All flags from `slop-sleuth --help`: `--json`, `--verbose`, `--quiet`, `--threshold`, `--score-only`, `--counts`, `--config`, `--version`
+- All flags from `slop-sleuth --help`: `--json`, `--verbose`, `--quiet`, `--threshold`, `--score-only`, `--counts`, `--config`, `--version`, `--preset`, `--annotations`, `--viz`, `--edit`, `--watch`, `--model`, `--help`
 - Input modes: file paths, inline text, stdin (`-`), multiple inputs
 - Exit codes: 0 (pass), 1 (threshold fail), 2 (error)
 - Stdout/stderr separation for scripting
