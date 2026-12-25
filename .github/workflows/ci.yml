@@ -70,6 +70,7 @@ jobs:
       - run: uv run --no-sync ty check -c 'src.include=["src/slop_sleuth_reader"]' src/slop_sleuth_reader
       - run: uv build --wheel && uv pip install --no-deps dist/*.whl
       - run: uv run --no-sync playwright install chromium --only-shell --with-deps
+      - run: sudo apt-get update && sudo apt-get install -y pandoc
       - run: uv run --no-sync pytest viewer_tests
 
   build:

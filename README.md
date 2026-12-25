@@ -95,15 +95,21 @@ In [Marked on Mac](#marked-on-mac), select M1 in Score to jump to the first high
 
 ## Optional review font
 
-The browser reads **Font points** directly from the width change encoded in the font. This partial count covers a fixed set of patterns. The full engine separately scores the whole document.
-
-Run `uv run experiments/font/browser.py draft.md` from a checkout and open the URL it prints. The editor follows file saves and scores each change. **Save** or **⌘S** writes to the selected file. If another editor saves while you have unsaved changes, Slop Sleuth keeps your draft and offers to load the saved version.
+With Pandoc installed, run `uv run experiments/font/browser.py draft.md` from a checkout and open the URL it prints. The browser renders the Markdown and follows external saves. Choose **Edit** to change the source. **Save** or **⌘S** writes to the selected file. If another editor saves while you have unsaved changes, Slop Sleuth keeps your draft and offers to load the saved version.
 
 Omit the filename to try the [library workshop](examples/library-workshop/before.md) and [research collaboration](examples/collaboration/before.md) samples. Choose the edited version of either sample from the menu. No font installation is needed.
 
 For a single Marked preview with live controls, see [Marked setup](experiments/font/MARKED.md). The [paired windows](#marked-on-mac) still support jumps between findings and text.
 
-Choose **Default**, **Quality** or **All** for underlines. Choose **Baseline**, **Casual**, **Professional** or **Leadership** for scoring. Changing the marks leaves the score alone. The engine checks the title and body with all 39 rules. Only the engine assigns a score out of 100.
+**Font marks** control the red underlines. **Default** marks stock wording such as “unlock” and “robust”. **Quality** marks wordy phrases such as “in order to”, clichés and redundant pairs. **All** combines both sets. Hover over a phrase to see its rule and penalty when the engine can locate it in the source. The Findings section lists every result, including document-wide patterns.
+
+**Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other profiles adjust those rules for prose and exclude code. **Casual** gives lighter penalties to wordy personal writing. **Professional** uses the email profile. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
+
+**Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The displayed penalty total and rate per 100 words use unweighted points.
+
+**Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off. At a font size of 62.5 pixels, four extra pixels equal one point. The font cannot check document structure or count repeated passages.
+
+The [rule engine](#credits) comes from Eric W. Tramel’s slop-guard. Context’s Slop Sans inspired the separation of inline marks and passage feedback. Slop Sleuth compiles its pattern lists and profile penalties into [Literata](experiments/font/BENCHMARKS.md).
 
 Try Leadership on the workshop draft. The engine counts 12 penalty points and scores it 23/100. The font counts 10 points from the patterns it knows. The revision scores 100/100 because no configured rule fired.
 

@@ -10,6 +10,7 @@ import argparse
 import json
 import os
 import secrets
+import subprocess
 from contextlib import nullcontext
 from dataclasses import replace
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -21,6 +22,7 @@ from slop_sleuth.rules.pipeline import Pipeline
 from slop_sleuth.rules.presets import load_preset
 from slop_sleuth.rules.prose import ProsePipeline
 from slop_sleuth_reader.document import LIMIT, Conflict, Document, open_document
+from slop_sleuth_reader.pair import WIDE, pandoc
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -152,7 +154,9 @@ class Demo(BaseHTTPRequestHandler):
             self.file_request(True)
             return
         choice = self.path.removeprefix("/score/")
-        if not self.path.startswith("/score/") or choice not in PIPELINES:
+        if self.path != "/preview" and (
+            not self.path.startswith("/score/") or choice not in PIPELINES
+        ):
             self.send_error(404)
             return
         try:
@@ -164,8 +168,31 @@ class Demo(BaseHTTPRequestHandler):
         except (ValueError, TypeError):
             self.send_error(400)
             return
+        if self.path == "/preview":
+            try:
+                html = pandoc(text.encode(), "gfm-raw_html+sourcepos", "html5")
+            except (ValueError, subprocess.CalledProcessError):
+                self.send_error(503)
+                return
+            self.reply("text/plain; charset=utf-8", html)
+            return
         report = analyze_text(text, pipeline=PIPELINES[choice])
-        self.reply("application/json", json.dumps(report).encode())
+        # Browser ranges use UTF-16 offsets. Keep document-wide advice in Findings.
+        hover = []
+        for hit in report["violations"]:
+            start, end = hit["start"], hit["end"]
+            if hit["rule"] in WIDE or start is None or end is None:
+                continue
+            if text[start:end].casefold() != hit["match"].casefold():
+                continue
+            hover.append(
+                {
+                    "start": len(text[:start].encode("utf-16-le")) // 2,
+                    "end": len(text[:end].encode("utf-16-le")) // 2,
+                    "label": f"{hit['rule'].replace('_', ' ')} ({hit['penalty']})",
+                }
+            )
+        self.reply("application/json", json.dumps({**report, "hover": hover}).encode())
 
 
 if __name__ == "__main__":

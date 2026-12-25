@@ -31,16 +31,36 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 editor = page.locator("textarea")
                 score = page.locator(".stats strong")
                 expect(score).to_contain_text("33/100")
-                expect(page.locator("#points")).to_have_text(
-                    "Font points (partial) · 9"
+                expect(page.locator("#points")).to_have_text("Font penalty points · 9")
+                article = page.locator("article")
+                expect(article.locator("h1")).to_have_text(
+                    "The night the library stayed open"
                 )
+                expect(editor).to_be_hidden()
+                phrase = article.locator("p").first
+                point = phrase.evaluate("""p => {
+                    const r = new Range(), i = p.firstChild.data.indexOf('order');
+                    r.setStart(p.firstChild, i);
+                    r.setEnd(p.firstChild, i + 5);
+                    const box = r.getBoundingClientRect();
+                    return [box.left + 3, box.top + 3];
+                }""")
+                page.mouse.move(*point)
+                expect(article).to_have_attribute("title", "verbose phrase (-2)")
+                page.select_option("#scoring", "Casual")
+                expect(score).to_contain_text("42/100")
+                page.mouse.move(point[0] + 1, point[1])
+                expect(article).to_have_attribute("title", "verbose phrase (-1)")
+                page.select_option("#font", "ss01")
+                expect(score).to_contain_text("42/100")
+                page.select_option("#scoring", "Baseline")
                 path.write_text(edited)
+                expect(article).to_contain_text("downstairs to lock")
                 expect(editor).to_have_value(edited)
                 expect(score).to_contain_text("100/100")
-                expect(page.locator("#points")).to_have_text(
-                    "Font points (partial) · 0"
-                )
+                expect(page.locator("#points")).to_have_text("Font penalty points · 0")
                 expect(page.locator("summary")).to_contain_text("0 findings")
+                page.get_by_role("button", name="Edit").click()
                 editor.fill("My unsaved draft")
                 path.write_text("Saved elsewhere")
                 expect(page.get_by_text("Load saved version")).to_be_visible()
@@ -49,13 +69,22 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 expect(save).to_be_disabled()
                 page.get_by_text("Load saved version").click()
                 expect(editor).to_have_value("Saved elsewhere")
-                editor.fill("My final draft")
+                draft = (
+                    "# Notes\n\n- One\n- Two\n\n> A quote\n\n| A | B |\n|---|---|\n| 1 | 2 |\n\n"
+                    "<script>alert(1)</script>\n\n![image](https://example.invalid/a)"
+                )
+                editor.fill(draft)
                 with page.expect_response(
                     lambda r: r.request.method == "POST" and r.url.endswith("/document")
                 ) as saved:
                     save.click()
                 assert saved.value.ok
+                expect(article.locator("li")).to_have_count(2)
+                expect(article.locator("blockquote")).to_contain_text("A quote")
+                expect(article.locator("td")).to_have_count(2)
+                expect(article.locator("script,img")).to_have_count(0)
+                expect(editor).to_be_hidden()
                 browser.close()
-                assert path.read_text() == "My final draft"
+                assert path.read_text() == draft
         finally:
             server.terminate()

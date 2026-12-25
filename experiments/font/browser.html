@@ -16,7 +16,7 @@ header,nav,section,.stats { display:flex; align-items:center; flex-wrap:wrap; ga
 header,section { justify-content:space-between }
 header,label { font:bold 12px/1.5 system-ui; letter-spacing:.12em; text-transform:uppercase }
 header { padding-bottom:12px; border-bottom:2px solid }
-h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth",serif; margin:20px 0; letter-spacing:-.025em }
+body > h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth",serif; margin:20px 0; letter-spacing:-.025em }
 nav { gap:14px 36px; padding:16px 20px; background:var(--wash); border-left:3px solid var(--jade) }
 label { display:grid; gap:5px; color:var(--muted) }
 header label { display:flex; align-items:center; gap:12px }
@@ -32,9 +32,19 @@ section { padding:12px 0 4px }
 .stats strong { font-size:16px; font-weight:620 }
 details { border-bottom:1px solid var(--line); padding:4px 0 12px; margin-bottom:14px; font-size:14px }
 summary { cursor:pointer; color:var(--muted) }
-ul { padding-left:20px; max-height:250px; overflow:auto }
+details ul { padding-left:20px; max-height:250px; overflow:auto }
 li { margin:5px 0; overflow-wrap:anywhere }
-textarea { display:block; background:transparent; color:inherit; width:100%; border:none; resize:none; padding:0;
+article { overflow:auto; overflow-wrap:anywhere; font:20px/1.65 "Slop Sleuth",serif;
+  text-rendering:optimizeLegibility; font-feature-settings:var(--marks) }
+article :is(h1,h2,h3,h4) { line-height:1.25; margin:1em 0 .45em }
+article > :first-child { margin-top:0 }
+article p { margin:0 0 .95em }
+article blockquote { margin:1em 0; padding-left:1em; border-left:3px solid var(--line); color:var(--muted) }
+article table { border-collapse:collapse; margin:1em 0 }
+article :is(th,td) { border:1px solid var(--line); padding:.25em .65em }
+article th,article pre { background:var(--wash) }
+article pre { padding:.6em; overflow:auto }
+textarea { background:transparent; color:inherit; width:100%; border:none; resize:none; padding:0;
   font:20px/1.78 "Slop Sleuth",serif; text-rendering:optimizeLegibility; font-feature-settings:var(--marks); overflow:hidden }
 :focus-visible { outline:2px solid var(--jade); outline-offset:4px }
 footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
@@ -63,13 +73,14 @@ a { color:inherit }
   <label>Scoring profile
     <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
   </label>
-  <p>Font points come from patterns encoded in the font. The full engine also checks context and document structure.</p>
+  <p>Font penalty points count only rules encoded in the font. The score also accounts for context and document structure.</p>
 </nav>
 <main>
-  <section><strong id="points" role="status"></strong></section>
+  <section><strong id="points" role="status"></strong><button id="edit">Edit</button></section>
   <div class="stats" role="status"></div>
   <details><summary></summary><ul></ul></details>
-  <textarea aria-label="Document" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+  <article></article>
+  <textarea hidden aria-label="Document" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
 </main>
 <footer>
   Reloading restores the samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
@@ -119,7 +130,84 @@ const details = document.querySelector('details');
 const list = document.querySelector('ul');
 const title = document.querySelector('h1');
 
+const article = document.querySelector('article');
+const edit = document.querySelector('#edit');
+let findings = [];
+let ranges = [];
+function mapFindings() {
+  ranges = [];
+  article.removeAttribute('title');
+  if (!findings.length || !editor.hidden) return;
+  const source = heading + editor.value;
+  const lines = editor.value.split('\n');
+  const offsets = [heading.length];
+  for (const line of lines) offsets.push(offsets.at(-1) + line.length + 1);
+  // Match literal text only within its Pandoc block. Never guess between duplicates.
+  const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const block = node.parentElement.closest('[data-pos]');
+    const pos = block?.dataset.pos.match(/^(\d+):\d+-(\d+):(\d+)$/);
+    if (!pos || !node.data.trim()) continue;
+    const from = offsets[pos[1]-1];
+    const to = offsets[pos[2]-1] + Number(pos[3]) - 1;
+    const raw = source.slice(from, to);
+    const index = raw.indexOf(node.data);
+    if (index < 0 || index !== raw.lastIndexOf(node.data)) continue;
+    const start = from + index;
+    for (const hit of findings) {
+      if (hit.start < start || hit.end > start + node.length) continue;
+      const range = new Range();
+      range.setStart(node, hit.start - start);
+      range.setEnd(node, hit.end - start);
+      ranges.push({range, label:hit.label});
+    }
+  }
+}
+article.onmousemove = event => {
+  const labels = ranges.filter(({range}) => [...range.getClientRects()].some(r =>
+    r.left <= event.clientX && event.clientX <= r.right && r.top <= event.clientY && event.clientY <= r.bottom
+  )).map(hit => hit.label);
+  const title = labels.join('\n');
+  if (article.title !== title) article.title = title;
+};
+async function preview() {
+  const source = editor.value;
+  try {
+    const response = await fetch('/preview', {method:'POST', body:source});
+    if (!response.ok) throw Error();
+    const template = document.createElement('template');
+    template.innerHTML = await response.text();
+    // Pandoc can pass raw HTML blocks through. Allow only inert formatting.
+    const tags = 'p h1 h2 h3 h4 h5 h6 ul ol li blockquote table thead tbody tfoot tr th td caption strong em del code pre hr br sub sup'.split(' ');
+    for (const node of template.content.querySelectorAll('*')) {
+      if (node.localName === 'img') node.replaceWith(node.alt || '');
+      else if (!tags.includes(node.localName)) node.replaceWith(...node.childNodes);
+      else for (const attr of [...node.attributes]) {
+        if (attr.name !== 'data-pos') node.removeAttribute(attr.name);
+      }
+    }
+    if (source !== editor.value) return;
+    article.replaceChildren(template.content);
+    article.normalize();
+    mapFindings();
+  } catch {
+    if (source === editor.value) article.textContent = 'Preview unavailable. Check Pandoc or use Edit to read the source.';
+  }
+}
+function editing(active) {
+  editor.hidden = !active;
+  article.hidden = active;
+  edit.textContent = active ? (location.hash ? 'Save' : 'Done') : 'Edit';
+  if (active) {
+    fit();
+    editor.focus();
+  } else preview();
+}
+edit.onclick = () => editing(editor.hidden);
+
 function fit() {
+  if (editor.hidden) return;
   editor.style.height = 'auto';
   editor.style.height = editor.scrollHeight + 'px';
 }
@@ -131,7 +219,7 @@ function show(report) {
     return;
   }
   const value = document.createElement('strong');
-  value.textContent = 'Full engine · ' + score + '/100';
+  value.textContent = 'Score · ' + score + '/100';
   const points = Math.abs(penalty);
   const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
   stats.replaceChildren(value);
@@ -140,6 +228,8 @@ function show(report) {
     item.textContent = text;
     stats.append(item);
   }
+  findings = report.hover;
+  mapFindings();
   const count = violations.length;
   const guidance = review_requirements.flatMap(review => review.criteria);
   details.hidden = !count && !guidance.length;
@@ -166,9 +256,11 @@ async function update() {
   const ready = await loaded;
   if (textNow !== heading + editor.value || profile !== scoring.value) return;
   const partial = ready ? fontPoints(textNow, profile) : null;
-  points.textContent = partial === null ? 'Font points unavailable' : 'Font points (partial) · ' + partial;
+  points.textContent = partial === null ? 'Font penalty points unavailable' : 'Font penalty points · ' + partial;
   if (busy) return;
   busy = true;
+  findings = [];
+  mapFindings();
   stats.textContent = 'Scoring…';
   details.style.visibility = 'hidden';
   try {
@@ -198,12 +290,9 @@ async function watchFile() {
   const status = sample.parentElement;
   status.replaceChildren();
   editor.readOnly = true;
-  const save = document.createElement('button');
   const load = document.createElement('button');
-  save.textContent = 'Save';
   load.textContent = 'Load saved version';
   load.hidden = true;
-  document.querySelector('section').append(save);
   status.after(load);
   document.querySelector('footer').textContent = 'Save or press ⌘S to write your changes to this file.';
   const headers = {'X-Sleuth': location.hash.slice(1)};
@@ -211,7 +300,7 @@ async function watchFile() {
   let disk, pending, saving = false;
   function buttons() {
     load.hidden = !pending;
-    save.disabled = saving || !disk?.editable || !!pending || editor.value === disk.text;
+    edit.disabled = saving || !disk?.editable || !!pending;
   }
   function accept(snapshot) {
     disk = snapshot;
@@ -224,10 +313,13 @@ async function watchFile() {
     editor.value = snapshot.text;
     editor.dispatchEvent(new Event('input'));
     accept(snapshot);
+    if (editor.hidden) preview();
   }
   load.onclick = () => show(pending);
   editor.addEventListener('input', buttons);
-  save.onclick = async () => {
+  edit.onclick = async () => {
+    if (editor.hidden) return editing(true);
+    if (editor.value === disk.text) return editing(false);
     saving = true;
     buttons();
     try {
@@ -236,6 +328,7 @@ async function watchFile() {
       });
       if (!response.ok) throw Error();
       accept(await response.json());
+      if (editor.value === disk.text) editing(false);
     } catch {
       status.textContent = 'Save failed · Draft kept';
     } finally {
@@ -246,7 +339,7 @@ async function watchFile() {
   document.addEventListener('keydown', event => {
     if (event.metaKey && event.key === 's') {
       event.preventDefault();
-      save.click();
+      if (!editor.hidden) edit.click();
     }
   });
   async function poll() {
@@ -298,7 +391,7 @@ if (location.hash) {
     title.textContent = heading.slice(2).trim();
     document.title = 'Slop Sleuth · ' + title.textContent;
     editor.value = text.slice(heading.length);
-    fit();
+    editing(false);
     update();
   };
   sample.onchange();
