@@ -87,11 +87,13 @@ class Document:
             info = os.fstat(fd)
             if not stat.S_ISREG(info.st_mode):
                 raise ValueError("Choose a regular text file.")
-            data = stream.read() if self.limit is None else stream.read(self.limit + 1)
-            if b"\0" in data:
-                raise ValueError("Choose a text draft.")
-            if self.limit is not None and len(data) > self.limit:
-                raise ValueError("Choose a text draft up to 1 MiB.")
+            data = bytearray()
+            while chunk := stream.read(65536):
+                if b"\0" in chunk:
+                    raise ValueError("Choose a text draft.")
+                data.extend(chunk)
+                if self.limit is not None and len(data) > self.limit:
+                    raise ValueError("Choose a text draft up to 1 MiB.")
             label = None
             if self.edit and not info.st_mode & 0o7000:
                 if sys.platform == "darwin" and not info.st_flags:
