@@ -87,7 +87,7 @@ def color_marks(font: TTFont) -> None:
             font["glyf"][name] = pen.glyph()
             font["hmtx"][name] = width, bearing if name == flag else 20
             font["vmtx"][name] = font["vmtx"][flag]
-        layers[flag] = [(base, 0xFFFF), (bar, 0)]
+        layers[flag] = [(bar, 0), (base, 0xFFFF)]
     font.setGlyphOrder(font["glyf"].glyphOrder)
     font["COLR"] = buildCOLR(layers, version=0)
     font["CPAL"] = buildCPAL([[(0.85, 0.08, 0.09, 1.0)]])

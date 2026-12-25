@@ -8,13 +8,13 @@
 :root {
   color-scheme:only light;
   --paper:#fff; --ink:#20242a; --muted:#505862; --line:#b9c0c8;
-  --wash:#f6f7f8; --rust:#9a4026; --jade:#116657;
+  --wash:#f6f7f8; --jade:#116657;
 }
 * { box-sizing:border-box }
-body { margin:auto; max-width:1380px; padding:28px 4vw; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui }
+body { margin:auto; max-width:1100px; padding:28px 4vw; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui }
 header,nav,section,.stats { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px }
 header,section { justify-content:space-between }
-header,h2,label { font:bold 12px/1.5 system-ui; letter-spacing:.12em; text-transform:uppercase }
+header,label { font:bold 12px/1.5 system-ui; letter-spacing:.12em; text-transform:uppercase }
 header { padding-bottom:12px; border-bottom:2px solid }
 h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth",serif; margin:20px 0; letter-spacing:-.025em }
 nav { gap:14px 36px; padding:16px 20px; background:var(--wash); border-left:3px solid var(--jade) }
@@ -25,14 +25,11 @@ select { padding:7px 12px; border:1px solid var(--line); border-radius:7px; min-
 button { font-size:13px; padding:4px 10px; border-radius:16px; border:1px solid var(--line) }
 button:disabled { opacity:.5; cursor:default }
 nav p { flex:1 1 280px; margin:0; font-size:14px }
-main { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4vw; margin:24px 0 }
-@media(max-width:860px) { main { grid-template-columns:100% } }
-article { --accent:var(--rust); border-top:2px solid var(--accent); min-width:0 }
-article + article { --accent:var(--jade) }
+main { margin:24px 0; border-top:2px solid var(--jade) }
 section { padding:12px 0 4px }
-h2 { color:var(--accent); font-size:14px; margin:0 }
 .stats { font-size:14px; font-variant-numeric:tabular-nums; min-height:38px }
-.stats strong { font-size:22px; font-weight:620 }
+#points { font-size:22px; color:var(--jade) }
+.stats strong { font-size:16px; font-weight:620 }
 details { border-bottom:1px solid var(--line); padding:4px 0 12px; margin-bottom:14px; font-size:14px }
 summary { cursor:pointer; color:var(--muted) }
 ul { padding-left:20px; max-height:250px; overflow:auto }
@@ -48,7 +45,9 @@ a { color:inherit }
   <label>Sample
     <select id="sample">
       <option>Library workshop</option>
+      <option>Library workshop · Edited</option>
       <option>Research collaboration</option>
+      <option>Research collaboration · Edited</option>
     </select>
   </label>
 </header>
@@ -64,19 +63,16 @@ a { color:inherit }
   <label>Scoring profile
     <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
   </label>
-  <p>Edit either draft. The score uses all 39 rules. Font points count only patterns the font can measure, regardless of which marks you show.</p>
+  <p>Font points come from patterns encoded in the font. The full engine also checks context and document structure.</p>
 </nav>
-<main></main>
-<template>
-  <article>
-    <section><h2></h2><button>Reset</button></section>
-    <div class="stats" role="status"></div>
-    <details><summary></summary><ul></ul></details>
-    <textarea spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
-  </article>
-</template>
+<main>
+  <section><strong id="points" role="status"></strong></section>
+  <div class="stats" role="status"></div>
+  <details><summary></summary><ul></ul></details>
+  <textarea aria-label="Document" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+</main>
 <footer>
-  Reloading restores both samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
+  Reloading restores the samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
   Synthetic samples · Research collaboration by Michelle Gill · Based on Literata by The Literata Project Authors · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a> · <a href="/credits">Credits</a>
 </footer>
 <script type="module">
@@ -116,121 +112,193 @@ function fontPoints(text, profile) {
 }
 
 const sample = document.querySelector('#sample');
-let heading;
-function draft(name) {
-  const article = document.querySelector('template').content.firstElementChild.cloneNode(true);
-  const editor = article.querySelector('textarea');
-  const stats = article.querySelector('.stats');
-  const details = article.querySelector('details');
-  const list = article.querySelector('ul');
-  const reset = article.querySelector('button');
-  const edits = new Map();
-  let original;
-  document.querySelector('main').append(article);
-  article.querySelector('h2').textContent = name;
-  reset.setAttribute('aria-label', 'Reset ' + name);
-  editor.setAttribute('aria-label', name + ' body');
+let heading = '';
+const editor = document.querySelector('textarea');
+const stats = document.querySelector('.stats');
+const details = document.querySelector('details');
+const list = document.querySelector('ul');
+const title = document.querySelector('h1');
 
-  function fit() {
-    editor.style.height = 'auto';
-    editor.style.height = editor.scrollHeight + 'px';
+function fit() {
+  editor.style.height = 'auto';
+  editor.style.height = editor.scrollHeight + 'px';
+}
+function show(report) {
+  const {score, word_count: words, total_penalty: penalty, violations, review_requirements} = report;
+  if (words < 10) {
+    stats.textContent = 'Scoring starts at 10 words · ' + words + ' words';
+    details.hidden = true;
+    return;
   }
-  function show(report, partial) {
-    const {score, word_count: words, total_penalty: penalty, violations, review_requirements} = report;
-    if (words < 10) {
-      stats.textContent = 'Scoring starts at 10 words · ' + words + ' words';
-      details.hidden = true;
-      return;
-    }
-    const value = document.createElement('strong');
-    value.textContent = score + '/100';
-    const points = Math.abs(penalty);
-    const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
-    stats.replaceChildren(value);
-    for (const text of [words + ' words', points + (points === 1 ? ' penalty point' : ' penalty points'), rate]) {
-      const item = document.createElement('span');
-      item.textContent = text;
-      stats.append(item);
-    }
-    const subset = document.createElement('span');
-    subset.textContent = partial === null ? 'Font points unavailable' : 'Font points (partial) · ' + partial;
-    stats.append(subset);
-    const count = violations.length;
-    const guidance = review_requirements.flatMap(review => review.criteria);
-    details.hidden = !count && !guidance.length;
-    article.querySelector('summary').textContent =
-      count + (count === 1 ? ' finding' : ' findings') + (guidance.length ? ' · Style guidance' : '');
-    list.replaceChildren();
-    function add(text) {
-      const item = document.createElement('li');
-      item.textContent = text;
-      list.append(item);
-    }
-    for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
-    if (guidance.length) {
-      add('Style guidance does not affect the score.');
-      for (const c of guidance) add(c.instruction);
-    }
+  const value = document.createElement('strong');
+  value.textContent = 'Full engine · ' + score + '/100';
+  const points = Math.abs(penalty);
+  const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
+  stats.replaceChildren(value);
+  for (const text of [words + ' words', points + (points === 1 ? ' penalty point' : ' penalty points'), rate]) {
+    const item = document.createElement('span');
+    item.textContent = text;
+    stats.append(item);
   }
+  const count = violations.length;
+  const guidance = review_requirements.flatMap(review => review.criteria);
+  details.hidden = !count && !guidance.length;
+  details.querySelector('summary').textContent =
+    count + (count === 1 ? ' finding' : ' findings') + (guidance.length ? ' · Style guidance' : '');
+  list.replaceChildren();
+  function add(text) {
+    const item = document.createElement('li');
+    item.textContent = text;
+    list.append(item);
+  }
+  for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
+  if (guidance.length) {
+    add('Style guidance does not affect the score.');
+    for (const c of guidance) add(c.instruction);
+  }
+}
 
-  // Let a single request finish, discarding results superseded by edits.
-  let busy = false;
-  async function update() {
-    reset.disabled = editor.value === original;
-    if (busy) return;
-    busy = true;
-    stats.textContent = 'Scoring…';
-    details.style.visibility = 'hidden';
+// Let a single request finish, discarding results superseded by edits.
+let busy = false;
+async function update() {
+  const points = document.querySelector('#points');
+  const textNow = heading + editor.value, profile = scoring.value;
+  const ready = await loaded;
+  if (textNow !== heading + editor.value || profile !== scoring.value) return;
+  const partial = ready ? fontPoints(textNow, profile) : null;
+  points.textContent = partial === null ? 'Font points unavailable' : 'Font points (partial) · ' + partial;
+  if (busy) return;
+  busy = true;
+  stats.textContent = 'Scoring…';
+  details.style.visibility = 'hidden';
+  try {
+    while (true) {
+      const choice = scoring.value, text = heading + editor.value;
+      const response = await fetch('/score/' + choice, {method:'POST', body:text});
+      const report = response.ok ? await response.json() : null;
+      if (choice !== scoring.value || text !== heading + editor.value) continue;
+      if (!response.ok) throw new Error(response.status);
+      show(report);
+      break;
+    }
+  } catch (error) {
+    details.hidden = true;
+    stats.textContent = error.message === '413' ? 'Draft exceeds 100,000 bytes.' : 'Score unavailable. Check the local server.';
+  } finally {
+    details.style.visibility = '';
+    busy = false;
+  }
+}
+editor.oninput = () => { fit(); update(); };
+scoring.onchange = update;
+window.addEventListener('resize', fit);
+document.fonts.load('20px "Slop Sleuth"').then(fit, fit);
+
+async function watchFile() {
+  const status = sample.parentElement;
+  status.replaceChildren();
+  editor.readOnly = true;
+  const save = document.createElement('button');
+  const load = document.createElement('button');
+  save.textContent = 'Save';
+  load.textContent = 'Load saved version';
+  load.hidden = true;
+  document.querySelector('section').append(save);
+  status.after(load);
+  document.querySelector('footer').textContent = 'Save or press ⌘S to write your changes to this file.';
+  const headers = {'X-Sleuth': location.hash.slice(1)};
+  let disk, pending, saving = false;
+  function buttons() {
+    load.hidden = !pending;
+    save.disabled = saving || !disk?.editable || !!pending || editor.value === disk.text;
+  }
+  function accept(snapshot) {
+    disk = snapshot;
+    editor.readOnly = !disk.editable;
+    pending = null;
+    status.textContent = disk.editable ? 'Live updates from: ' + disk.name : 'Read-only file';
+    buttons();
+  }
+  function show(snapshot) {
+    editor.value = snapshot.text;
+    editor.dispatchEvent(new Event('input'));
+    accept(snapshot);
+  }
+  load.onclick = () => show(pending);
+  editor.addEventListener('input', buttons);
+  save.onclick = async () => {
+    saving = true;
+    buttons();
     try {
-      while (true) {
-        const choice = scoring.value, text = heading + editor.value;
-        const response = await fetch('/score/' + choice, {method:'POST', body:text});
-        const report = response.ok ? await response.json() : null;
-        const ready = await loaded;
-        if (choice !== scoring.value || text !== heading + editor.value) continue;
-        if (!response.ok) throw new Error(response.status);
-        show(report, ready ? fontPoints(text, choice) : null);
-        break;
-      }
-    } catch (error) {
-      details.hidden = true;
-      stats.textContent = error.message === '413' ? 'Draft exceeds 100,000 bytes.' : 'Score unavailable. Check the local server.';
+      const response = await fetch('/document', {
+        method: 'POST', headers: {...headers, 'If-Match': disk.revision}, body: editor.value
+      });
+      if (!response.ok) throw Error();
+      accept(await response.json());
+    } catch {
+      status.textContent = 'Save failed · Draft kept';
     } finally {
-      details.style.visibility = '';
-      busy = false;
+      saving = false;
+      buttons();
+    }
+  };
+  document.addEventListener('keydown', event => {
+    if (event.metaKey && event.key === 's') {
+      event.preventDefault();
+      save.click();
+    }
+  });
+  async function poll() {
+    const base = disk;
+    try {
+      if (saving) return;
+      const response = await fetch('/document', {headers});
+      if (!response.ok) throw Error();
+      const latest = await response.json();
+      if (saving || disk !== base) return;
+      if (!disk) {
+        title.textContent = latest.name;
+        show(latest);
+      } else if (latest.revision !== disk.revision) {
+        if (editor.value === disk.text || editor.value === latest.text) show(latest);
+        else {
+          pending = latest;
+          status.textContent = 'File changed · Draft kept';
+          buttons();
+        }
+      } else if (pending || latest.editable !== disk.editable) accept(latest);
+    } catch {
+      status.textContent = 'File unavailable · Draft kept';
+    } finally {
+      setTimeout(poll, 1000);
     }
   }
-  editor.oninput = () => { edits.set(heading, editor.value); fit(); update(); };
-  scoring.addEventListener('change', update);
-  reset.onclick = () => { editor.value = original; editor.oninput(); };
-  window.addEventListener('resize', fit);
-  document.fonts.load('20px "Slop Sleuth"').then(fit, fit);
-  return source => {
-    original = source.slice(heading.length);
-    editor.value = edits.get(heading) ?? original;
-    details.open = false;
+  window.addEventListener('beforeunload', event => {
+    if (disk && editor.value !== disk.text) {
+      event.preventDefault();
+      event.returnValue = '';
+    }
+  });
+  buttons();
+  await poll();
+}
+
+if (location.hash) {
+  await watchFile();
+} else {
+  const samples = (await (await fetch('/samples')).json()).flat();
+  let index;
+  sample.onchange = () => {
+    if (index !== undefined) samples[index] = heading + editor.value;
+    index = sample.selectedIndex;
+    const text = samples[index];
+    heading = text.slice(0, text.indexOf('\n\n') + 2);
+    title.textContent = heading.slice(2).trim();
+    document.title = 'Slop Sleuth · ' + title.textContent;
+    editor.value = text.slice(heading.length);
     fit();
     update();
   };
+  sample.onchange();
 }
-
-let samples;
-try {
-  samples = await (await fetch('/samples')).json();
-} catch (error) {
-  document.querySelector('main').textContent = 'Samples unavailable. Check the local server and reload.';
-  throw error;
-}
-const original = draft('Original'), revised = draft('Revised');
-sample.onchange = () => {
-  const [before, after] = samples[sample.selectedIndex];
-  heading = before.slice(0, before.indexOf('\n\n') + 2);
-  const title = heading.slice(2).trim();
-  document.querySelector('h1').textContent = title;
-  document.title = 'Slop Sleuth · ' + title;
-  original(before);
-  revised(after);
-};
-sample.onchange();
 </script>
-</html>

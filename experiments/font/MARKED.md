@@ -16,7 +16,7 @@ printf '%s\n' "$HOME/Slop Sleuth Preview/experiments/font/marked.js"
 
 These commands assume the interpreter is in `.venv/bin/python`. Use your installed environment’s absolute Python path if it lives elsewhere.
 
-In [Marked Conductor](https://markedapp.com/help/Custom_Processor), add a **Preprocessor** named **Slop Sleuth**. Choose **Manually enabled**. Add **Run Command** with the printed command. Use the **Insert JavaScript File** picker for the printed script. The processor includes the style and font in the preview. No Font Book installation is needed.
+In [Marked Conductor](https://markedapp.com/help/Custom_Processor), add a **Preprocessor** named **Slop Sleuth**. Choose **Manually enabled**. Paste the first printed line into **Run Command**. Choose the second path with the **Insert JavaScript File** picker. The processor includes the style and font in the preview. No Font Book installation is needed.
 
 Open the copy in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Select **Default**, **Quality** or **All** for underlines. The scoring profile controls the full engine independently. The panel reports the source word count. Marked’s footer can include generated preview content.
 

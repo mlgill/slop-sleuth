@@ -6,8 +6,11 @@
 # ///
 """Serve editable examples with independent font and scoring controls."""
 
+import argparse
 import json
 import os
+import secrets
+from contextlib import nullcontext
 from dataclasses import replace
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -17,6 +20,7 @@ from slop_sleuth.rules.passage.substantial_prose_style import SubstantialProseSt
 from slop_sleuth.rules.pipeline import Pipeline
 from slop_sleuth.rules.presets import load_preset
 from slop_sleuth.rules.prose import ProsePipeline
+from slop_sleuth_reader.document import LIMIT, Conflict, Document, open_document
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -70,6 +74,9 @@ FILES = {
 class Demo(BaseHTTPRequestHandler):
     """Serve only local demo assets and score plain text in memory."""
 
+    document: Document | None = None
+    token = secrets.token_urlsafe(24)
+
     def reply(self, kind: str, data: bytes) -> None:
         """Write an uncached response to the browser."""
         self.send_response(200)
@@ -84,6 +91,8 @@ class Demo(BaseHTTPRequestHandler):
         """Return an allowlisted asset or the two unmodified Markdown files."""
         if self.headers.get("Host") != HOST:
             self.send_error(403)
+        elif self.path == "/document":
+            self.file_request(False)
         elif self.path == "/samples":
             samples = [
                 [
@@ -99,6 +108,38 @@ class Demo(BaseHTTPRequestHandler):
         else:
             self.send_error(404)
 
+    def file_request(self, save: bool) -> None:
+        """Read or explicitly save the single document opened on the command line."""
+        doc = self.document
+        if doc is None or self.headers.get("X-Sleuth") != self.token:
+            self.send_error(403)
+            return
+        try:
+            if save:
+                size = int(self.headers["Content-Length"])
+                if not 0 <= size <= LIMIT:
+                    self.send_error(413)
+                    return
+                snapshot = doc.save(
+                    self.headers["If-Match"], self.rfile.read(size).decode()
+                )
+            else:
+                snapshot = doc.read()
+        except (OSError, TypeError, ValueError, Conflict):
+            self.send_error(409)
+            return
+        self.reply(
+            "application/json",
+            json.dumps(
+                {
+                    "name": doc.name,
+                    "revision": snapshot.revision,
+                    "text": snapshot.text.replace("\r\n", "\n").replace("\r", "\n"),
+                    "editable": snapshot.can_replace and snapshot.newline is not None,
+                }
+            ).encode(),
+        )
+
     def do_POST(self) -> None:
         """Analyze the entire draft with the selected scoring pipeline."""
         if (
@@ -106,6 +147,9 @@ class Demo(BaseHTTPRequestHandler):
             or self.headers.get("Origin") != f"http://{HOST}"
         ):
             self.send_error(403)
+            return
+        if self.path == "/document":
+            self.file_request(True)
             return
         choice = self.path.removeprefix("/score/")
         if not self.path.startswith("/score/") or choice not in PIPELINES:
@@ -125,6 +169,13 @@ class Demo(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    with ThreadingHTTPServer(ADDRESS, Demo) as server:
-        print(f"http://{HOST}/  PID {os.getpid()}", flush=True)
-        server.serve_forever()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("document", nargs="?", type=Path)
+    path = parser.parse_args().document
+    fragment = f"#{Demo.token}" if path else ""
+    with open_document(path, edit=True) if path else nullcontext() as doc:
+        Demo.document = doc
+        with ThreadingHTTPServer((ADDRESS[0], 0) if path else ADDRESS, Demo) as server:
+            HOST = f"{ADDRESS[0]}:{server.server_port}"
+            print(f"http://{HOST}/{fragment}  PID {os.getpid()}", flush=True)
+            server.serve_forever()

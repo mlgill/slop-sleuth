@@ -95,7 +95,11 @@ In [Marked on Mac](#marked-on-mac), select M1 in Score to jump to the first high
 
 ## Optional review font
 
-From a checkout, run `uv run experiments/font/browser.py` and open [the local preview](http://127.0.0.1:48739/). No font installation is needed. Edit the [library workshop draft](examples/library-workshop/before.md) beside its [revision](examples/library-workshop/after.md), or switch to [Research collaboration](examples/collaboration/before.md) and its [revision](examples/collaboration/after.md).
+The browser reads **Font points** directly from the width change encoded in the font. This partial count covers a fixed set of patterns. The full engine separately scores the whole document.
+
+Run `uv run experiments/font/browser.py draft.md` from a checkout and open the URL it prints. The editor follows file saves and scores each change. **Save** or **⌘S** writes to the selected file. If another editor saves while you have unsaved changes, Slop Sleuth keeps your draft and offers to load the saved version.
+
+Omit the filename to try the [library workshop](examples/library-workshop/before.md) and [research collaboration](examples/collaboration/before.md) samples. Choose the edited version of either sample from the menu. No font installation is needed.
 
 For a single Marked preview with live controls, see [Marked setup](experiments/font/MARKED.md). The [paired windows](#marked-on-mac) still support jumps between findings and text.
 
