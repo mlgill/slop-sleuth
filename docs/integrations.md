@@ -39,7 +39,7 @@ and [custom styles](https://marked2app.com/help/Custom_Styles.html).
 
 ## Local passage experiment
 
-Pass a local JSON weights file with `--model`, using only data you have permission to use under its license. The adapter reads a numeric `threshold` and a `weights` map from case-sensitive 1–6 character sequences to finite numbers. Both the JSON file and its sidecar digest must be regular files you own (up to 1 MiB, with no symlinks or hard links). Put the lowercase SHA-256 digest in `rank.json.sha256` beside `rank.json`; a single line of `shasum` output with the digest first also works. The digest detects changed bytes; it does not establish origin or rights.
+Pass a local JSON weights file with `--model`, using only data you have permission to use under its license. The adapter reads a numeric `threshold` and a `weights` map from case-sensitive 1–6 character sequences to finite numbers. Both files must be readable UTF-8 files up to 1 MiB each. The reader resolves symbolic links once when opening each file. Put the lowercase SHA-256 digest in `rank.json.sha256` beside `rank.json`; a single line of `shasum` output with the digest first also works. The digest detects changed bytes; it does not establish origin or rights.
 
 ```sh
 slop-sleuth --viz --model /absolute/path/rank.json draft.md
