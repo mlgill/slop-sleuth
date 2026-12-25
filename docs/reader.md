@@ -1,12 +1,6 @@
 # Slop Sleuth reader
 
-Review a local Markdown draft in your browser. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
-
-![Light reader with findings grouped by paragraph](assets/webkit-light.png)
-
-![Dark reader showing the same synthetic draft](assets/webkit-dark.png)
-
-Both screenshots show the local reader in macOS WebKit.
+For inline font marks and scoring profiles, use the [single-document preview](../README.md#optional-review-font). This guide covers the optional sidebar reader. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
 
 ## Install from source
 

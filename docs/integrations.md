@@ -1,8 +1,16 @@
 # Optional integrations
 
-Slop Sleuth includes two optional Marked workflows on macOS and an experimental local passage-signal adapter for the browser reader.
-
 ## Marked on macOS
+
+For marks and scores in one window, follow the [live preview setup](../README.md#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font. The JavaScript file keeps your selections across saves.
+
+**Font marks** changes the red underlines. **Scoring** changes the penalties. In the [workshop draft](../examples/library-workshop/before.md), hover over “in order to” and switch from Baseline to Casual. The penalty drops from two points to one. These WebKit captures use Marked’s Apex renderer and built-in GitHub style.
+
+![The same red underline with a two-point penalty under Baseline and a one-point penalty under Casual](assets/marked-penalties.png)
+
+Open **Findings** for paragraph totals. A disclosure arrow appears when the paragraph has details to list. Document-wide findings stay in the list.
+
+## Optional paired windows
 
 The [base installation](get-started.md) includes the pair command. You need Marked 3 and Pandoc for Markdown. Plain text keeps its line breaks and literal punctuation. The scorer still applies its usual code exclusions. The pair runs locally without a browser, server or Marked processor rule.
 
@@ -23,12 +31,6 @@ Drop a single .md or .txt file on **Slop Sleuth Marked** in your home Applicatio
 
 Drag Preview and Score side by side if needed. Choose a green mark in Score to jump to the yellow passage. Click the highlight to return to the first matching row. Overlaps share a mark. If the source location is uncertain, the row has no link.
 
-![The second occurrence of a phrase marked M15](assets/marked-preview.jpg)
-
-![Two findings share M15 in the score panel](assets/marked-score.jpg)
-
-These cropped screenshots show the native prototype with a synthetic draft on macOS 27.2.1, Marked 3.2.48 (Setapp, Swiss style). The CLI passed the same two-window save and link checks with Pandoc 3.15. Other versions and sandboxed editions may handle external file links differently.
-
 The watcher checks once a second and waits for two equal reads. Each save replaces two files in sequence. If the windows disagree, wait for both to refresh. Links use revision-specific targets. While a save is unreadable, the last good pair stays on screen. Relaunch if you move the file or either view stays stale. Code, embedded HTML and complicated markup may lack highlights. Remote images and web links are disabled. Some local images and links inside the draft folder remain active. Use trusted drafts and review Marked’s own processor and network settings.
 
 ### Stop and remove private copies
@@ -41,9 +43,9 @@ slop-sleuth-pair --clean PAIR_ID
 
 Until cleanup, both copies contain private text under `~/Library/Application Support/Slop Sleuth Marked/Pairs/PAIR_ID/`. Keep the files together and unedited. Each launch creates a separate pair. Backups and Marked’s recent files can retain information after cleanup.
 
-## Existing Marked preprocessor
+## Optional source proof sheet
 
-Use Marked as a read-only proof sheet. Your usual editor owns the file.
+For a read-only view of the Markdown source, use this separate processor.
 The processor underlines findings in escaped Markdown source. Hover for
 advice. The list includes findings without a precise location.
 

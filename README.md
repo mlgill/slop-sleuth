@@ -11,7 +11,7 @@
 Slop Sleuth checks prose locally. It points to phrases worth a second look, explains the rule behind each finding and scores the whole document. A high score means the rules found fewer problems. It tells you nothing about who wrote the text.
 
 - Check a file in Terminal or connect an agent over MCP.
-- Review individual findings in the [browser reader](docs/reader.md). Choose light or dark mode and opt in to editing.
+- Open a Markdown file in the [browser preview](#optional-review-font) to see underlines, compare scoring profiles and edit the source.
 - On a Mac, [see marks and scores in one Marked preview](#marked-on-mac) and keep writing in your editor.
 
 [See the same draft before and after editing](#visualization).
@@ -39,7 +39,7 @@ slop-sleuth --annotations --preset professional-email draft.md
 
 [Annotation JSON](docs/annotations.md) omits the draft, its path and excerpts. The revision hash covers the original bytes, including line endings. Keep reports private. The standard `slop-sleuth -j` report can include source text and paths.
 
-Install the [optional local reader](docs/reader.md) in a fresh environment. Keep an older two-package installation separate. Both versions supply the same Marked command.
+For a separate sidebar with clickable findings, install the [optional local reader](docs/reader.md) in a fresh environment.
 
 ```sh
 uv venv --python 3.13 .reader
@@ -77,36 +77,37 @@ Drop one Markdown or text file on **Slop Sleuth Marked** in your home Applicatio
 
 ## Visualization
 
-We checked both versions of a synthetic draft with **All rules**. The [original](examples/collaboration/before.md) has six paragraphs. The [revision](examples/collaboration/after.md) keeps most of the wording, replaces flagged phrases and varies the rhythm with one shorter sentence and one extra paragraph break.
+We used **All** font marks and **Baseline** scoring on two versions of a synthetic research announcement. The [original](examples/collaboration/before.md) has six paragraphs. The [revision](examples/collaboration/after.md) keeps most of the wording, replaces flagged phrases and varies the rhythm with one shorter sentence and one extra paragraph break.
 
 | Measure | Before | After |
 | --- | ---: | ---: |
 | Words | 347 | 328 (5.5% shorter) |
-| Findings | 25 | 0 |
-| Raw penalty points | 51 | 0 |
-| Rule score | 0/100 | 100/100 |
+| Findings | 26 | 0 |
+| Engine penalty points | 53 | 0 |
+| Font penalty points | 42 | 0 |
+| Score | 0/100 | 100/100 |
 
 A score of 100 means only that none of the configured patterns matched. It says nothing about writing quality or authorship.
 
-To reproduce the scores from a checkout, [install the CLI](#quick-start) and run `slop-sleuth --preset all examples/collaboration/before.md examples/collaboration/after.md`.
+To reproduce the comparison, run the [browser preview](#optional-review-font) without a filename and select the research collaboration samples. Baseline adds a stock-phrase check to the CLI’s `all` preset. On this draft the extra check accounts for one finding and two points.
 
 ### Before editing
 
-In the [browser reader](docs/reader.md), expand Paragraph 2 to see which rule flagged each phrase.
+Hover over “unlock” to see its penalty. Open Findings for patterns the font cannot mark.
 
-![Full draft with highlights on the left and four findings for paragraph 2 on the right](docs/assets/example-02-browser-before.png)
+![Research announcement with red underlines, 26 findings and a score of 0/100](docs/assets/example-02-browser-before.png)
 
 ### After editing
 
 The first sentence of paragraph 4 now stands alone as a five-word paragraph.
 
-![Full revised draft without highlights and a browser sidebar showing no findings](docs/assets/example-02-browser-after-minimal.png)
+![Revised announcement with no findings and a score of 100/100](docs/assets/example-02-browser-after-minimal.png)
 
 ### Original draft in Marked
 
-In the [optional paired windows](#optional-paired-windows), select M1 in Score to jump to the first highlight in Preview. The two native windows were captured separately and placed side by side.
+The [live preview](#marked-on-mac) shows the same engine score. This capture uses Marked’s Apex renderer and built-in GitHub style in WebKit.
 
-![Marked preview with 20 numbered highlights beside the score window reporting 25 findings](docs/assets/example-02-marked-before.png)
+![Single Marked preview with All and Baseline selected and the penalty for “unlock” visible](docs/assets/example-02-marked-before.png)
 
 ## Optional review font
 
@@ -291,7 +292,7 @@ The default rule set checks stock hype vocabulary, boilerplate phrases, assistan
 
 ## Limitations
 
-Slop Sleuth currently supports English only.
+Slop Sleuth currently supports English only. A rule can flag a deliberate choice or miss an awkward passage. Use the findings to decide what to edit.
 
 ## Benchmark snapshot
 
