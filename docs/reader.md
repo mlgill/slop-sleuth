@@ -7,9 +7,9 @@ For inline font marks and scoring profiles, use the [single-document preview](..
 Use a fresh environment in a checkout of this repository. The base wheel includes the UI files. The `viz` extra installs orjson for encoding local responses. The CLI and MCP server load no reader code during ordinary linting. Playwright is only for development.
 
 ```sh
-uv venv --python 3.13
-uv pip install '.[viz]'
-source .venv/bin/activate
+uv venv --python 3.13 .reader
+uv pip install --python .reader/bin/python '.[viz]'
+source .reader/bin/activate
 slop-sleuth --viz --preset all examples/ferry.md
 slop-sleuth --viz --watch draft.md
 slop-sleuth --viz --watch --edit draft.md

@@ -53,8 +53,8 @@ advice. The list includes findings without a precise location.
 
    ```sh
    MARKED_PHASE=PROCESS MARKED_PATH=example.sleuth.md \
-     .venv/bin/slop-sleuth-marked < examples/ferry.md
-   printf '%s\n' "$PWD/.venv/bin/slop-sleuth-marked"
+     .reader/bin/slop-sleuth-marked < examples/ferry.md
+   printf '%s\n' "$PWD/.reader/bin/slop-sleuth-marked"
    ```
 
 2. In Marked, open Settings → Processor → Custom Rules. Add a **Processor** rule with filename ending in `.sleuth.md`. Choose Run Command. Paste the absolute command path, quoting it if it contains spaces. Leave the default processor and other files alone.

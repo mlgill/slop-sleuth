@@ -18,7 +18,12 @@ Slop Sleuth checks prose locally. It points to phrases worth a second look, expl
 
 ## Quick start
 
-Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). For the [browser preview](#browser-preview) or [Marked](#marked-on-mac), use a Git clone of this version. Each preview runs from the source directory.
+Use Python 3.11+ and [uv](https://docs.astral.sh/uv/). For the [browser preview](#browser-preview) or [Marked](#marked-on-mac), clone the preview branch and run the commands below from its directory.
+
+```sh
+git clone --branch rc/optional-fonts https://github.com/mlgill/slop-sleuth.git
+cd slop-sleuth
+```
 
 ### Command line
 
@@ -37,7 +42,7 @@ You can also run a single command without installing persistently via `uvx --fro
 
 ## Browser preview
 
-Install [Pandoc](https://pandoc.org/installing.html). From a Git clone of this version, run the following command and open the local URL it prints.
+Install [Pandoc](https://pandoc.org/installing.html). Run the following command and open the local URL it prints.
 
 ```sh
 uv run experiments/font/browser.py draft.md
@@ -51,7 +56,7 @@ Omit the filename to try the [library workshop](examples/library-workshop/before
 
 Use Marked 3, Python 3.11+ and [uv](https://docs.astral.sh/uv/). The live preview embeds the font and styles. Use a built-in Marked style. The live preview needs no separate Apex, Pandoc, Style Manager or Font Book setup. Install the standalone font only for use in other apps.
 
-1. In a Git clone of this version of Slop Sleuth, run these commands from the repository root. Keep the clone in place. The last command prints two lines for Marked.
+1. Run these commands from the repository root. Keep the clone in place. The last command prints two lines for Marked.
 
    ```sh
    uv sync --locked --no-dev
@@ -102,7 +107,7 @@ The [live preview](#marked-on-mac) shows the same engine score. This capture use
 
 **Scoring profile** controls the penalties independently of the marks. **Baseline** uses 39 rules, including the stock phrase list. The other profiles adjust those rules for prose and exclude code. **Casual** gives lighter penalties to wordy personal writing. **Professional** uses the email profile. **Leadership** checks for repeated passages as short as six words after just two occurrences. See [writing profiles](docs/writing-profiles.md) for the thresholds.
 
-**Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The displayed penalty total and rate per 100 words use unweighted points.
+**Score** starts at 100. The engine weights penalties, increases the weight of certain repeated patterns and calculates points per 1,000 words. It rounds `100 × exp(−0.04 × weighted points per 1,000 words)` to the nearest integer. The penalty total and rate per 100 words use the selected profile’s penalties before the extra repetition adjustment.
 
 **Font penalty points** count only patterns encoded in the font. Canvas measures each source line twice, with the profile’s spacing adjustments on and off. At a font size of 62.5 pixels, four extra pixels equal one point. The font cannot check document structure or count repeated passages. Marks follow the rendered text. A phrase split across two source lines can appear underlined when Markdown joins the lines, yet add no font points.
 
