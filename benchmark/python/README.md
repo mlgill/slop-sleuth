@@ -44,7 +44,7 @@ The script timed one default `analyze_text` call at a time with `perf_counter_ns
 
 The script timed all 24 default Slop Sleuth rules on the same 128 pages. Following Tramel’s method, the script reused one prepared document per input, disabled cyclic garbage collection and warmed up each rule once. It took the median of three timed `rule.forward` calls per page. It sorted pages by word count, split them into eight groups of 16 and plotted group medians on both axes. The four colored lines had the highest medians in the longest group. Cached document views and shared preparation mean the lines cannot be summed to estimate full latency.
 
-Tramel's timing script generates word streams (seed 7, lengths 1–10,000 by default, one warmup and three repeats). The historical PNG does not identify its exact invocation. Here both length and content vary across real pages. For example, [SlopWordRule](../src/slop_sleuth/rules/word/slop_word.py) skips a regular expression scan when it finds no candidate words. Its median can jump when the mix of pages changes. These curves cannot isolate the cost of adding words or establish a speedup over that figure.
+Tramel's timing script generates word streams (seed 7, lengths 1–10,000 by default, one warmup and three repeats). The historical PNG does not identify its exact invocation. Here both length and content vary across real pages. For example, [SlopWordRule](../../src/slop_sleuth/rules/word/slop_word.py) skips a regular expression scan when it finds no candidate words. Its median can jump when the mix of pages changes. These curves cannot isolate the cost of adding words or establish a speedup over that figure.
 
 ## Inputs and limits
 

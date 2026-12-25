@@ -157,7 +157,7 @@ def parity_timing(folder):
                 1,
                 color=c,
                 label={
-                    "Engine matched rules": "Python (matching rules)",
+                    "Engine matched rules": "Python rules + scoring",
                     "Font shaping": "Font shaping",
                     "Font + extraction": "Shaping + mark extraction",
                 }[k],
@@ -173,7 +173,7 @@ def parity_timing(folder):
     fig.text(
         0.055,
         0.055,
-        "Python checks context and scores the text. Shaping selects marked glyphs.\nExtraction locates the marked spans. The timings exclude screen rendering.",
+        "Python filters results to the font’s spellings. Shaping selects marked glyphs.\nExtraction locates the marked spans. The timings exclude screen rendering.",
         fontsize=10,
     )
     fig.savefig(folder / "processing-time.png", dpi=190, facecolor="white")
