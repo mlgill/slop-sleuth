@@ -1,0 +1,4609 @@
+round,row,profile,implementation,ns
+1,950,Default,Engine matched rules,2699667
+1,8313,Default,Engine matched rules,2774917
+1,3517,Default,Engine matched rules,4831208
+1,614,Default,Engine matched rules,2312334
+1,1408,Default,Engine matched rules,1636708
+1,7104,Default,Engine matched rules,5574000
+1,6851,Default,Engine matched rules,2653667
+1,1144,Default,Engine matched rules,1586042
+1,3943,Default,Engine matched rules,3765750
+1,1486,Default,Engine matched rules,1775666
+1,6955,Default,Engine matched rules,5698709
+1,968,Default,Engine matched rules,3115709
+1,2028,Default,Engine matched rules,2012416
+1,3657,Default,Engine matched rules,4930708
+1,1013,Default,Engine matched rules,2297209
+1,6499,Default,Engine matched rules,2927292
+1,812,Default,Engine matched rules,2544125
+1,3622,Default,Engine matched rules,2709458
+1,763,Default,Engine matched rules,1937750
+1,2181,Default,Engine matched rules,2614083
+1,4744,Default,Engine matched rules,2441750
+1,6867,Default,Engine matched rules,2331125
+1,2363,Default,Engine matched rules,1963667
+1,8858,Default,Engine matched rules,1996750
+1,1929,Default,Engine matched rules,177583
+1,5054,Default,Engine matched rules,5547416
+1,2961,Default,Engine matched rules,1267334
+1,1688,Default,Engine matched rules,1371667
+1,3078,Default,Engine matched rules,1523750
+1,6101,Default,Engine matched rules,2470709
+1,1596,Default,Engine matched rules,1588541
+1,8974,Default,Engine matched rules,2246625
+1,1028,Default,Engine matched rules,2225666
+1,976,Default,Engine matched rules,3447500
+1,3374,Default,Engine matched rules,2384000
+1,8133,Default,Engine matched rules,1766250
+1,8711,Default,Engine matched rules,3414125
+1,7005,Default,Engine matched rules,5240000
+1,5146,Default,Engine matched rules,2540334
+1,7628,Default,Engine matched rules,7120542
+1,7424,Default,Engine matched rules,3518625
+1,5924,Default,Engine matched rules,5620875
+1,4911,Default,Engine matched rules,7356375
+1,4070,Default,Engine matched rules,5964166
+1,2945,Default,Engine matched rules,1646208
+1,3999,Default,Engine matched rules,5473041
+1,1341,Default,Engine matched rules,1773875
+1,4919,Default,Engine matched rules,1964416
+1,8604,Default,Engine matched rules,6623500
+1,8111,Default,Engine matched rules,3832750
+1,5627,Default,Engine matched rules,7687167
+1,7353,Default,Engine matched rules,2472833
+1,4717,Default,Engine matched rules,3194958
+1,1199,Default,Engine matched rules,1942208
+1,1934,Default,Engine matched rules,657333
+1,8387,Default,Engine matched rules,4049667
+1,6850,Default,Engine matched rules,2165667
+1,2702,Default,Engine matched rules,4785958
+1,5604,Default,Engine matched rules,3434167
+1,2490,Default,Engine matched rules,1986417
+1,8011,Default,Engine matched rules,4812709
+1,6909,Default,Engine matched rules,5220208
+1,642,Default,Engine matched rules,1813542
+1,1271,Default,Engine matched rules,3855334
+1,5140,Default,Engine matched rules,2141833
+1,5572,Default,Engine matched rules,5348250
+1,5737,Default,Engine matched rules,4894166
+1,8137,Default,Engine matched rules,2156625
+1,7474,Default,Engine matched rules,3461959
+1,1126,Default,Engine matched rules,1851916
+1,1533,Default,Engine matched rules,3478000
+1,4422,Default,Engine matched rules,2245125
+1,7767,Default,Engine matched rules,1921208
+1,1064,Default,Engine matched rules,882584
+1,994,Default,Engine matched rules,1214666
+1,5072,Default,Engine matched rules,1964667
+1,7301,Default,Engine matched rules,6023458
+1,4662,Default,Engine matched rules,2616542
+1,6320,Default,Engine matched rules,2373458
+1,5685,Default,Engine matched rules,4174458
+1,369,Default,Engine matched rules,4057459
+1,7564,Default,Engine matched rules,6763042
+1,5823,Default,Engine matched rules,8082541
+1,2753,Default,Engine matched rules,5816375
+1,1918,Default,Engine matched rules,475459
+1,8088,Default,Engine matched rules,2814459
+1,965,Default,Engine matched rules,3679083
+1,3575,Default,Engine matched rules,6223542
+1,4709,Default,Engine matched rules,5723333
+1,2119,Default,Engine matched rules,2067417
+1,4056,Default,Engine matched rules,2275917
+1,6519,Default,Engine matched rules,2849541
+1,6405,Default,Engine matched rules,3237000
+1,8134,Default,Engine matched rules,2241375
+1,1320,Default,Engine matched rules,1543375
+1,2725,Default,Engine matched rules,5518041
+1,7359,Default,Engine matched rules,4596833
+1,6580,Default,Engine matched rules,5691583
+1,4552,Default,Engine matched rules,5711667
+1,2243,Default,Engine matched rules,2143084
+1,7053,Default,Engine matched rules,3824708
+1,4561,Default,Engine matched rules,6095625
+1,6804,Default,Engine matched rules,1836791
+1,5878,Default,Engine matched rules,2479584
+1,6233,Default,Engine matched rules,715458
+1,3780,Default,Engine matched rules,2261875
+1,2472,Default,Engine matched rules,6423417
+1,1359,Default,Engine matched rules,3684000
+1,2887,Default,Engine matched rules,2185083
+1,2478,Default,Engine matched rules,2210833
+1,3800,Default,Engine matched rules,2761750
+1,3822,Default,Engine matched rules,4595583
+1,197,Default,Engine matched rules,1893625
+1,7945,Default,Engine matched rules,3160083
+1,2987,Default,Engine matched rules,6879875
+1,4304,Default,Engine matched rules,2228542
+1,4619,Default,Engine matched rules,2613000
+1,67,Default,Engine matched rules,1434750
+1,2386,Default,Engine matched rules,1919459
+1,6864,Default,Engine matched rules,3996917
+1,8758,Default,Engine matched rules,6239084
+1,6049,Default,Engine matched rules,3794708
+1,5220,Default,Engine matched rules,8373833
+1,2056,Default,Engine matched rules,5244166
+1,8445,Default,Engine matched rules,3524542
+1,884,Default,Engine matched rules,1210375
+1,7481,Default,Engine matched rules,2806833
+1,6428,Default,Engine matched rules,5135416
+1,950,Default,Font shaping,5202875
+1,8313,Default,Font shaping,11792333
+1,3517,Default,Font shaping,18608125
+1,614,Default,Font shaping,7106958
+1,1408,Default,Font shaping,6217916
+1,7104,Default,Font shaping,12107334
+1,6851,Default,Font shaping,12227083
+1,1144,Default,Font shaping,5501792
+1,3943,Default,Font shaping,7716375
+1,1486,Default,Font shaping,5370583
+1,6955,Default,Font shaping,11216667
+1,968,Default,Font shaping,6300958
+1,2028,Default,Font shaping,9529834
+1,3657,Default,Font shaping,9136000
+1,1013,Default,Font shaping,7726292
+1,6499,Default,Font shaping,9973458
+1,812,Default,Font shaping,9273917
+1,3622,Default,Font shaping,9739208
+1,763,Default,Font shaping,6874333
+1,2181,Default,Font shaping,9077083
+1,4744,Default,Font shaping,9887959
+1,6867,Default,Font shaping,9824458
+1,2363,Default,Font shaping,10020375
+1,8858,Default,Font shaping,7044167
+1,1929,Default,Font shaping,520250
+1,5054,Default,Font shaping,10665584
+1,2961,Default,Font shaping,6306834
+1,1688,Default,Font shaping,5902166
+1,3078,Default,Font shaping,7200208
+1,6101,Default,Font shaping,10399292
+1,1596,Default,Font shaping,7103125
+1,8974,Default,Font shaping,9604167
+1,1028,Default,Font shaping,8053542
+1,976,Default,Font shaping,6853125
+1,3374,Default,Font shaping,11302750
+1,8133,Default,Font shaping,7996500
+1,8711,Default,Font shaping,6945667
+1,7005,Default,Font shaping,10021000
+1,5146,Default,Font shaping,9684917
+1,7628,Default,Font shaping,12847500
+1,7424,Default,Font shaping,6637417
+1,5924,Default,Font shaping,11367750
+1,4911,Default,Font shaping,12922250
+1,4070,Default,Font shaping,12900958
+1,2945,Default,Font shaping,6605917
+1,3999,Default,Font shaping,10222542
+1,1341,Default,Font shaping,7263709
+1,4919,Default,Font shaping,7702417
+1,8604,Default,Font shaping,11738333
+1,8111,Default,Font shaping,7858584
+1,5627,Default,Font shaping,13666250
+1,7353,Default,Font shaping,10225708
+1,4717,Default,Font shaping,12758083
+1,1199,Default,Font shaping,8044416
+1,1934,Default,Font shaping,1831625
+1,8387,Default,Font shaping,8244333
+1,6850,Default,Font shaping,9502792
+1,2702,Default,Font shaping,9025083
+1,5604,Default,Font shaping,14063875
+1,2490,Default,Font shaping,8347834
+1,8011,Default,Font shaping,9154667
+1,6909,Default,Font shaping,9577542
+1,642,Default,Font shaping,6841834
+1,1271,Default,Font shaping,7366833
+1,5140,Default,Font shaping,9081792
+1,5572,Default,Font shaping,10919583
+1,5737,Default,Font shaping,9607125
+1,8137,Default,Font shaping,9507250
+1,7474,Default,Font shaping,6652042
+1,1126,Default,Font shaping,5818541
+1,1533,Default,Font shaping,7124792
+1,4422,Default,Font shaping,8933708
+1,7767,Default,Font shaping,8532625
+1,1064,Default,Font shaping,3948250
+1,994,Default,Font shaping,5269666
+1,5072,Default,Font shaping,8964375
+1,7301,Default,Font shaping,11983750
+1,4662,Default,Font shaping,10076542
+1,6320,Default,Font shaping,9840750
+1,5685,Default,Font shaping,14113916
+1,369,Default,Font shaping,7547042
+1,7564,Default,Font shaping,12549791
+1,5823,Default,Font shaping,14645209
+1,2753,Default,Font shaping,11085834
+1,1918,Default,Font shaping,1794208
+1,8088,Default,Font shaping,5081250
+1,965,Default,Font shaping,8153792
+1,3575,Default,Font shaping,12167041
+1,4709,Default,Font shaping,11409666
+1,2119,Default,Font shaping,8938500
+1,4056,Default,Font shaping,9156917
+1,6519,Default,Font shaping,12012917
+1,6405,Default,Font shaping,12106666
+1,8134,Default,Font shaping,9042083
+1,1320,Default,Font shaping,6456458
+1,2725,Default,Font shaping,10294000
+1,7359,Default,Font shaping,9946500
+1,6580,Default,Font shaping,10677791
+1,4552,Default,Font shaping,10025667
+1,2243,Default,Font shaping,9393917
+1,7053,Default,Font shaping,6833458
+1,4561,Default,Font shaping,10947584
+1,6804,Default,Font shaping,8116750
+1,5878,Default,Font shaping,9649166
+1,6233,Default,Font shaping,2803917
+1,3780,Default,Font shaping,9054167
+1,2472,Default,Font shaping,11530833
+1,1359,Default,Font shaping,7388792
+1,2887,Default,Font shaping,9901625
+1,2478,Default,Font shaping,7688458
+1,3800,Default,Font shaping,12779125
+1,3822,Default,Font shaping,8240375
+1,197,Default,Font shaping,7441917
+1,7945,Default,Font shaping,12487125
+1,2987,Default,Font shaping,13940167
+1,4304,Default,Font shaping,8877875
+1,4619,Default,Font shaping,10318000
+1,67,Default,Font shaping,5993667
+1,2386,Default,Font shaping,7561000
+1,6864,Default,Font shaping,13365167
+1,8758,Default,Font shaping,11875083
+1,6049,Default,Font shaping,16146041
+1,5220,Default,Font shaping,15522583
+1,2056,Default,Font shaping,10318833
+1,8445,Default,Font shaping,13520125
+1,884,Default,Font shaping,4555042
+1,7481,Default,Font shaping,11700208
+1,6428,Default,Font shaping,9825291
+1,950,Default,Font + extraction,5689459
+1,8313,Default,Font + extraction,12572708
+1,3517,Default,Font + extraction,20732125
+1,614,Default,Font + extraction,7968375
+1,1408,Default,Font + extraction,6840375
+1,7104,Default,Font + extraction,12914416
+1,6851,Default,Font + extraction,12901500
+1,1144,Default,Font + extraction,6131500
+1,3943,Default,Font + extraction,8403959
+1,1486,Default,Font + extraction,5947333
+1,6955,Default,Font + extraction,11897375
+1,968,Default,Font + extraction,6916542
+1,2028,Default,Font + extraction,10255625
+1,3657,Default,Font + extraction,10179833
+1,1013,Default,Font + extraction,8278084
+1,6499,Default,Font + extraction,11067750
+1,812,Default,Font + extraction,9995083
+1,3622,Default,Font + extraction,10499542
+1,763,Default,Font + extraction,7387750
+1,2181,Default,Font + extraction,10099708
+1,4744,Default,Font + extraction,10843084
+1,6867,Default,Font + extraction,10806584
+1,2363,Default,Font + extraction,10872875
+1,8858,Default,Font + extraction,7775709
+1,1929,Default,Font + extraction,585500
+1,5054,Default,Font + extraction,11802959
+1,2961,Default,Font + extraction,6817292
+1,1688,Default,Font + extraction,6516959
+1,3078,Default,Font + extraction,7861333
+1,6101,Default,Font + extraction,11367792
+1,1596,Default,Font + extraction,7821958
+1,8974,Default,Font + extraction,10595083
+1,1028,Default,Font + extraction,8913667
+1,976,Default,Font + extraction,7751792
+1,3374,Default,Font + extraction,12158833
+1,8133,Default,Font + extraction,8892750
+1,8711,Default,Font + extraction,7383792
+1,7005,Default,Font + extraction,11142250
+1,5146,Default,Font + extraction,10575792
+1,7628,Default,Font + extraction,13903250
+1,7424,Default,Font + extraction,7346792
+1,5924,Default,Font + extraction,12790708
+1,4911,Default,Font + extraction,14488083
+1,4070,Default,Font + extraction,14098875
+1,2945,Default,Font + extraction,7299958
+1,3999,Default,Font + extraction,11035250
+1,1341,Default,Font + extraction,7960000
+1,4919,Default,Font + extraction,8468875
+1,8604,Default,Font + extraction,12849459
+1,8111,Default,Font + extraction,8761084
+1,5627,Default,Font + extraction,15053583
+1,7353,Default,Font + extraction,10980916
+1,4717,Default,Font + extraction,13731792
+1,1199,Default,Font + extraction,8933291
+1,1934,Default,Font + extraction,2030833
+1,8387,Default,Font + extraction,8905042
+1,6850,Default,Font + extraction,10376667
+1,2702,Default,Font + extraction,9751542
+1,5604,Default,Font + extraction,15426667
+1,2490,Default,Font + extraction,9255458
+1,8011,Default,Font + extraction,9887583
+1,6909,Default,Font + extraction,10542125
+1,642,Default,Font + extraction,7692000
+1,1271,Default,Font + extraction,8278833
+1,5140,Default,Font + extraction,9952708
+1,5572,Default,Font + extraction,11866000
+1,5737,Default,Font + extraction,10369750
+1,8137,Default,Font + extraction,10474584
+1,7474,Default,Font + extraction,7410875
+1,1126,Default,Font + extraction,6456375
+1,1533,Default,Font + extraction,7601958
+1,4422,Default,Font + extraction,9902125
+1,7767,Default,Font + extraction,9200708
+1,1064,Default,Font + extraction,4291958
+1,994,Default,Font + extraction,5797750
+1,5072,Default,Font + extraction,9498500
+1,7301,Default,Font + extraction,13280791
+1,4662,Default,Font + extraction,11143125
+1,6320,Default,Font + extraction,10612667
+1,5685,Default,Font + extraction,15635167
+1,369,Default,Font + extraction,8410041
+1,7564,Default,Font + extraction,13519417
+1,5823,Default,Font + extraction,16187209
+1,2753,Default,Font + extraction,12286458
+1,1918,Default,Font + extraction,2076000
+1,8088,Default,Font + extraction,5579375
+1,965,Default,Font + extraction,8993125
+1,3575,Default,Font + extraction,13374459
+1,4709,Default,Font + extraction,12679459
+1,2119,Default,Font + extraction,9509167
+1,4056,Default,Font + extraction,10048666
+1,6519,Default,Font + extraction,13286334
+1,6405,Default,Font + extraction,13087167
+1,8134,Default,Font + extraction,9677500
+1,1320,Default,Font + extraction,7049959
+1,2725,Default,Font + extraction,11279167
+1,7359,Default,Font + extraction,11196334
+1,6580,Default,Font + extraction,11682666
+1,4552,Default,Font + extraction,11243500
+1,2243,Default,Font + extraction,10143250
+1,7053,Default,Font + extraction,7486875
+1,4561,Default,Font + extraction,11972958
+1,6804,Default,Font + extraction,8821250
+1,5878,Default,Font + extraction,10327208
+1,6233,Default,Font + extraction,3374000
+1,3780,Default,Font + extraction,9905209
+1,2472,Default,Font + extraction,12809584
+1,1359,Default,Font + extraction,8043958
+1,2887,Default,Font + extraction,10925000
+1,2478,Default,Font + extraction,8477292
+1,3800,Default,Font + extraction,13873209
+1,3822,Default,Font + extraction,9215959
+1,197,Default,Font + extraction,8153458
+1,7945,Default,Font + extraction,13641542
+1,2987,Default,Font + extraction,15316167
+1,4304,Default,Font + extraction,9734458
+1,4619,Default,Font + extraction,11467958
+1,67,Default,Font + extraction,6697166
+1,2386,Default,Font + extraction,8269250
+1,6864,Default,Font + extraction,14745708
+1,8758,Default,Font + extraction,13219000
+1,6049,Default,Font + extraction,17654000
+1,5220,Default,Font + extraction,16847542
+1,2056,Default,Font + extraction,11165417
+1,8445,Default,Font + extraction,14819666
+1,884,Default,Font + extraction,4994083
+1,7481,Default,Font + extraction,12633375
+1,6428,Default,Font + extraction,10786250
+1,950,Quality,Engine matched rules,5726041
+1,8313,Quality,Engine matched rules,12255542
+1,3517,Quality,Engine matched rules,19778625
+1,614,Quality,Engine matched rules,7865666
+1,1408,Quality,Engine matched rules,6615208
+1,7104,Quality,Engine matched rules,11341000
+1,6851,Quality,Engine matched rules,12189958
+1,1144,Quality,Engine matched rules,6024791
+1,3943,Quality,Engine matched rules,7852667
+1,1486,Quality,Engine matched rules,6409084
+1,6955,Quality,Engine matched rules,11724000
+1,968,Quality,Engine matched rules,6657708
+1,2028,Quality,Engine matched rules,9052167
+1,3657,Quality,Engine matched rules,10322250
+1,1013,Quality,Engine matched rules,8717291
+1,6499,Quality,Engine matched rules,11165875
+1,812,Quality,Engine matched rules,11664583
+1,3622,Quality,Engine matched rules,10161250
+1,763,Quality,Engine matched rules,8527250
+1,2181,Quality,Engine matched rules,10007625
+1,4744,Quality,Engine matched rules,10438042
+1,6867,Quality,Engine matched rules,10399791
+1,2363,Quality,Engine matched rules,8551500
+1,8858,Quality,Engine matched rules,7647834
+1,1929,Quality,Engine matched rules,699791
+1,5054,Quality,Engine matched rules,11529542
+1,2961,Quality,Engine matched rules,5852750
+1,1688,Quality,Engine matched rules,6071167
+1,3078,Quality,Engine matched rules,7010250
+1,6101,Quality,Engine matched rules,10439750
+1,1596,Quality,Engine matched rules,7172125
+1,8974,Quality,Engine matched rules,9991083
+1,1028,Quality,Engine matched rules,10120083
+1,976,Quality,Engine matched rules,7388625
+1,3374,Quality,Engine matched rules,10598042
+1,8133,Quality,Engine matched rules,7970333
+1,8711,Quality,Engine matched rules,7126791
+1,7005,Quality,Engine matched rules,10115250
+1,5146,Quality,Engine matched rules,10846834
+1,7628,Quality,Engine matched rules,13862334
+1,7424,Quality,Engine matched rules,7480292
+1,5924,Quality,Engine matched rules,11822458
+1,4911,Quality,Engine matched rules,14676625
+1,4070,Quality,Engine matched rules,12618875
+1,2945,Quality,Engine matched rules,6211792
+1,3999,Quality,Engine matched rules,10705667
+1,1341,Quality,Engine matched rules,7637125
+1,4919,Quality,Engine matched rules,8221416
+1,8604,Quality,Engine matched rules,12988416
+1,8111,Quality,Engine matched rules,7889500
+1,5627,Quality,Engine matched rules,14992833
+1,7353,Quality,Engine matched rules,10748041
+1,4717,Quality,Engine matched rules,14212084
+1,1199,Quality,Engine matched rules,8629083
+1,1934,Quality,Engine matched rules,2383958
+1,8387,Quality,Engine matched rules,8201417
+1,6850,Quality,Engine matched rules,9424542
+1,2702,Quality,Engine matched rules,9475750
+1,5604,Quality,Engine matched rules,15022083
+1,2490,Quality,Engine matched rules,8667166
+1,8011,Quality,Engine matched rules,9189917
+1,6909,Quality,Engine matched rules,10286334
+1,642,Quality,Engine matched rules,7233917
+1,1271,Quality,Engine matched rules,8140834
+1,5140,Quality,Engine matched rules,9514000
+1,5572,Quality,Engine matched rules,11113666
+1,5737,Quality,Engine matched rules,9312208
+1,8137,Quality,Engine matched rules,19684417
+1,7474,Quality,Engine matched rules,16112834
+1,1126,Quality,Engine matched rules,17859041
+1,1533,Quality,Engine matched rules,11907208
+1,4422,Quality,Engine matched rules,17799916
+1,7767,Quality,Engine matched rules,11381959
+1,1064,Quality,Engine matched rules,4985500
+1,994,Quality,Engine matched rules,5922125
+1,5072,Quality,Engine matched rules,9170625
+1,7301,Quality,Engine matched rules,12755041
+1,4662,Quality,Engine matched rules,11671834
+1,6320,Quality,Engine matched rules,10346583
+1,5685,Quality,Engine matched rules,16611916
+1,369,Quality,Engine matched rules,8853375
+1,7564,Quality,Engine matched rules,14289833
+1,5823,Quality,Engine matched rules,16199709
+1,2753,Quality,Engine matched rules,11710333
+1,1918,Quality,Engine matched rules,2225458
+1,8088,Quality,Engine matched rules,5489959
+1,965,Quality,Engine matched rules,7909625
+1,3575,Quality,Engine matched rules,13929833
+1,4709,Quality,Engine matched rules,12692166
+1,2119,Quality,Engine matched rules,8366042
+1,4056,Quality,Engine matched rules,9842666
+1,6519,Quality,Engine matched rules,13316584
+1,6405,Quality,Engine matched rules,13050791
+1,8134,Quality,Engine matched rules,9519084
+1,1320,Quality,Engine matched rules,6955958
+1,2725,Quality,Engine matched rules,11137000
+1,7359,Quality,Engine matched rules,9948042
+1,6580,Quality,Engine matched rules,12102083
+1,4552,Quality,Engine matched rules,11556209
+1,2243,Quality,Engine matched rules,8712083
+1,7053,Quality,Engine matched rules,7506541
+1,4561,Quality,Engine matched rules,13030375
+1,6804,Quality,Engine matched rules,8400208
+1,5878,Quality,Engine matched rules,10872416
+1,6233,Quality,Engine matched rules,3261459
+1,3780,Quality,Engine matched rules,11045041
+1,2472,Quality,Engine matched rules,13678125
+1,1359,Quality,Engine matched rules,7790958
+1,2887,Quality,Engine matched rules,9998208
+1,2478,Quality,Engine matched rules,8654375
+1,3800,Quality,Engine matched rules,13294375
+1,3822,Quality,Engine matched rules,9952750
+1,197,Quality,Engine matched rules,10239708
+1,7945,Quality,Engine matched rules,12978834
+1,2987,Quality,Engine matched rules,15455375
+1,4304,Quality,Engine matched rules,9241167
+1,4619,Quality,Engine matched rules,14103000
+1,67,Quality,Engine matched rules,6141084
+1,2386,Quality,Engine matched rules,8123958
+1,6864,Quality,Engine matched rules,15568917
+1,8758,Quality,Engine matched rules,14966875
+1,6049,Quality,Engine matched rules,17951666
+1,5220,Quality,Engine matched rules,17122375
+1,2056,Quality,Engine matched rules,11128166
+1,8445,Quality,Engine matched rules,15792333
+1,884,Quality,Engine matched rules,4951000
+1,7481,Quality,Engine matched rules,11729875
+1,6428,Quality,Engine matched rules,10737208
+1,950,Quality,Font shaping,2029084
+1,8313,Quality,Font shaping,4414875
+1,3517,Quality,Font shaping,7000459
+1,614,Quality,Font shaping,2751209
+1,1408,Quality,Font shaping,2453042
+1,7104,Quality,Font shaping,4009667
+1,6851,Quality,Font shaping,4148959
+1,1144,Quality,Font shaping,2116917
+1,3943,Quality,Font shaping,2781333
+1,1486,Quality,Font shaping,2210791
+1,6955,Quality,Font shaping,4296917
+1,968,Quality,Font shaping,2344000
+1,2028,Quality,Font shaping,3223000
+1,3657,Quality,Font shaping,3672084
+1,1013,Quality,Font shaping,3094875
+1,6499,Quality,Font shaping,4184833
+1,812,Quality,Font shaping,4074750
+1,3622,Quality,Font shaping,3565000
+1,763,Quality,Font shaping,2892625
+1,2181,Quality,Font shaping,3488583
+1,4744,Quality,Font shaping,3777292
+1,6867,Quality,Font shaping,3697208
+1,2363,Quality,Font shaping,2997667
+1,8858,Quality,Font shaping,2760000
+1,1929,Quality,Font shaping,272000
+1,5054,Quality,Font shaping,3998708
+1,2961,Quality,Font shaping,2068666
+1,1688,Quality,Font shaping,2110959
+1,3078,Quality,Font shaping,2499292
+1,6101,Quality,Font shaping,3596792
+1,1596,Quality,Font shaping,2483291
+1,8974,Quality,Font shaping,3397209
+1,1028,Quality,Font shaping,3424250
+1,976,Quality,Font shaping,2505875
+1,3374,Quality,Font shaping,3605375
+1,8133,Quality,Font shaping,2701167
+1,8711,Quality,Font shaping,2454292
+1,7005,Quality,Font shaping,3541416
+1,5146,Quality,Font shaping,3872417
+1,7628,Quality,Font shaping,5247667
+1,7424,Quality,Font shaping,2706958
+1,5924,Quality,Font shaping,4267292
+1,4911,Quality,Font shaping,5589125
+1,4070,Quality,Font shaping,4462666
+1,2945,Quality,Font shaping,2214625
+1,3999,Quality,Font shaping,3842041
+1,1341,Quality,Font shaping,2945542
+1,4919,Quality,Font shaping,3137750
+1,8604,Quality,Font shaping,4693750
+1,8111,Quality,Font shaping,2843291
+1,5627,Quality,Font shaping,5299167
+1,7353,Quality,Font shaping,4297875
+1,4717,Quality,Font shaping,4931583
+1,1199,Quality,Font shaping,3048667
+1,1934,Quality,Font shaping,867000
+1,8387,Quality,Font shaping,2997958
+1,6850,Quality,Font shaping,3516166
+1,2702,Quality,Font shaping,3491667
+1,5604,Quality,Font shaping,5189125
+1,2490,Quality,Font shaping,3092916
+1,8011,Quality,Font shaping,3252792
+1,6909,Quality,Font shaping,3839333
+1,642,Quality,Font shaping,2751916
+1,1271,Quality,Font shaping,2939875
+1,5140,Quality,Font shaping,3326958
+1,5572,Quality,Font shaping,3926250
+1,5737,Quality,Font shaping,3499417
+1,8137,Quality,Font shaping,3572750
+1,7474,Quality,Font shaping,2514334
+1,1126,Quality,Font shaping,2623833
+1,1533,Quality,Font shaping,2592083
+1,4422,Quality,Font shaping,3512042
+1,7767,Quality,Font shaping,3114500
+1,1064,Quality,Font shaping,1336083
+1,994,Quality,Font shaping,1970833
+1,5072,Quality,Font shaping,3181333
+1,7301,Quality,Font shaping,4708750
+1,4662,Quality,Font shaping,4249333
+1,6320,Quality,Font shaping,3760917
+1,5685,Quality,Font shaping,5823375
+1,369,Quality,Font shaping,3067292
+1,7564,Quality,Font shaping,5180000
+1,5823,Quality,Font shaping,5749541
+1,2753,Quality,Font shaping,4012125
+1,1918,Quality,Font shaping,738625
+1,8088,Quality,Font shaping,2158625
+1,965,Quality,Font shaping,2802500
+1,3575,Quality,Font shaping,4659708
+1,4709,Quality,Font shaping,4560167
+1,2119,Quality,Font shaping,3065042
+1,4056,Quality,Font shaping,3386667
+1,6519,Quality,Font shaping,4538084
+1,6405,Quality,Font shaping,4447917
+1,8134,Quality,Font shaping,3155459
+1,1320,Quality,Font shaping,2508042
+1,2725,Quality,Font shaping,3822000
+1,7359,Quality,Font shaping,3471708
+1,6580,Quality,Font shaping,4273917
+1,4552,Quality,Font shaping,4120250
+1,2243,Quality,Font shaping,3080542
+1,7053,Quality,Font shaping,2637875
+1,4561,Quality,Font shaping,4274541
+1,6804,Quality,Font shaping,3053917
+1,5878,Quality,Font shaping,4255708
+1,6233,Quality,Font shaping,1343875
+1,3780,Quality,Font shaping,3863375
+1,2472,Quality,Font shaping,4855208
+1,1359,Quality,Font shaping,2962166
+1,2887,Quality,Font shaping,3379625
+1,2478,Quality,Font shaping,3582416
+1,3800,Quality,Font shaping,4234792
+1,3822,Quality,Font shaping,3358417
+1,197,Quality,Font shaping,3268709
+1,7945,Quality,Font shaping,4994791
+1,2987,Quality,Font shaping,5295125
+1,4304,Quality,Font shaping,3296875
+1,4619,Quality,Font shaping,4913000
+1,67,Quality,Font shaping,2208709
+1,2386,Quality,Font shaping,2950042
+1,6864,Quality,Font shaping,5592458
+1,8758,Quality,Font shaping,4765666
+1,6049,Quality,Font shaping,6839791
+1,5220,Quality,Font shaping,5809042
+1,2056,Quality,Font shaping,4295125
+1,8445,Quality,Font shaping,5830542
+1,884,Quality,Font shaping,1788750
+1,7481,Quality,Font shaping,4406375
+1,6428,Quality,Font shaping,4182000
+1,950,Quality,Font + extraction,2634125
+1,8313,Quality,Font + extraction,5643500
+1,3517,Quality,Font + extraction,9627708
+1,614,Quality,Font + extraction,3546292
+1,1408,Quality,Font + extraction,3035833
+1,7104,Quality,Font + extraction,5145958
+1,6851,Quality,Font + extraction,5671833
+1,1144,Quality,Font + extraction,2717334
+1,3943,Quality,Font + extraction,3625583
+1,1486,Quality,Font + extraction,2841084
+1,6955,Quality,Font + extraction,5869375
+1,968,Quality,Font + extraction,3120084
+1,2028,Quality,Font + extraction,4231667
+1,3657,Quality,Font + extraction,4772500
+1,1013,Quality,Font + extraction,4077375
+1,6499,Quality,Font + extraction,5346917
+1,812,Quality,Font + extraction,5166292
+1,3622,Quality,Font + extraction,4552125
+1,763,Quality,Font + extraction,3880250
+1,2181,Quality,Font + extraction,4466708
+1,4744,Quality,Font + extraction,4864417
+1,6867,Quality,Font + extraction,4763625
+1,2363,Quality,Font + extraction,4162000
+1,8858,Quality,Font + extraction,3550792
+1,1929,Quality,Font + extraction,336333
+1,5054,Quality,Font + extraction,5279709
+1,2961,Quality,Font + extraction,2707041
+1,1688,Quality,Font + extraction,2838916
+1,3078,Quality,Font + extraction,3351667
+1,6101,Quality,Font + extraction,4783292
+1,1596,Quality,Font + extraction,3586667
+1,8974,Quality,Font + extraction,4699166
+1,1028,Quality,Font + extraction,4716209
+1,976,Quality,Font + extraction,3339583
+1,3374,Quality,Font + extraction,4922542
+1,8133,Quality,Font + extraction,3828209
+1,8711,Quality,Font + extraction,3367417
+1,7005,Quality,Font + extraction,4605541
+1,5146,Quality,Font + extraction,5059583
+1,7628,Quality,Font + extraction,6370333
+1,7424,Quality,Font + extraction,3358208
+1,5924,Quality,Font + extraction,5514750
+1,4911,Quality,Font + extraction,6528958
+1,4070,Quality,Font + extraction,5596875
+1,2945,Quality,Font + extraction,2804542
+1,3999,Quality,Font + extraction,5089125
+1,1341,Quality,Font + extraction,3336791
+1,4919,Quality,Font + extraction,3825875
+1,8604,Quality,Font + extraction,6238542
+1,8111,Quality,Font + extraction,3576792
+1,5627,Quality,Font + extraction,6587167
+1,7353,Quality,Font + extraction,4866875
+1,4717,Quality,Font + extraction,6334042
+1,1199,Quality,Font + extraction,3836625
+1,1934,Quality,Font + extraction,1116208
+1,8387,Quality,Font + extraction,4029583
+1,6850,Quality,Font + extraction,4247375
+1,2702,Quality,Font + extraction,4143708
+1,5604,Quality,Font + extraction,6554667
+1,2490,Quality,Font + extraction,4098667
+1,8011,Quality,Font + extraction,4127208
+1,6909,Quality,Font + extraction,4572125
+1,642,Quality,Font + extraction,3214000
+1,1271,Quality,Font + extraction,3833833
+1,5140,Quality,Font + extraction,4383792
+1,5572,Quality,Font + extraction,4874333
+1,5737,Quality,Font + extraction,4159417
+1,8137,Quality,Font + extraction,4709083
+1,7474,Quality,Font + extraction,3273750
+1,1126,Quality,Font + extraction,3272875
+1,1533,Quality,Font + extraction,3177583
+1,4422,Quality,Font + extraction,4404125
+1,7767,Quality,Font + extraction,4057084
+1,1064,Quality,Font + extraction,1572375
+1,994,Quality,Font + extraction,2447792
+1,5072,Quality,Font + extraction,3883750
+1,7301,Quality,Font + extraction,5827500
+1,4662,Quality,Font + extraction,5276667
+1,6320,Quality,Font + extraction,4545834
+1,5685,Quality,Font + extraction,7535375
+1,369,Quality,Font + extraction,3900417
+1,7564,Quality,Font + extraction,6100834
+1,5823,Quality,Font + extraction,7435625
+1,2753,Quality,Font + extraction,5004167
+1,1918,Quality,Font + extraction,915708
+1,8088,Quality,Font + extraction,2416958
+1,965,Quality,Font + extraction,3711000
+1,3575,Quality,Font + extraction,6009667
+1,4709,Quality,Font + extraction,5576917
+1,2119,Quality,Font + extraction,3669708
+1,4056,Quality,Font + extraction,4241792
+1,6519,Quality,Font + extraction,5630584
+1,6405,Quality,Font + extraction,5539083
+1,8134,Quality,Font + extraction,3989334
+1,1320,Quality,Font + extraction,2942417
+1,2725,Quality,Font + extraction,4818459
+1,7359,Quality,Font + extraction,4337542
+1,6580,Quality,Font + extraction,5239500
+1,4552,Quality,Font + extraction,5127917
+1,2243,Quality,Font + extraction,3718375
+1,7053,Quality,Font + extraction,3318583
+1,4561,Quality,Font + extraction,5303958
+1,6804,Quality,Font + extraction,3560208
+1,5878,Quality,Font + extraction,4852625
+1,6233,Quality,Font + extraction,1423750
+1,3780,Quality,Font + extraction,4481666
+1,2472,Quality,Font + extraction,5748334
+1,1359,Quality,Font + extraction,3529167
+1,2887,Quality,Font + extraction,3953958
+1,2478,Quality,Font + extraction,3830833
+1,3800,Quality,Font + extraction,5083833
+1,3822,Quality,Font + extraction,4305375
+1,197,Quality,Font + extraction,3718917
+1,7945,Quality,Font + extraction,5672458
+1,2987,Quality,Font + extraction,6323500
+1,4304,Quality,Font + extraction,4041041
+1,4619,Quality,Font + extraction,5322292
+1,67,Quality,Font + extraction,2596334
+1,2386,Quality,Font + extraction,3407084
+1,6864,Quality,Font + extraction,6682583
+1,8758,Quality,Font + extraction,5428625
+1,6049,Quality,Font + extraction,7873416
+1,5220,Quality,Font + extraction,7255625
+1,2056,Quality,Font + extraction,4959708
+1,8445,Quality,Font + extraction,6737167
+1,884,Quality,Font + extraction,2278917
+1,7481,Quality,Font + extraction,5322416
+1,6428,Quality,Font + extraction,4763791
+1,950,All,Engine matched rules,7745250
+1,8313,All,Engine matched rules,14146125
+1,3517,All,Engine matched rules,22705583
+1,614,All,Engine matched rules,9093375
+1,1408,All,Engine matched rules,7636084
+1,7104,All,Engine matched rules,15897666
+1,6851,All,Engine matched rules,13653166
+1,1144,All,Engine matched rules,7024167
+1,3943,All,Engine matched rules,10831625
+1,1486,All,Engine matched rules,7336250
+1,6955,All,Engine matched rules,16038000
+1,968,All,Engine matched rules,9277417
+1,2028,All,Engine matched rules,10289584
+1,3657,All,Engine matched rules,14243042
+1,1013,All,Engine matched rules,10160834
+1,6499,All,Engine matched rules,13453125
+1,812,All,Engine matched rules,13035000
+1,3622,All,Engine matched rules,11888875
+1,763,All,Engine matched rules,9865083
+1,2181,All,Engine matched rules,11556584
+1,4744,All,Engine matched rules,11920417
+1,6867,All,Engine matched rules,11743875
+1,2363,All,Engine matched rules,9749792
+1,8858,All,Engine matched rules,8982417
+1,1929,All,Engine matched rules,833291
+1,5054,All,Engine matched rules,15979541
+1,2961,All,Engine matched rules,6614667
+1,1688,All,Engine matched rules,6701292
+1,3078,All,Engine matched rules,7915292
+1,6101,All,Engine matched rules,11684291
+1,1596,All,Engine matched rules,8162416
+1,8974,All,Engine matched rules,11278375
+1,1028,All,Engine matched rules,11310584
+1,976,All,Engine matched rules,10006834
+1,3374,All,Engine matched rules,12129667
+1,8133,All,Engine matched rules,8956417
+1,8711,All,Engine matched rules,9725334
+1,7005,All,Engine matched rules,14692584
+1,5146,All,Engine matched rules,12697167
+1,7628,All,Engine matched rules,19380583
+1,7424,All,Engine matched rules,10030250
+1,5924,All,Engine matched rules,16441792
+1,4911,All,Engine matched rules,20713667
+1,4070,All,Engine matched rules,17139625
+1,2945,All,Engine matched rules,7249000
+1,3999,All,Engine matched rules,15086292
+1,1341,All,Engine matched rules,8695375
+1,4919,All,Engine matched rules,9389875
+1,8604,All,Engine matched rules,18488125
+1,8111,All,Engine matched rules,11134250
+1,5627,All,Engine matched rules,21167375
+1,7353,All,Engine matched rules,11970041
+1,4717,All,Engine matched rules,15973667
+1,1199,All,Engine matched rules,9662125
+1,1934,All,Engine matched rules,2856417
+1,8387,All,Engine matched rules,11270250
+1,6850,All,Engine matched rules,10924333
+1,2702,All,Engine matched rules,13083500
+1,5604,All,Engine matched rules,16929375
+1,2490,All,Engine matched rules,9797875
+1,8011,All,Engine matched rules,12937375
+1,6909,All,Engine matched rules,14350000
+1,642,All,Engine matched rules,8252667
+1,1271,All,Engine matched rules,11123417
+1,5140,All,Engine matched rules,10688542
+1,5572,All,Engine matched rules,15022500
+1,5737,All,Engine matched rules,13296375
+1,8137,All,Engine matched rules,10938750
+1,7474,All,Engine matched rules,10065667
+1,1126,All,Engine matched rules,8741209
+1,1533,All,Engine matched rules,9824583
+1,4422,All,Engine matched rules,11041166
+1,7767,All,Engine matched rules,9844208
+1,1064,All,Engine matched rules,4082792
+1,994,All,Engine matched rules,6205959
+1,5072,All,Engine matched rules,10170292
+1,7301,All,Engine matched rules,17384708
+1,4662,All,Engine matched rules,12899708
+1,6320,All,Engine matched rules,11934500
+1,5685,All,Engine matched rules,18897250
+1,369,All,Engine matched rules,11965000
+1,7564,All,Engine matched rules,19253542
+1,5823,All,Engine matched rules,22342000
+1,2753,All,Engine matched rules,16458166
+1,1918,All,Engine matched rules,2348750
+1,8088,All,Engine matched rules,7776334
+1,965,All,Engine matched rules,11050334
+1,3575,All,Engine matched rules,18519375
+1,4709,All,Engine matched rules,17230709
+1,2119,All,Engine matched rules,9953209
+1,4056,All,Engine matched rules,10985583
+1,6519,All,Engine matched rules,14786084
+1,6405,All,Engine matched rules,14699958
+1,8134,All,Engine matched rules,10675625
+1,1320,All,Engine matched rules,7686583
+1,2725,All,Engine matched rules,15479666
+1,7359,All,Engine matched rules,13631458
+1,6580,All,Engine matched rules,16559375
+1,4552,All,Engine matched rules,16182459
+1,2243,All,Engine matched rules,10008459
+1,7053,All,Engine matched rules,10675708
+1,4561,All,Engine matched rules,17242209
+1,6804,All,Engine matched rules,9554625
+1,5878,All,Engine matched rules,12622166
+1,6233,All,Engine matched rules,3735459
+1,3780,All,Engine matched rules,11728708
+1,2472,All,Engine matched rules,18525084
+1,1359,All,Engine matched rules,10820042
+1,2887,All,Engine matched rules,10413000
+1,2478,All,Engine matched rules,10103042
+1,3800,All,Engine matched rules,14063375
+1,3822,All,Engine matched rules,13078541
+1,197,All,Engine matched rules,9404833
+1,7945,All,Engine matched rules,14588417
+1,2987,All,Engine matched rules,20561167
+1,4304,All,Engine matched rules,10498750
+1,4619,All,Engine matched rules,13725958
+1,67,All,Engine matched rules,6687167
+1,2386,All,Engine matched rules,9247750
+1,6864,All,Engine matched rules,17963125
+1,8758,All,Engine matched rules,18044250
+1,6049,All,Engine matched rules,20247584
+1,5220,All,Engine matched rules,23622292
+1,2056,All,Engine matched rules,15657750
+1,8445,All,Engine matched rules,18200000
+1,884,All,Engine matched rules,5718708
+1,7481,All,Engine matched rules,13712166
+1,6428,All,Engine matched rules,15128125
+1,950,All,Font shaping,6519583
+1,8313,All,Font shaping,14260125
+1,3517,All,Font shaping,22611000
+1,614,All,Font shaping,8868750
+1,1408,All,Font shaping,7610542
+1,7104,All,Font shaping,14526750
+1,6851,All,Font shaping,14496041
+1,1144,All,Font shaping,6735916
+1,3943,All,Font shaping,9497917
+1,1486,All,Font shaping,6778834
+1,6955,All,Font shaping,13428916
+1,968,All,Font shaping,7630792
+1,2028,All,Font shaping,11377958
+1,3657,All,Font shaping,11420708
+1,1013,All,Font shaping,9527000
+1,6499,All,Font shaping,12470166
+1,812,All,Font shaping,11655500
+1,3622,All,Font shaping,11864708
+1,763,All,Font shaping,8542042
+1,2181,All,Font shaping,11237334
+1,4744,All,Font shaping,12082958
+1,6867,All,Font shaping,12006375
+1,2363,All,Font shaping,11776875
+1,8858,All,Font shaping,8568792
+1,1929,All,Font shaping,700458
+1,5054,All,Font shaping,12979709
+1,2961,All,Font shaping,7497875
+1,1688,All,Font shaping,7137417
+1,3078,All,Font shaping,8698125
+1,6101,All,Font shaping,12716334
+1,1596,All,Font shaping,8681875
+1,8974,All,Font shaping,11714916
+1,1028,All,Font shaping,10199875
+1,976,All,Font shaping,8394833
+1,3374,All,Font shaping,13311625
+1,8133,All,Font shaping,9736916
+1,8711,All,Font shaping,8351292
+1,7005,All,Font shaping,12292875
+1,5146,All,Font shaping,12192417
+1,7628,All,Font shaping,15804417
+1,7424,All,Font shaping,8186042
+1,5924,All,Font shaping,14108667
+1,4911,All,Font shaping,16467792
+1,4070,All,Font shaping,15475667
+1,2945,All,Font shaping,7893708
+1,3999,All,Font shaping,12514167
+1,1341,All,Font shaping,8668959
+1,4919,All,Font shaping,9594500
+1,8604,All,Font shaping,14693417
+1,8111,All,Font shaping,9886667
+1,5627,All,Font shaping,16931875
+1,7353,All,Font shaping,12324208
+1,4717,All,Font shaping,15482334
+1,1199,All,Font shaping,9941000
+1,1934,All,Font shaping,2355458
+1,8387,All,Font shaping,10122458
+1,6850,All,Font shaping,11411000
+1,2702,All,Font shaping,11049333
+1,5604,All,Font shaping,17158167
+1,2490,All,Font shaping,10356958
+1,8011,All,Font shaping,11015417
+1,6909,All,Font shaping,11769583
+1,642,All,Font shaping,8390041
+1,1271,All,Font shaping,9268584
+1,5140,All,Font shaping,10954166
+1,5572,All,Font shaping,13160792
+1,5737,All,Font shaping,11510208
+1,8137,All,Font shaping,11603292
+1,7474,All,Font shaping,8301167
+1,1126,All,Font shaping,7417792
+1,1533,All,Font shaping,8751791
+1,4422,All,Font shaping,10808125
+1,7767,All,Font shaping,10307500
+1,1064,All,Font shaping,4608500
+1,994,All,Font shaping,6578917
+1,5072,All,Font shaping,10536791
+1,7301,All,Font shaping,14768209
+1,4662,All,Font shaping,12418958
+1,6320,All,Font shaping,12086084
+1,5685,All,Font shaping,17483792
+1,369,All,Font shaping,9190417
+1,7564,All,Font shaping,15294167
+1,5823,All,Font shaping,18210042
+1,2753,All,Font shaping,13658541
+1,1918,All,Font shaping,2251958
+1,8088,All,Font shaping,6130750
+1,965,All,Font shaping,9943542
+1,3575,All,Font shaping,15024750
+1,4709,All,Font shaping,14226333
+1,2119,All,Font shaping,10567833
+1,4056,All,Font shaping,11208958
+1,6519,All,Font shaping,14797667
+1,6405,All,Font shaping,14922375
+1,8134,All,Font shaping,10755667
+1,1320,All,Font shaping,7785041
+1,2725,All,Font shaping,12592500
+1,7359,All,Font shaping,12077208
+1,6580,All,Font shaping,13141292
+1,4552,All,Font shaping,12594250
+1,2243,All,Font shaping,11053917
+1,7053,All,Font shaping,8346959
+1,4561,All,Font shaping,13457000
+1,6804,All,Font shaping,9866875
+1,5878,All,Font shaping,11730375
+1,6233,All,Font shaping,3634125
+1,3780,All,Font shaping,11213916
+1,2472,All,Font shaping,14520417
+1,1359,All,Font shaping,9117542
+1,2887,All,Font shaping,11797875
+1,2478,All,Font shaping,9687042
+1,3800,All,Font shaping,15144292
+1,3822,All,Font shaping,10147333
+1,197,All,Font shaping,9310250
+1,7945,All,Font shaping,15277459
+1,2987,All,Font shaping,17055417
+1,4304,All,Font shaping,10582375
+1,4619,All,Font shaping,12809375
+1,67,All,Font shaping,7360708
+1,2386,All,Font shaping,9246708
+1,6864,All,Font shaping,16656458
+1,8758,All,Font shaping,14477917
+1,6049,All,Font shaping,20177166
+1,5220,All,Font shaping,19038667
+1,2056,All,Font shaping,12738792
+1,8445,All,Font shaping,16834000
+1,884,All,Font shaping,5584542
+1,7481,All,Font shaping,14240375
+1,6428,All,Font shaping,12046833
+1,950,All,Font + extraction,7064583
+1,8313,All,Font + extraction,15464000
+1,3517,All,Font + extraction,24663417
+1,614,All,Font + extraction,9846292
+1,1408,All,Font + extraction,8154417
+1,7104,All,Font + extraction,15527958
+1,6851,All,Font + extraction,15695542
+1,1144,All,Font + extraction,7314417
+1,3943,All,Font + extraction,10296125
+1,1486,All,Font + extraction,7260833
+1,6955,All,Font + extraction,14534292
+1,968,All,Font + extraction,8470625
+1,2028,All,Font + extraction,12292625
+1,3657,All,Font + extraction,12470583
+1,1013,All,Font + extraction,10405500
+1,6499,All,Font + extraction,13742833
+1,812,All,Font + extraction,12570416
+1,3622,All,Font + extraction,12786208
+1,763,All,Font + extraction,9226625
+1,2181,All,Font + extraction,12298208
+1,4744,All,Font + extraction,13021750
+1,6867,All,Font + extraction,13434667
+1,2363,All,Font + extraction,12803958
+1,8858,All,Font + extraction,9417000
+1,1929,All,Font + extraction,758833
+1,5054,All,Font + extraction,14061250
+1,2961,All,Font + extraction,8314000
+1,1688,All,Font + extraction,7822542
+1,3078,All,Font + extraction,9350708
+1,6101,All,Font + extraction,13689541
+1,1596,All,Font + extraction,9307708
+1,8974,All,Font + extraction,12783375
+1,1028,All,Font + extraction,11172917
+1,976,All,Font + extraction,9049209
+1,3374,All,Font + extraction,14358292
+1,8133,All,Font + extraction,10498917
+1,8711,All,Font + extraction,8936125
+1,7005,All,Font + extraction,13121250
+1,5146,All,Font + extraction,12952416
+1,7628,All,Font + extraction,16981417
+1,7424,All,Font + extraction,8908417
+1,5924,All,Font + extraction,15004167
+1,4911,All,Font + extraction,17773125
+1,4070,All,Font + extraction,16659292
+1,2945,All,Font + extraction,8890000
+1,3999,All,Font + extraction,13399958
+1,1341,All,Font + extraction,9408875
+1,4919,All,Font + extraction,10324708
+1,8604,All,Font + extraction,15453750
+1,8111,All,Font + extraction,10310542
+1,5627,All,Font + extraction,18267292
+1,7353,All,Font + extraction,13477084
+1,4717,All,Font + extraction,16782000
+1,1199,All,Font + extraction,10594542
+1,1934,All,Font + extraction,2566000
+1,8387,All,Font + extraction,10856792
+1,6850,All,Font + extraction,12354000
+1,2702,All,Font + extraction,11823042
+1,5604,All,Font + extraction,18373875
+1,2490,All,Font + extraction,10962084
+1,8011,All,Font + extraction,11797292
+1,6909,All,Font + extraction,12583833
+1,642,All,Font + extraction,9033375
+1,1271,All,Font + extraction,10113500
+1,5140,All,Font + extraction,11845000
+1,5572,All,Font + extraction,14229500
+1,5737,All,Font + extraction,12556792
+1,8137,All,Font + extraction,12695958
+1,7474,All,Font + extraction,8812083
+1,1126,All,Font + extraction,8109250
+1,1533,All,Font + extraction,9161666
+1,4422,All,Font + extraction,11719333
+1,7767,All,Font + extraction,11065292
+1,1064,All,Font + extraction,5072208
+1,994,All,Font + extraction,6928625
+1,5072,All,Font + extraction,11432875
+1,7301,All,Font + extraction,16049875
+1,4662,All,Font + extraction,13499958
+1,6320,All,Font + extraction,12899666
+1,5685,All,Font + extraction,19028334
+1,369,All,Font + extraction,9942583
+1,7564,All,Font + extraction,16732541
+1,5823,All,Font + extraction,19667875
+1,2753,All,Font + extraction,14496542
+1,1918,All,Font + extraction,2635083
+1,8088,All,Font + extraction,6710833
+1,965,All,Font + extraction,10702750
+1,3575,All,Font + extraction,16229292
+1,4709,All,Font + extraction,15350791
+1,2119,All,Font + extraction,11246750
+1,4056,All,Font + extraction,12058167
+1,6519,All,Font + extraction,15837750
+1,6405,All,Font + extraction,15659208
+1,8134,All,Font + extraction,11567208
+1,1320,All,Font + extraction,8378167
+1,2725,All,Font + extraction,13731417
+1,7359,All,Font + extraction,13190333
+1,6580,All,Font + extraction,14256209
+1,4552,All,Font + extraction,13606084
+1,2243,All,Font + extraction,11731083
+1,7053,All,Font + extraction,9098542
+1,4561,All,Font + extraction,14576417
+1,6804,All,Font + extraction,10522667
+1,5878,All,Font + extraction,12713708
+1,6233,All,Font + extraction,3756834
+1,3780,All,Font + extraction,12250125
+1,2472,All,Font + extraction,15728500
+1,1359,All,Font + extraction,9779916
+1,2887,All,Font + extraction,12664750
+1,2478,All,Font + extraction,10293667
+1,3800,All,Font + extraction,16283208
+1,3822,All,Font + extraction,11021250
+1,197,All,Font + extraction,9980083
+1,7945,All,Font + extraction,16389375
+1,2987,All,Font + extraction,18301042
+1,4304,All,Font + extraction,11604625
+1,4619,All,Font + extraction,14002500
+1,67,All,Font + extraction,7811916
+1,2386,All,Font + extraction,9827541
+1,6864,All,Font + extraction,18022334
+1,8758,All,Font + extraction,15603917
+1,6049,All,Font + extraction,21571709
+1,5220,All,Font + extraction,20386333
+1,2056,All,Font + extraction,13877666
+1,8445,All,Font + extraction,18156417
+1,884,All,Font + extraction,6096209
+1,7481,All,Font + extraction,15112542
+1,6428,All,Font + extraction,13032917
+2,950,All,Font + extraction,6858875
+2,8313,All,Font + extraction,15398458
+2,3517,All,Font + extraction,24458000
+2,614,All,Font + extraction,9771291
+2,1408,All,Font + extraction,8399375
+2,7104,All,Font + extraction,15503709
+2,6851,All,Font + extraction,15778000
+2,1144,All,Font + extraction,7392417
+2,3943,All,Font + extraction,10038459
+2,1486,All,Font + extraction,7370208
+2,6955,All,Font + extraction,14351625
+2,968,All,Font + extraction,8339208
+2,2028,All,Font + extraction,12271625
+2,3657,All,Font + extraction,12425708
+2,1013,All,Font + extraction,10353417
+2,6499,All,Font + extraction,13602500
+2,812,All,Font + extraction,12559750
+2,3622,All,Font + extraction,12784833
+2,763,All,Font + extraction,9167916
+2,2181,All,Font + extraction,12112875
+2,4744,All,Font + extraction,13058666
+2,6867,All,Font + extraction,12951667
+2,2363,All,Font + extraction,12662417
+2,8858,All,Font + extraction,9240167
+2,1929,All,Font + extraction,742500
+2,5054,All,Font + extraction,14043666
+2,2961,All,Font + extraction,8374750
+2,1688,All,Font + extraction,7716500
+2,3078,All,Font + extraction,9378208
+2,6101,All,Font + extraction,13571167
+2,1596,All,Font + extraction,9426917
+2,8974,All,Font + extraction,12805750
+2,1028,All,Font + extraction,11037125
+2,976,All,Font + extraction,9102250
+2,3374,All,Font + extraction,14161334
+2,8133,All,Font + extraction,10443583
+2,8711,All,Font + extraction,9045250
+2,7005,All,Font + extraction,13269166
+2,5146,All,Font + extraction,12996167
+2,7628,All,Font + extraction,16848666
+2,7424,All,Font + extraction,8776417
+2,5924,All,Font + extraction,15099625
+2,4911,All,Font + extraction,17710625
+2,4070,All,Font + extraction,16561375
+2,2945,All,Font + extraction,8679083
+2,3999,All,Font + extraction,13523375
+2,1341,All,Font + extraction,9334958
+2,4919,All,Font + extraction,10308166
+2,8604,All,Font + extraction,15698667
+2,8111,All,Font + extraction,10428917
+2,5627,All,Font + extraction,18346333
+2,7353,All,Font + extraction,13425250
+2,4717,All,Font + extraction,16766459
+2,1199,All,Font + extraction,10700584
+2,1934,All,Font + extraction,2548458
+2,8387,All,Font + extraction,10784459
+2,6850,All,Font + extraction,12573458
+2,2702,All,Font + extraction,11792833
+2,5604,All,Font + extraction,18726666
+2,2490,All,Font + extraction,11073083
+2,8011,All,Font + extraction,11720417
+2,6909,All,Font + extraction,12611042
+2,642,All,Font + extraction,9008750
+2,1271,All,Font + extraction,9991584
+2,5140,All,Font + extraction,12709916
+2,5572,All,Font + extraction,17588250
+2,5737,All,Font + extraction,12896875
+2,8137,All,Font + extraction,13036458
+2,7474,All,Font + extraction,9280209
+2,1126,All,Font + extraction,8349541
+2,1533,All,Font + extraction,10715542
+2,4422,All,Font + extraction,12546458
+2,7767,All,Font + extraction,11554709
+2,1064,All,Font + extraction,4930500
+2,994,All,Font + extraction,7441875
+2,5072,All,Font + extraction,26620417
+2,7301,All,Font + extraction,33516667
+2,4662,All,Font + extraction,20946291
+2,6320,All,Font + extraction,13824917
+2,5685,All,Font + extraction,19582208
+2,369,All,Font + extraction,10261958
+2,7564,All,Font + extraction,16975625
+2,5823,All,Font + extraction,20041000
+2,2753,All,Font + extraction,14994625
+2,1918,All,Font + extraction,2542333
+2,8088,All,Font + extraction,7082958
+2,965,All,Font + extraction,10767958
+2,3575,All,Font + extraction,16393000
+2,4709,All,Font + extraction,15253083
+2,2119,All,Font + extraction,11205584
+2,4056,All,Font + extraction,11951708
+2,6519,All,Font + extraction,16431667
+2,6405,All,Font + extraction,15708958
+2,8134,All,Font + extraction,11556833
+2,1320,All,Font + extraction,8279584
+2,2725,All,Font + extraction,13367667
+2,7359,All,Font + extraction,12940333
+2,6580,All,Font + extraction,14330250
+2,4552,All,Font + extraction,13493750
+2,2243,All,Font + extraction,11460334
+2,7053,All,Font + extraction,9003000
+2,4561,All,Font + extraction,14460625
+2,6804,All,Font + extraction,10735000
+2,5878,All,Font + extraction,13164625
+2,6233,All,Font + extraction,3819542
+2,3780,All,Font + extraction,12435583
+2,2472,All,Font + extraction,16624500
+2,1359,All,Font + extraction,10178125
+2,2887,All,Font + extraction,13079167
+2,2478,All,Font + extraction,13450916
+2,3800,All,Font + extraction,16896375
+2,3822,All,Font + extraction,15114875
+2,197,All,Font + extraction,9781167
+2,7945,All,Font + extraction,16273666
+2,2987,All,Font + extraction,18203208
+2,4304,All,Font + extraction,11804083
+2,4619,All,Font + extraction,14013958
+2,67,All,Font + extraction,7669250
+2,2386,All,Font + extraction,9824667
+2,6864,All,Font + extraction,18257708
+2,8758,All,Font + extraction,15955333
+2,6049,All,Font + extraction,21300083
+2,5220,All,Font + extraction,20237208
+2,2056,All,Font + extraction,13649583
+2,8445,All,Font + extraction,18402958
+2,884,All,Font + extraction,6034416
+2,7481,All,Font + extraction,15555875
+2,6428,All,Font + extraction,14126459
+2,950,All,Font shaping,6290125
+2,8313,All,Font shaping,14118709
+2,3517,All,Font shaping,22646709
+2,614,All,Font shaping,8773292
+2,1408,All,Font shaping,7388833
+2,7104,All,Font shaping,14260167
+2,6851,All,Font shaping,14437917
+2,1144,All,Font shaping,6726875
+2,3943,All,Font shaping,9324042
+2,1486,All,Font shaping,6673583
+2,6955,All,Font shaping,13246334
+2,968,All,Font shaping,7711583
+2,2028,All,Font shaping,11415375
+2,3657,All,Font shaping,11369292
+2,1013,All,Font shaping,9425750
+2,6499,All,Font shaping,12278250
+2,812,All,Font shaping,11436167
+2,3622,All,Font shaping,11662625
+2,763,All,Font shaping,8299833
+2,2181,All,Font shaping,11104417
+2,4744,All,Font shaping,11909792
+2,6867,All,Font shaping,11824708
+2,2363,All,Font shaping,11781750
+2,8858,All,Font shaping,8524250
+2,1929,All,Font shaping,704708
+2,5054,All,Font shaping,13289041
+2,2961,All,Font shaping,7374667
+2,1688,All,Font shaping,7322542
+2,3078,All,Font shaping,8765125
+2,6101,All,Font shaping,12449000
+2,1596,All,Font shaping,8364959
+2,8974,All,Font shaping,11551542
+2,1028,All,Font shaping,9996833
+2,976,All,Font shaping,8324833
+2,3374,All,Font shaping,13070375
+2,8133,All,Font shaping,10220042
+2,8711,All,Font shaping,12642750
+2,7005,All,Font shaping,13553667
+2,5146,All,Font shaping,11987833
+2,7628,All,Font shaping,15853542
+2,7424,All,Font shaping,8205208
+2,5924,All,Font shaping,14261541
+2,4911,All,Font shaping,16668583
+2,4070,All,Font shaping,15568666
+2,2945,All,Font shaping,7878875
+2,3999,All,Font shaping,12761083
+2,1341,All,Font shaping,8860000
+2,4919,All,Font shaping,9718791
+2,8604,All,Font shaping,14560375
+2,8111,All,Font shaping,9686042
+2,5627,All,Font shaping,17335458
+2,7353,All,Font shaping,12779208
+2,4717,All,Font shaping,15873500
+2,1199,All,Font shaping,10065041
+2,1934,All,Font shaping,2378334
+2,8387,All,Font shaping,10082833
+2,6850,All,Font shaping,11727459
+2,2702,All,Font shaping,11101209
+2,5604,All,Font shaping,17522667
+2,2490,All,Font shaping,10419625
+2,8011,All,Font shaping,11362667
+2,6909,All,Font shaping,12048875
+2,642,All,Font shaping,8553875
+2,1271,All,Font shaping,9392083
+2,5140,All,Font shaping,10945500
+2,5572,All,Font shaping,13379875
+2,5737,All,Font shaping,11588000
+2,8137,All,Font shaping,11486000
+2,7474,All,Font shaping,8086250
+2,1126,All,Font shaping,7292584
+2,1533,All,Font shaping,8461584
+2,4422,All,Font shaping,10641250
+2,7767,All,Font shaping,10486042
+2,1064,All,Font shaping,4646709
+2,994,All,Font shaping,6487833
+2,5072,All,Font shaping,10597209
+2,7301,All,Font shaping,14763666
+2,4662,All,Font shaping,12415625
+2,6320,All,Font shaping,11968625
+2,5685,All,Font shaping,17501875
+2,369,All,Font shaping,9151542
+2,7564,All,Font shaping,15734584
+2,5823,All,Font shaping,18262542
+2,2753,All,Font shaping,13763250
+2,1918,All,Font shaping,2274333
+2,8088,All,Font shaping,6114250
+2,965,All,Font shaping,9715625
+2,3575,All,Font shaping,14838708
+2,4709,All,Font shaping,14059500
+2,2119,All,Font shaping,10586500
+2,4056,All,Font shaping,11153292
+2,6519,All,Font shaping,14517833
+2,6405,All,Font shaping,14355709
+2,8134,All,Font shaping,10650958
+2,1320,All,Font shaping,7652833
+2,2725,All,Font shaping,12380583
+2,7359,All,Font shaping,12013791
+2,6580,All,Font shaping,13033459
+2,4552,All,Font shaping,12315167
+2,2243,All,Font shaping,10875000
+2,7053,All,Font shaping,8303834
+2,4561,All,Font shaping,13464584
+2,6804,All,Font shaping,9749584
+2,5878,All,Font shaping,11681542
+2,6233,All,Font shaping,3579958
+2,3780,All,Font shaping,11362417
+2,2472,All,Font shaping,14435375
+2,1359,All,Font shaping,8928792
+2,2887,All,Font shaping,11709375
+2,2478,All,Font shaping,9460167
+2,3800,All,Font shaping,15225875
+2,3822,All,Font shaping,10006750
+2,197,All,Font shaping,9108625
+2,7945,All,Font shaping,15129958
+2,2987,All,Font shaping,17055167
+2,4304,All,Font shaping,10685042
+2,4619,All,Font shaping,12898416
+2,67,All,Font shaping,7228416
+2,2386,All,Font shaping,9099625
+2,6864,All,Font shaping,16520750
+2,8758,All,Font shaping,14430375
+2,6049,All,Font shaping,19914166
+2,5220,All,Font shaping,18735708
+2,2056,All,Font shaping,12822750
+2,8445,All,Font shaping,16659375
+2,884,All,Font shaping,5551125
+2,7481,All,Font shaping,14166500
+2,6428,All,Font shaping,12032334
+2,950,All,Engine matched rules,7870959
+2,8313,All,Engine matched rules,14098125
+2,3517,All,Engine matched rules,28457000
+2,614,All,Engine matched rules,9254500
+2,1408,All,Engine matched rules,7720916
+2,7104,All,Engine matched rules,16003375
+2,6851,All,Engine matched rules,13750583
+2,1144,All,Engine matched rules,7347250
+2,3943,All,Engine matched rules,13417792
+2,1486,All,Engine matched rules,7786875
+2,6955,All,Engine matched rules,16519625
+2,968,All,Engine matched rules,9304042
+2,2028,All,Engine matched rules,10519333
+2,3657,All,Engine matched rules,14456166
+2,1013,All,Engine matched rules,10352125
+2,6499,All,Engine matched rules,13384292
+2,812,All,Engine matched rules,13570375
+2,3622,All,Engine matched rules,11905708
+2,763,All,Engine matched rules,9848208
+2,2181,All,Engine matched rules,11666500
+2,4744,All,Engine matched rules,11944792
+2,6867,All,Engine matched rules,11866041
+2,2363,All,Engine matched rules,9912833
+2,8858,All,Engine matched rules,9088916
+2,1929,All,Engine matched rules,838000
+2,5054,All,Engine matched rules,15944708
+2,2961,All,Engine matched rules,6581417
+2,1688,All,Engine matched rules,7016250
+2,3078,All,Engine matched rules,7929917
+2,6101,All,Engine matched rules,12011875
+2,1596,All,Engine matched rules,8125125
+2,8974,All,Engine matched rules,11472333
+2,1028,All,Engine matched rules,11578208
+2,976,All,Engine matched rules,10088583
+2,3374,All,Engine matched rules,12230250
+2,8133,All,Engine matched rules,9181875
+2,8711,All,Engine matched rules,9925458
+2,7005,All,Engine matched rules,14685208
+2,5146,All,Engine matched rules,12891833
+2,7628,All,Engine matched rules,19430334
+2,7424,All,Engine matched rules,10010958
+2,5924,All,Engine matched rules,16359208
+2,4911,All,Engine matched rules,20734208
+2,4070,All,Engine matched rules,18442792
+2,2945,All,Engine matched rules,7367458
+2,3999,All,Engine matched rules,15103750
+2,1341,All,Engine matched rules,8665041
+2,4919,All,Engine matched rules,9663167
+2,8604,All,Engine matched rules,18639000
+2,8111,All,Engine matched rules,11049750
+2,5627,All,Engine matched rules,21441542
+2,7353,All,Engine matched rules,12022917
+2,4717,All,Engine matched rules,15857666
+2,1199,All,Engine matched rules,9860167
+2,1934,All,Engine matched rules,2826917
+2,8387,All,Engine matched rules,11686542
+2,6850,All,Engine matched rules,10761333
+2,2702,All,Engine matched rules,13273083
+2,5604,All,Engine matched rules,17051167
+2,2490,All,Engine matched rules,9986459
+2,8011,All,Engine matched rules,13043125
+2,6909,All,Engine matched rules,14207750
+2,642,All,Engine matched rules,8389791
+2,1271,All,Engine matched rules,11244792
+2,5140,All,Engine matched rules,10917167
+2,5572,All,Engine matched rules,15328500
+2,5737,All,Engine matched rules,13142917
+2,8137,All,Engine matched rules,10903750
+2,7474,All,Engine matched rules,10202042
+2,1126,All,Engine matched rules,8693208
+2,1533,All,Engine matched rules,10009458
+2,4422,All,Engine matched rules,11294834
+2,7767,All,Engine matched rules,9884334
+2,1064,All,Engine matched rules,4131500
+2,994,All,Engine matched rules,6338666
+2,5072,All,Engine matched rules,10167292
+2,7301,All,Engine matched rules,17822917
+2,4662,All,Engine matched rules,13106000
+2,6320,All,Engine matched rules,11865708
+2,5685,All,Engine matched rules,18912959
+2,369,All,Engine matched rules,12063375
+2,7564,All,Engine matched rules,19466917
+2,5823,All,Engine matched rules,22319958
+2,2753,All,Engine matched rules,16415041
+2,1918,All,Engine matched rules,2325083
+2,8088,All,Engine matched rules,7759125
+2,965,All,Engine matched rules,11120334
+2,3575,All,Engine matched rules,18428750
+2,4709,All,Engine matched rules,17224583
+2,2119,All,Engine matched rules,9831333
+2,4056,All,Engine matched rules,10788625
+2,6519,All,Engine matched rules,14833584
+2,6405,All,Engine matched rules,14737792
+2,8134,All,Engine matched rules,10545542
+2,1320,All,Engine matched rules,7624208
+2,2725,All,Engine matched rules,15778042
+2,7359,All,Engine matched rules,13470625
+2,6580,All,Engine matched rules,16593875
+2,4552,All,Engine matched rules,16115250
+2,2243,All,Engine matched rules,9998000
+2,7053,All,Engine matched rules,10626917
+2,4561,All,Engine matched rules,17170084
+2,6804,All,Engine matched rules,9315375
+2,5878,All,Engine matched rules,12377375
+2,6233,All,Engine matched rules,3785541
+2,3780,All,Engine matched rules,11727416
+2,2472,All,Engine matched rules,18414958
+2,1359,All,Engine matched rules,10956209
+2,2887,All,Engine matched rules,10400209
+2,2478,All,Engine matched rules,10100750
+2,3800,All,Engine matched rules,13820792
+2,3822,All,Engine matched rules,13153375
+2,197,All,Engine matched rules,9386500
+2,7945,All,Engine matched rules,14531000
+2,2987,All,Engine matched rules,20178208
+2,4304,All,Engine matched rules,10373375
+2,4619,All,Engine matched rules,13635959
+2,67,All,Engine matched rules,6639375
+2,2386,All,Engine matched rules,9139834
+2,6864,All,Engine matched rules,17772000
+2,8758,All,Engine matched rules,17914500
+2,6049,All,Engine matched rules,19985375
+2,5220,All,Engine matched rules,23786000
+2,2056,All,Engine matched rules,15467708
+2,8445,All,Engine matched rules,18133041
+2,884,All,Engine matched rules,5709542
+2,7481,All,Engine matched rules,13723500
+2,6428,All,Engine matched rules,15050667
+2,950,Quality,Font + extraction,2741000
+2,8313,Quality,Font + extraction,5686917
+2,3517,Quality,Font + extraction,8818375
+2,614,Quality,Font + extraction,3503791
+2,1408,Quality,Font + extraction,2905750
+2,7104,Quality,Font + extraction,5028166
+2,6851,Quality,Font + extraction,5150583
+2,1144,Quality,Font + extraction,2688375
+2,3943,Quality,Font + extraction,3462333
+2,1486,Quality,Font + extraction,2805584
+2,6955,Quality,Font + extraction,4930500
+2,968,Quality,Font + extraction,2892209
+2,2028,Quality,Font + extraction,4060541
+2,3657,Quality,Font + extraction,4635833
+2,1013,Quality,Font + extraction,3831958
+2,6499,Quality,Font + extraction,4993750
+2,812,Quality,Font + extraction,5043042
+2,3622,Quality,Font + extraction,4557000
+2,763,Quality,Font + extraction,3673292
+2,2181,Quality,Font + extraction,4393459
+2,4744,Quality,Font + extraction,4652708
+2,6867,Quality,Font + extraction,4554959
+2,2363,Quality,Font + extraction,3728709
+2,8858,Quality,Font + extraction,3419084
+2,1929,Quality,Font + extraction,342125
+2,5054,Quality,Font + extraction,5196250
+2,2961,Quality,Font + extraction,2562833
+2,1688,Quality,Font + extraction,2645250
+2,3078,Quality,Font + extraction,3103959
+2,6101,Quality,Font + extraction,4474292
+2,1596,Quality,Font + extraction,3149709
+2,8974,Quality,Font + extraction,4397417
+2,1028,Quality,Font + extraction,4379792
+2,976,Quality,Font + extraction,3166417
+2,3374,Quality,Font + extraction,4560333
+2,8133,Quality,Font + extraction,3505667
+2,8711,Quality,Font + extraction,3101834
+2,7005,Quality,Font + extraction,4542375
+2,5146,Quality,Font + extraction,4846917
+2,7628,Quality,Font + extraction,6112542
+2,7424,Quality,Font + extraction,3200750
+2,5924,Quality,Font + extraction,5245459
+2,4911,Quality,Font + extraction,6539416
+2,4070,Quality,Font + extraction,5469708
+2,2945,Quality,Font + extraction,2721541
+2,3999,Quality,Font + extraction,4704458
+2,1341,Quality,Font + extraction,3292875
+2,4919,Quality,Font + extraction,3701209
+2,8604,Quality,Font + extraction,5803958
+2,8111,Quality,Font + extraction,3526833
+2,5627,Quality,Font + extraction,6566000
+2,7353,Quality,Font + extraction,4778250
+2,4717,Quality,Font + extraction,6055417
+2,1199,Quality,Font + extraction,3793959
+2,1934,Quality,Font + extraction,1093625
+2,8387,Quality,Font + extraction,3725708
+2,6850,Quality,Font + extraction,4215709
+2,2702,Quality,Font + extraction,4113667
+2,5604,Quality,Font + extraction,6555458
+2,2490,Quality,Font + extraction,3851917
+2,8011,Quality,Font + extraction,4043083
+2,6909,Quality,Font + extraction,4876875
+2,642,Quality,Font + extraction,3208333
+2,1271,Quality,Font + extraction,3620000
+2,5140,Quality,Font + extraction,4102584
+2,5572,Quality,Font + extraction,5056291
+2,5737,Quality,Font + extraction,4303250
+2,8137,Quality,Font + extraction,4438833
+2,7474,Quality,Font + extraction,3267709
+2,1126,Quality,Font + extraction,3380500
+2,1533,Quality,Font + extraction,3269042
+2,4422,Quality,Font + extraction,4338292
+2,7767,Quality,Font + extraction,4065084
+2,1064,Quality,Font + extraction,1630500
+2,994,Quality,Font + extraction,2498334
+2,5072,Quality,Font + extraction,4025750
+2,7301,Quality,Font + extraction,5814958
+2,4662,Quality,Font + extraction,5290542
+2,6320,Quality,Font + extraction,4710875
+2,5685,Quality,Font + extraction,7624166
+2,369,Quality,Font + extraction,3811625
+2,7564,Quality,Font + extraction,6301791
+2,5823,Quality,Font + extraction,7160708
+2,2753,Quality,Font + extraction,5350125
+2,1918,Quality,Font + extraction,919625
+2,8088,Quality,Font + extraction,2778959
+2,965,Quality,Font + extraction,3642541
+2,3575,Quality,Font + extraction,6146167
+2,4709,Quality,Font + extraction,5663208
+2,2119,Quality,Font + extraction,3865333
+2,4056,Quality,Font + extraction,4270583
+2,6519,Quality,Font + extraction,5811250
+2,6405,Quality,Font + extraction,5543417
+2,8134,Quality,Font + extraction,3935584
+2,1320,Quality,Font + extraction,2999042
+2,2725,Quality,Font + extraction,4849666
+2,7359,Quality,Font + extraction,4346500
+2,6580,Quality,Font + extraction,5416958
+2,4552,Quality,Font + extraction,5377417
+2,2243,Quality,Font + extraction,4049708
+2,7053,Quality,Font + extraction,3470875
+2,4561,Quality,Font + extraction,5417083
+2,6804,Quality,Font + extraction,3895375
+2,5878,Quality,Font + extraction,4920542
+2,6233,Quality,Font + extraction,1464000
+2,3780,Quality,Font + extraction,4648583
+2,2472,Quality,Font + extraction,6102542
+2,1359,Quality,Font + extraction,3554084
+2,2887,Quality,Font + extraction,4133666
+2,2478,Quality,Font + extraction,3977750
+2,3800,Quality,Font + extraction,5561917
+2,3822,Quality,Font + extraction,4294125
+2,197,Quality,Font + extraction,3737417
+2,7945,Quality,Font + extraction,5642292
+2,2987,Quality,Font + extraction,6765833
+2,4304,Quality,Font + extraction,3994208
+2,4619,Quality,Font + extraction,5376709
+2,67,Quality,Font + extraction,2691333
+2,2386,Quality,Font + extraction,3686959
+2,6864,Quality,Font + extraction,6788334
+2,8758,Quality,Font + extraction,5551375
+2,6049,Quality,Font + extraction,8379375
+2,5220,Quality,Font + extraction,7272750
+2,2056,Quality,Font + extraction,5437291
+2,8445,Quality,Font + extraction,7087917
+2,884,Quality,Font + extraction,2230875
+2,7481,Quality,Font + extraction,5543625
+2,6428,Quality,Font + extraction,5820459
+2,950,Quality,Font shaping,2595125
+2,8313,Quality,Font shaping,4547708
+2,3517,Quality,Font shaping,7051625
+2,614,Quality,Font shaping,2930375
+2,1408,Quality,Font shaping,2728042
+2,7104,Quality,Font shaping,3999500
+2,6851,Quality,Font shaping,4068958
+2,1144,Quality,Font shaping,2106208
+2,3943,Quality,Font shaping,2894209
+2,1486,Quality,Font shaping,2550708
+2,6955,Quality,Font shaping,4100166
+2,968,Quality,Font shaping,2355542
+2,2028,Quality,Font shaping,3267083
+2,3657,Quality,Font shaping,3805667
+2,1013,Quality,Font shaping,3431250
+2,6499,Quality,Font shaping,4317958
+2,812,Quality,Font shaping,4071333
+2,3622,Quality,Font shaping,3623166
+2,763,Quality,Font shaping,3206125
+2,2181,Quality,Font shaping,3694042
+2,4744,Quality,Font shaping,3738584
+2,6867,Quality,Font shaping,3670083
+2,2363,Quality,Font shaping,3300000
+2,8858,Quality,Font shaping,3296875
+2,1929,Quality,Font shaping,273000
+2,5054,Quality,Font shaping,4262666
+2,2961,Quality,Font shaping,2168667
+2,1688,Quality,Font shaping,2153375
+2,3078,Quality,Font shaping,2570583
+2,6101,Quality,Font shaping,3820416
+2,1596,Quality,Font shaping,2682333
+2,8974,Quality,Font shaping,3729291
+2,1028,Quality,Font shaping,3666375
+2,976,Quality,Font shaping,2570250
+2,3374,Quality,Font shaping,3905792
+2,8133,Quality,Font shaping,3228584
+2,8711,Quality,Font shaping,2702250
+2,7005,Quality,Font shaping,3687459
+2,5146,Quality,Font shaping,3966583
+2,7628,Quality,Font shaping,5364959
+2,7424,Quality,Font shaping,2735375
+2,5924,Quality,Font shaping,4542333
+2,4911,Quality,Font shaping,5450917
+2,4070,Quality,Font shaping,4417084
+2,2945,Quality,Font shaping,2247458
+2,3999,Quality,Font shaping,4217458
+2,1341,Quality,Font shaping,2635792
+2,4919,Quality,Font shaping,2978625
+2,8604,Quality,Font shaping,4654417
+2,8111,Quality,Font shaping,2841875
+2,5627,Quality,Font shaping,5350250
+2,7353,Quality,Font shaping,3858250
+2,4717,Quality,Font shaping,4877875
+2,1199,Quality,Font shaping,3077375
+2,1934,Quality,Font shaping,876042
+2,8387,Quality,Font shaping,3021125
+2,6850,Quality,Font shaping,3443125
+2,2702,Quality,Font shaping,3288834
+2,5604,Quality,Font shaping,5112208
+2,2490,Quality,Font shaping,3047041
+2,8011,Quality,Font shaping,3309292
+2,6909,Quality,Font shaping,3644792
+2,642,Quality,Font shaping,2533208
+2,1271,Quality,Font shaping,2903417
+2,5140,Quality,Font shaping,3282708
+2,5572,Quality,Font shaping,3928208
+2,5737,Quality,Font shaping,3419292
+2,8137,Quality,Font shaping,3482417
+2,7474,Quality,Font shaping,2549583
+2,1126,Quality,Font shaping,2641250
+2,1533,Quality,Font shaping,2532292
+2,4422,Quality,Font shaping,3465125
+2,7767,Quality,Font shaping,3214083
+2,1064,Quality,Font shaping,1269208
+2,994,Quality,Font shaping,1943542
+2,5072,Quality,Font shaping,3141167
+2,7301,Quality,Font shaping,4488416
+2,4662,Quality,Font shaping,4179208
+2,6320,Quality,Font shaping,3640667
+2,5685,Quality,Font shaping,5767250
+2,369,Quality,Font shaping,2981833
+2,7564,Quality,Font shaping,5140500
+2,5823,Quality,Font shaping,5797625
+2,2753,Quality,Font shaping,3980375
+2,1918,Quality,Font shaping,732625
+2,8088,Quality,Font shaping,1930750
+2,965,Quality,Font shaping,2925291
+2,3575,Quality,Font shaping,4643583
+2,4709,Quality,Font shaping,4475833
+2,2119,Quality,Font shaping,2918375
+2,4056,Quality,Font shaping,3326291
+2,6519,Quality,Font shaping,4429959
+2,6405,Quality,Font shaping,4374917
+2,8134,Quality,Font shaping,3064708
+2,1320,Quality,Font shaping,2339625
+2,2725,Quality,Font shaping,3736916
+2,7359,Quality,Font shaping,3397500
+2,6580,Quality,Font shaping,4169250
+2,4552,Quality,Font shaping,4011125
+2,2243,Quality,Font shaping,2898708
+2,7053,Quality,Font shaping,2946333
+2,4561,Quality,Font shaping,4319625
+2,6804,Quality,Font shaping,2895709
+2,5878,Quality,Font shaping,3788583
+2,6233,Quality,Font shaping,1147541
+2,3780,Quality,Font shaping,3698250
+2,2472,Quality,Font shaping,4671417
+2,1359,Quality,Font shaping,2779833
+2,2887,Quality,Font shaping,3158292
+2,2478,Quality,Font shaping,3055167
+2,3800,Quality,Font shaping,4156042
+2,3822,Quality,Font shaping,3345833
+2,197,Quality,Font shaping,2933959
+2,7945,Quality,Font shaping,4399083
+2,2987,Quality,Font shaping,5088916
+2,4304,Quality,Font shaping,3134208
+2,4619,Quality,Font shaping,4178750
+2,67,Quality,Font shaping,2093084
+2,2386,Quality,Font shaping,2692209
+2,6864,Quality,Font shaping,5479292
+2,8758,Quality,Font shaping,4671125
+2,6049,Quality,Font shaping,6676458
+2,5220,Quality,Font shaping,5982416
+2,2056,Quality,Font shaping,4313083
+2,8445,Quality,Font shaping,5378958
+2,884,Quality,Font shaping,1756833
+2,7481,Quality,Font shaping,4573000
+2,6428,Quality,Font shaping,4176083
+2,950,Quality,Engine matched rules,5687708
+2,8313,Quality,Engine matched rules,12342750
+2,3517,Quality,Engine matched rules,19587417
+2,614,Quality,Engine matched rules,7826584
+2,1408,Quality,Engine matched rules,6583375
+2,7104,Quality,Engine matched rules,11255333
+2,6851,Quality,Engine matched rules,12076167
+2,1144,Quality,Engine matched rules,6030959
+2,3943,Quality,Engine matched rules,7819125
+2,1486,Quality,Engine matched rules,6324709
+2,6955,Quality,Engine matched rules,11420209
+2,968,Quality,Engine matched rules,6637125
+2,2028,Quality,Engine matched rules,8974958
+2,3657,Quality,Engine matched rules,10270166
+2,1013,Quality,Engine matched rules,8729917
+2,6499,Quality,Engine matched rules,11173209
+2,812,Quality,Engine matched rules,11624334
+2,3622,Quality,Engine matched rules,9999833
+2,763,Quality,Engine matched rules,8652458
+2,2181,Quality,Engine matched rules,9764625
+2,4744,Quality,Engine matched rules,10335125
+2,6867,Quality,Engine matched rules,10257541
+2,2363,Quality,Engine matched rules,8778125
+2,8858,Quality,Engine matched rules,7645958
+2,1929,Quality,Engine matched rules,990333
+2,5054,Quality,Engine matched rules,11355041
+2,2961,Quality,Engine matched rules,5773041
+2,1688,Quality,Engine matched rules,6007667
+2,3078,Quality,Engine matched rules,6983625
+2,6101,Quality,Engine matched rules,10342292
+2,1596,Quality,Engine matched rules,7059167
+2,8974,Quality,Engine matched rules,10007959
+2,1028,Quality,Engine matched rules,10038583
+2,976,Quality,Engine matched rules,7256417
+2,3374,Quality,Engine matched rules,10685209
+2,8133,Quality,Engine matched rules,7907416
+2,8711,Quality,Engine matched rules,7032125
+2,7005,Quality,Engine matched rules,10158416
+2,5146,Quality,Engine matched rules,11114459
+2,7628,Quality,Engine matched rules,13717291
+2,7424,Quality,Engine matched rules,7291625
+2,5924,Quality,Engine matched rules,11694041
+2,4911,Quality,Engine matched rules,14449333
+2,4070,Quality,Engine matched rules,12406084
+2,2945,Quality,Engine matched rules,6235709
+2,3999,Quality,Engine matched rules,10591834
+2,1341,Quality,Engine matched rules,7592583
+2,4919,Quality,Engine matched rules,8227792
+2,8604,Quality,Engine matched rules,13028917
+2,8111,Quality,Engine matched rules,7905792
+2,5627,Quality,Engine matched rules,15041750
+2,7353,Quality,Engine matched rules,10527792
+2,4717,Quality,Engine matched rules,14000542
+2,1199,Quality,Engine matched rules,8635083
+2,1934,Quality,Engine matched rules,2398166
+2,8387,Quality,Engine matched rules,8118625
+2,6850,Quality,Engine matched rules,9773584
+2,2702,Quality,Engine matched rules,9272084
+2,5604,Quality,Engine matched rules,14917667
+2,2490,Quality,Engine matched rules,8801333
+2,8011,Quality,Engine matched rules,9024625
+2,6909,Quality,Engine matched rules,10353167
+2,642,Quality,Engine matched rules,7268792
+2,1271,Quality,Engine matched rules,8069417
+2,5140,Quality,Engine matched rules,9347667
+2,5572,Quality,Engine matched rules,10827875
+2,5737,Quality,Engine matched rules,9360042
+2,8137,Quality,Engine matched rules,9602083
+2,7474,Quality,Engine matched rules,7347833
+2,1126,Quality,Engine matched rules,7526000
+2,1533,Quality,Engine matched rules,7080833
+2,4422,Quality,Engine matched rules,9967000
+2,7767,Quality,Engine matched rules,8581417
+2,1064,Quality,Engine matched rules,3598583
+2,994,Quality,Engine matched rules,5578375
+2,5072,Quality,Engine matched rules,8846000
+2,7301,Quality,Engine matched rules,12425083
+2,4662,Quality,Engine matched rules,11580667
+2,6320,Quality,Engine matched rules,10127875
+2,5685,Quality,Engine matched rules,16037042
+2,369,Quality,Engine matched rules,8456000
+2,7564,Quality,Engine matched rules,13863125
+2,5823,Quality,Engine matched rules,15878041
+2,2753,Quality,Engine matched rules,11651333
+2,1918,Quality,Engine matched rules,2018625
+2,8088,Quality,Engine matched rules,5359125
+2,965,Quality,Engine matched rules,7961542
+2,3575,Quality,Engine matched rules,13286417
+2,4709,Quality,Engine matched rules,12289667
+2,2119,Quality,Engine matched rules,8369000
+2,4056,Quality,Engine matched rules,9175916
+2,6519,Quality,Engine matched rules,12848625
+2,6405,Quality,Engine matched rules,12680166
+2,8134,Quality,Engine matched rules,8837375
+2,1320,Quality,Engine matched rules,6765917
+2,2725,Quality,Engine matched rules,10839209
+2,7359,Quality,Engine matched rules,9876084
+2,6580,Quality,Engine matched rules,11881166
+2,4552,Quality,Engine matched rules,11497334
+2,2243,Quality,Engine matched rules,8420416
+2,7053,Quality,Engine matched rules,7449500
+2,4561,Quality,Engine matched rules,12100292
+2,6804,Quality,Engine matched rules,8185875
+2,5878,Quality,Engine matched rules,10791167
+2,6233,Quality,Engine matched rules,3231125
+2,3780,Quality,Engine matched rules,10178792
+2,2472,Quality,Engine matched rules,13103083
+2,1359,Quality,Engine matched rules,7810083
+2,2887,Quality,Engine matched rules,9109250
+2,2478,Quality,Engine matched rules,8563000
+2,3800,Quality,Engine matched rules,11892458
+2,3822,Quality,Engine matched rules,9217542
+2,197,Quality,Engine matched rules,8224500
+2,7945,Quality,Engine matched rules,12030584
+2,2987,Quality,Engine matched rules,14239042
+2,4304,Quality,Engine matched rules,8901375
+2,4619,Quality,Engine matched rules,11842375
+2,67,Quality,Engine matched rules,5888625
+2,2386,Quality,Engine matched rules,7737333
+2,6864,Quality,Engine matched rules,15121709
+2,8758,Quality,Engine matched rules,12624750
+2,6049,Quality,Engine matched rules,17714917
+2,5220,Quality,Engine matched rules,16503541
+2,2056,Quality,Engine matched rules,10960541
+2,8445,Quality,Engine matched rules,15786833
+2,884,Quality,Engine matched rules,4878625
+2,7481,Quality,Engine matched rules,11829417
+2,6428,Quality,Engine matched rules,10908416
+2,950,Default,Font + extraction,5699542
+2,8313,Default,Font + extraction,12633959
+2,3517,Default,Font + extraction,20472417
+2,614,Default,Font + extraction,7999792
+2,1408,Default,Font + extraction,6767167
+2,7104,Default,Font + extraction,13045084
+2,6851,Default,Font + extraction,13179792
+2,1144,Default,Font + extraction,6027291
+2,3943,Default,Font + extraction,8334500
+2,1486,Default,Font + extraction,5822708
+2,6955,Default,Font + extraction,11933250
+2,968,Default,Font + extraction,6765209
+2,2028,Default,Font + extraction,10155583
+2,3657,Default,Font + extraction,10006542
+2,1013,Default,Font + extraction,8324583
+2,6499,Default,Font + extraction,11041291
+2,812,Default,Font + extraction,10025000
+2,3622,Default,Font + extraction,10594875
+2,763,Default,Font + extraction,7483541
+2,2181,Default,Font + extraction,9911459
+2,4744,Default,Font + extraction,10634125
+2,6867,Default,Font + extraction,10503583
+2,2363,Default,Font + extraction,10503292
+2,8858,Default,Font + extraction,7555791
+2,1929,Default,Font + extraction,575875
+2,5054,Default,Font + extraction,11511958
+2,2961,Default,Font + extraction,6822667
+2,1688,Default,Font + extraction,6457417
+2,3078,Default,Font + extraction,7763875
+2,6101,Default,Font + extraction,11318125
+2,1596,Default,Font + extraction,7914583
+2,8974,Default,Font + extraction,10508042
+2,1028,Default,Font + extraction,9169417
+2,976,Default,Font + extraction,7578834
+2,3374,Default,Font + extraction,11954917
+2,8133,Default,Font + extraction,8753584
+2,8711,Default,Font + extraction,7437334
+2,7005,Default,Font + extraction,11018000
+2,5146,Default,Font + extraction,10361333
+2,7628,Default,Font + extraction,13700250
+2,7424,Default,Font + extraction,7185208
+2,5924,Default,Font + extraction,12437500
+2,4911,Default,Font + extraction,14691250
+2,4070,Default,Font + extraction,13826708
+2,2945,Default,Font + extraction,7251167
+2,3999,Default,Font + extraction,11115875
+2,1341,Default,Font + extraction,7665042
+2,4919,Default,Font + extraction,8482250
+2,8604,Default,Font + extraction,12754500
+2,8111,Default,Font + extraction,8505375
+2,5627,Default,Font + extraction,14949875
+2,7353,Default,Font + extraction,11051292
+2,4717,Default,Font + extraction,13931333
+2,1199,Default,Font + extraction,8740541
+2,1934,Default,Font + extraction,2087834
+2,8387,Default,Font + extraction,8880834
+2,6850,Default,Font + extraction,10207917
+2,2702,Default,Font + extraction,9724292
+2,5604,Default,Font + extraction,15118209
+2,2490,Default,Font + extraction,9092250
+2,8011,Default,Font + extraction,9760417
+2,6909,Default,Font + extraction,10463667
+2,642,Default,Font + extraction,7509583
+2,1271,Default,Font + extraction,8083667
+2,5140,Default,Font + extraction,9787167
+2,5572,Default,Font + extraction,11782250
+2,5737,Default,Font + extraction,10311333
+2,8137,Default,Font + extraction,10290083
+2,7474,Default,Font + extraction,7274583
+2,1126,Default,Font + extraction,6366834
+2,1533,Default,Font + extraction,7687416
+2,4422,Default,Font + extraction,9596375
+2,7767,Default,Font + extraction,9124208
+2,1064,Default,Font + extraction,4220750
+2,994,Default,Font + extraction,5702875
+2,5072,Default,Font + extraction,9440750
+2,7301,Default,Font + extraction,13088042
+2,4662,Default,Font + extraction,10862791
+2,6320,Default,Font + extraction,10632000
+2,5685,Default,Font + extraction,15351834
+2,369,Default,Font + extraction,8135125
+2,7564,Default,Font + extraction,13595625
+2,5823,Default,Font + extraction,16189917
+2,2753,Default,Font + extraction,12027750
+2,1918,Default,Font + extraction,2004042
+2,8088,Default,Font + extraction,5429917
+2,965,Default,Font + extraction,8949667
+2,3575,Default,Font + extraction,13195667
+2,4709,Default,Font + extraction,12425042
+2,2119,Default,Font + extraction,9592125
+2,4056,Default,Font + extraction,9903667
+2,6519,Default,Font + extraction,13087666
+2,6405,Default,Font + extraction,12966417
+2,8134,Default,Font + extraction,9618583
+2,1320,Default,Font + extraction,6974667
+2,2725,Default,Font + extraction,11250625
+2,7359,Default,Font + extraction,10905584
+2,6580,Default,Font + extraction,11634167
+2,4552,Default,Font + extraction,11074333
+2,2243,Default,Font + extraction,10160792
+2,7053,Default,Font + extraction,7700834
+2,4561,Default,Font + extraction,12173125
+2,6804,Default,Font + extraction,8769416
+2,5878,Default,Font + extraction,10392625
+2,6233,Default,Font + extraction,3133042
+2,3780,Default,Font + extraction,10056667
+2,2472,Default,Font + extraction,12789417
+2,1359,Default,Font + extraction,7978500
+2,2887,Default,Font + extraction,10676625
+2,2478,Default,Font + extraction,8368166
+2,3800,Default,Font + extraction,13860834
+2,3822,Default,Font + extraction,8947000
+2,197,Default,Font + extraction,8353375
+2,7945,Default,Font + extraction,13675708
+2,2987,Default,Font + extraction,15218041
+2,4304,Default,Font + extraction,9576250
+2,4619,Default,Font + extraction,11431542
+2,67,Default,Font + extraction,6513750
+2,2386,Default,Font + extraction,8135667
+2,6864,Default,Font + extraction,14677791
+2,8758,Default,Font + extraction,12792750
+2,6049,Default,Font + extraction,17522792
+2,5220,Default,Font + extraction,16642875
+2,2056,Default,Font + extraction,11581292
+2,8445,Default,Font + extraction,14872209
+2,884,Default,Font + extraction,4914458
+2,7481,Default,Font + extraction,12614458
+2,6428,Default,Font + extraction,10695667
+2,950,Default,Font shaping,5171084
+2,8313,Default,Font shaping,11432292
+2,3517,Default,Font shaping,18710208
+2,614,Default,Font shaping,7345917
+2,1408,Default,Font shaping,6193375
+2,7104,Default,Font shaping,12086750
+2,6851,Default,Font shaping,12184917
+2,1144,Default,Font shaping,5497833
+2,3943,Default,Font shaping,7594667
+2,1486,Default,Font shaping,5506125
+2,6955,Default,Font shaping,11097209
+2,968,Default,Font shaping,6399959
+2,2028,Default,Font shaping,9499417
+2,3657,Default,Font shaping,9336417
+2,1013,Default,Font shaping,7658333
+2,6499,Default,Font shaping,10061833
+2,812,Default,Font shaping,9187709
+2,3622,Default,Font shaping,9738208
+2,763,Default,Font shaping,6645167
+2,2181,Default,Font shaping,9185958
+2,4744,Default,Font shaping,9734667
+2,6867,Default,Font shaping,9678625
+2,2363,Default,Font shaping,9830125
+2,8858,Default,Font shaping,6907292
+2,1929,Default,Font shaping,529042
+2,5054,Default,Font shaping,10708375
+2,2961,Default,Font shaping,6314875
+2,1688,Default,Font shaping,5926959
+2,3078,Default,Font shaping,7104250
+2,6101,Default,Font shaping,10486875
+2,1596,Default,Font shaping,7042208
+2,8974,Default,Font shaping,9564000
+2,1028,Default,Font shaping,8032458
+2,976,Default,Font shaping,6888000
+2,3374,Default,Font shaping,11079375
+2,8133,Default,Font shaping,8110417
+2,8711,Default,Font shaping,6860584
+2,7005,Default,Font shaping,10147625
+2,5146,Default,Font shaping,9525833
+2,7628,Default,Font shaping,12944083
+2,7424,Default,Font shaping,6479583
+2,5924,Default,Font shaping,11492791
+2,4911,Default,Font shaping,13290541
+2,4070,Default,Font shaping,12895125
+2,2945,Default,Font shaping,6676458
+2,3999,Default,Font shaping,10230667
+2,1341,Default,Font shaping,6960583
+2,4919,Default,Font shaping,7677083
+2,8604,Default,Font shaping,11661833
+2,8111,Default,Font shaping,7994875
+2,5627,Default,Font shaping,13906167
+2,7353,Default,Font shaping,10250500
+2,4717,Default,Font shaping,12773250
+2,1199,Default,Font shaping,7916875
+2,1934,Default,Font shaping,1808083
+2,8387,Default,Font shaping,8135333
+2,6850,Default,Font shaping,9372292
+2,2702,Default,Font shaping,8852125
+2,5604,Default,Font shaping,14075209
+2,2490,Default,Font shaping,8243167
+2,8011,Default,Font shaping,8868416
+2,6909,Default,Font shaping,9587417
+2,642,Default,Font shaping,6841208
+2,1271,Default,Font shaping,7348583
+2,5140,Default,Font shaping,9053667
+2,5572,Default,Font shaping,10680167
+2,5737,Default,Font shaping,9376750
+2,8137,Default,Font shaping,9497292
+2,7474,Default,Font shaping,6561917
+2,1126,Default,Font shaping,5762625
+2,1533,Default,Font shaping,7057625
+2,4422,Default,Font shaping,8910916
+2,7767,Default,Font shaping,8398584
+2,1064,Default,Font shaping,3896292
+2,994,Default,Font shaping,5290875
+2,5072,Default,Font shaping,8627250
+2,7301,Default,Font shaping,12049667
+2,4662,Default,Font shaping,9962000
+2,6320,Default,Font shaping,9818958
+2,5685,Default,Font shaping,14068125
+2,369,Default,Font shaping,7371125
+2,7564,Default,Font shaping,12547583
+2,5823,Default,Font shaping,14614709
+2,2753,Default,Font shaping,11093250
+2,1918,Default,Font shaping,1901041
+2,8088,Default,Font shaping,4976500
+2,965,Default,Font shaping,8137833
+2,3575,Default,Font shaping,12157625
+2,4709,Default,Font shaping,11340625
+2,2119,Default,Font shaping,8658166
+2,4056,Default,Font shaping,9103125
+2,6519,Default,Font shaping,12155916
+2,6405,Default,Font shaping,12005709
+2,8134,Default,Font shaping,8746792
+2,1320,Default,Font shaping,6368667
+2,2725,Default,Font shaping,10262666
+2,7359,Default,Font shaping,10039000
+2,6580,Default,Font shaping,10592917
+2,4552,Default,Font shaping,10032500
+2,2243,Default,Font shaping,9271792
+2,7053,Default,Font shaping,6843750
+2,4561,Default,Font shaping,10981667
+2,6804,Default,Font shaping,8030125
+2,5878,Default,Font shaping,9478334
+2,6233,Default,Font shaping,2820959
+2,3780,Default,Font shaping,8876125
+2,2472,Default,Font shaping,11620375
+2,1359,Default,Font shaping,7442833
+2,2887,Default,Font shaping,9753500
+2,2478,Default,Font shaping,7706792
+2,3800,Default,Font shaping,12769459
+2,3822,Default,Font shaping,8154375
+2,197,Default,Font shaping,7375667
+2,7945,Default,Font shaping,12354458
+2,2987,Default,Font shaping,13905542
+2,4304,Default,Font shaping,8802125
+2,4619,Default,Font shaping,10436250
+2,67,Default,Font shaping,5973583
+2,2386,Default,Font shaping,7621375
+2,6864,Default,Font shaping,13407292
+2,8758,Default,Font shaping,11856417
+2,6049,Default,Font shaping,16007250
+2,5220,Default,Font shaping,15253333
+2,2056,Default,Font shaping,10272125
+2,8445,Default,Font shaping,13369000
+2,884,Default,Font shaping,4519834
+2,7481,Default,Font shaping,11602500
+2,6428,Default,Font shaping,9769667
+2,950,Default,Engine matched rules,2710333
+2,8313,Default,Engine matched rules,2784250
+2,3517,Default,Engine matched rules,4788791
+2,614,Default,Engine matched rules,2007666
+2,1408,Default,Engine matched rules,1733333
+2,7104,Default,Engine matched rules,5626166
+2,6851,Default,Engine matched rules,2624459
+2,1144,Default,Engine matched rules,1606417
+2,3943,Default,Engine matched rules,3696666
+2,1486,Default,Engine matched rules,1700625
+2,6955,Default,Engine matched rules,5751250
+2,968,Default,Engine matched rules,3218792
+2,2028,Default,Engine matched rules,1975208
+2,3657,Default,Engine matched rules,4969292
+2,1013,Default,Engine matched rules,2162958
+2,6499,Default,Engine matched rules,2975500
+2,812,Default,Engine matched rules,2648542
+2,3622,Default,Engine matched rules,2727167
+2,763,Default,Engine matched rules,1945042
+2,2181,Default,Engine matched rules,2607542
+2,4744,Default,Engine matched rules,2398625
+2,6867,Default,Engine matched rules,2399959
+2,2363,Default,Engine matched rules,1964542
+2,8858,Default,Engine matched rules,2021792
+2,1929,Default,Engine matched rules,168625
+2,5054,Default,Engine matched rules,5645875
+2,2961,Default,Engine matched rules,1264958
+2,1688,Default,Engine matched rules,1297875
+2,3078,Default,Engine matched rules,1499500
+2,6101,Default,Engine matched rules,2451750
+2,1596,Default,Engine matched rules,1557292
+2,8974,Default,Engine matched rules,2232250
+2,1028,Default,Engine matched rules,2285042
+2,976,Default,Engine matched rules,3481125
+2,3374,Default,Engine matched rules,2342334
+2,8133,Default,Engine matched rules,1738916
+2,8711,Default,Engine matched rules,3308292
+2,7005,Default,Engine matched rules,5263458
+2,5146,Default,Engine matched rules,2676000
+2,7628,Default,Engine matched rules,7171250
+2,7424,Default,Engine matched rules,3438125
+2,5924,Default,Engine matched rules,5628959
+2,4911,Default,Engine matched rules,7470250
+2,4070,Default,Engine matched rules,5864042
+2,2945,Default,Engine matched rules,1666375
+2,3999,Default,Engine matched rules,5292500
+2,1341,Default,Engine matched rules,1666167
+2,4919,Default,Engine matched rules,1939834
+2,8604,Default,Engine matched rules,6629042
+2,8111,Default,Engine matched rules,3705041
+2,5627,Default,Engine matched rules,7760292
+2,7353,Default,Engine matched rules,2381709
+2,4717,Default,Engine matched rules,3136542
+2,1199,Default,Engine matched rules,1910666
+2,1934,Default,Engine matched rules,644167
+2,8387,Default,Engine matched rules,3926125
+2,6850,Default,Engine matched rules,2164541
+2,2702,Default,Engine matched rules,4539000
+2,5604,Default,Engine matched rules,3293084
+2,2490,Default,Engine matched rules,1966875
+2,8011,Default,Engine matched rules,4690042
+2,6909,Default,Engine matched rules,5093792
+2,642,Default,Engine matched rules,1662500
+2,1271,Default,Engine matched rules,3774834
+2,5140,Default,Engine matched rules,2149625
+2,5572,Default,Engine matched rules,5106333
+2,5737,Default,Engine matched rules,4777458
+2,8137,Default,Engine matched rules,2133875
+2,7474,Default,Engine matched rules,3409791
+2,1126,Default,Engine matched rules,1853667
+2,1533,Default,Engine matched rules,3361792
+2,4422,Default,Engine matched rules,2239209
+2,7767,Default,Engine matched rules,2073041
+2,1064,Default,Engine matched rules,830292
+2,994,Default,Engine matched rules,1214917
+2,5072,Default,Engine matched rules,1983334
+2,7301,Default,Engine matched rules,6058083
+2,4662,Default,Engine matched rules,2543375
+2,6320,Default,Engine matched rules,2528208
+2,5685,Default,Engine matched rules,4054834
+2,369,Default,Engine matched rules,4143542
+2,7564,Default,Engine matched rules,6598875
+2,5823,Default,Engine matched rules,8076375
+2,2753,Default,Engine matched rules,5806041
+2,1918,Default,Engine matched rules,476708
+2,8088,Default,Engine matched rules,2814333
+2,965,Default,Engine matched rules,3710375
+2,3575,Default,Engine matched rules,6310042
+2,4709,Default,Engine matched rules,5787583
+2,2119,Default,Engine matched rules,2143750
+2,4056,Default,Engine matched rules,2346583
+2,6519,Default,Engine matched rules,2870375
+2,6405,Default,Engine matched rules,3159750
+2,8134,Default,Engine matched rules,2296709
+2,1320,Default,Engine matched rules,1572458
+2,2725,Default,Engine matched rules,5324333
+2,7359,Default,Engine matched rules,4687750
+2,6580,Default,Engine matched rules,5582125
+2,4552,Default,Engine matched rules,5496208
+2,2243,Default,Engine matched rules,2198709
+2,7053,Default,Engine matched rules,3839459
+2,4561,Default,Engine matched rules,6031458
+2,6804,Default,Engine matched rules,1852958
+2,5878,Default,Engine matched rules,2518167
+2,6233,Default,Engine matched rules,695000
+2,3780,Default,Engine matched rules,2258750
+2,2472,Default,Engine matched rules,6449334
+2,1359,Default,Engine matched rules,3732458
+2,2887,Default,Engine matched rules,2064833
+2,2478,Default,Engine matched rules,2304542
+2,3800,Default,Engine matched rules,2869333
+2,3822,Default,Engine matched rules,4706084
+2,197,Default,Engine matched rules,1815167
+2,7945,Default,Engine matched rules,3167167
+2,2987,Default,Engine matched rules,6994292
+2,4304,Default,Engine matched rules,2251875
+2,4619,Default,Engine matched rules,2799709
+2,67,Default,Engine matched rules,1289333
+2,2386,Default,Engine matched rules,1884250
+2,6864,Default,Engine matched rules,3837792
+2,8758,Default,Engine matched rules,6173958
+2,6049,Default,Engine matched rules,3988542
+2,5220,Default,Engine matched rules,8179750
+2,2056,Default,Engine matched rules,5223375
+2,8445,Default,Engine matched rules,3608541
+2,884,Default,Engine matched rules,1135708
+2,7481,Default,Engine matched rules,2840834
+2,6428,Default,Engine matched rules,5182167
+3,950,Default,Engine matched rules,2590000
+3,8313,Default,Engine matched rules,2767292
+3,3517,Default,Engine matched rules,4839209
+3,614,Default,Engine matched rules,2043959
+3,1408,Default,Engine matched rules,1573959
+3,7104,Default,Engine matched rules,5519375
+3,6851,Default,Engine matched rules,2689167
+3,1144,Default,Engine matched rules,1608583
+3,3943,Default,Engine matched rules,3737583
+3,1486,Default,Engine matched rules,1712333
+3,6955,Default,Engine matched rules,5839750
+3,968,Default,Engine matched rules,3116500
+3,2028,Default,Engine matched rules,2082583
+3,3657,Default,Engine matched rules,4901917
+3,1013,Default,Engine matched rules,2205875
+3,6499,Default,Engine matched rules,3003042
+3,812,Default,Engine matched rules,2640375
+3,3622,Default,Engine matched rules,2632125
+3,763,Default,Engine matched rules,1914500
+3,2181,Default,Engine matched rules,2545167
+3,4744,Default,Engine matched rules,2333292
+3,6867,Default,Engine matched rules,2278583
+3,2363,Default,Engine matched rules,2094333
+3,8858,Default,Engine matched rules,1894042
+3,1929,Default,Engine matched rules,177375
+3,5054,Default,Engine matched rules,5499833
+3,2961,Default,Engine matched rules,1249125
+3,1688,Default,Engine matched rules,1298959
+3,3078,Default,Engine matched rules,1543667
+3,6101,Default,Engine matched rules,2386417
+3,1596,Default,Engine matched rules,1633458
+3,8974,Default,Engine matched rules,2275667
+3,1028,Default,Engine matched rules,2268458
+3,976,Default,Engine matched rules,3498250
+3,3374,Default,Engine matched rules,2445834
+3,8133,Default,Engine matched rules,1784042
+3,8711,Default,Engine matched rules,3386958
+3,7005,Default,Engine matched rules,5322833
+3,5146,Default,Engine matched rules,2632875
+3,7628,Default,Engine matched rules,6936750
+3,7424,Default,Engine matched rules,3497416
+3,5924,Default,Engine matched rules,5555541
+3,4911,Default,Engine matched rules,7323625
+3,4070,Default,Engine matched rules,5934250
+3,2945,Default,Engine matched rules,1576167
+3,3999,Default,Engine matched rules,5312208
+3,1341,Default,Engine matched rules,1655458
+3,4919,Default,Engine matched rules,1992708
+3,8604,Default,Engine matched rules,6787500
+3,8111,Default,Engine matched rules,3611208
+3,5627,Default,Engine matched rules,7523500
+3,7353,Default,Engine matched rules,2403125
+3,4717,Default,Engine matched rules,3177375
+3,1199,Default,Engine matched rules,1872542
+3,1934,Default,Engine matched rules,612500
+3,8387,Default,Engine matched rules,3947791
+3,6850,Default,Engine matched rules,2096417
+3,2702,Default,Engine matched rules,4635500
+3,5604,Default,Engine matched rules,3372084
+3,2490,Default,Engine matched rules,2043584
+3,8011,Default,Engine matched rules,4715250
+3,6909,Default,Engine matched rules,4938625
+3,642,Default,Engine matched rules,1651208
+3,1271,Default,Engine matched rules,3829666
+3,5140,Default,Engine matched rules,2219875
+3,5572,Default,Engine matched rules,5172667
+3,5737,Default,Engine matched rules,4692083
+3,8137,Default,Engine matched rules,2208166
+3,7474,Default,Engine matched rules,3476708
+3,1126,Default,Engine matched rules,1869167
+3,1533,Default,Engine matched rules,3327333
+3,4422,Default,Engine matched rules,2207708
+3,7767,Default,Engine matched rules,1977458
+3,1064,Default,Engine matched rules,825791
+3,994,Default,Engine matched rules,1230084
+3,5072,Default,Engine matched rules,1921166
+3,7301,Default,Engine matched rules,6063583
+3,4662,Default,Engine matched rules,2605958
+3,6320,Default,Engine matched rules,2480250
+3,5685,Default,Engine matched rules,4100375
+3,369,Default,Engine matched rules,4137750
+3,7564,Default,Engine matched rules,6695750
+3,5823,Default,Engine matched rules,7996375
+3,2753,Default,Engine matched rules,5823625
+3,1918,Default,Engine matched rules,493500
+3,8088,Default,Engine matched rules,2828125
+3,965,Default,Engine matched rules,3689250
+3,3575,Default,Engine matched rules,6205875
+3,4709,Default,Engine matched rules,5896792
+3,2119,Default,Engine matched rules,2047125
+3,4056,Default,Engine matched rules,2299042
+3,6519,Default,Engine matched rules,2895333
+3,6405,Default,Engine matched rules,3182000
+3,8134,Default,Engine matched rules,2311208
+3,1320,Default,Engine matched rules,1554958
+3,2725,Default,Engine matched rules,5192833
+3,7359,Default,Engine matched rules,4633958
+3,6580,Default,Engine matched rules,5617791
+3,4552,Default,Engine matched rules,5536041
+3,2243,Default,Engine matched rules,2111458
+3,7053,Default,Engine matched rules,3945709
+3,4561,Default,Engine matched rules,6085292
+3,6804,Default,Engine matched rules,1849791
+3,5878,Default,Engine matched rules,2657542
+3,6233,Default,Engine matched rules,687292
+3,3780,Default,Engine matched rules,2253875
+3,2472,Default,Engine matched rules,6314000
+3,1359,Default,Engine matched rules,3720875
+3,2887,Default,Engine matched rules,2057167
+3,2478,Default,Engine matched rules,2309458
+3,3800,Default,Engine matched rules,2758000
+3,3822,Default,Engine matched rules,4620208
+3,197,Default,Engine matched rules,1824292
+3,7945,Default,Engine matched rules,3313209
+3,2987,Default,Engine matched rules,6908208
+3,4304,Default,Engine matched rules,2272833
+3,4619,Default,Engine matched rules,2634708
+3,67,Default,Engine matched rules,1365250
+3,2386,Default,Engine matched rules,1984250
+3,6864,Default,Engine matched rules,3856417
+3,8758,Default,Engine matched rules,6310667
+3,6049,Default,Engine matched rules,3781375
+3,5220,Default,Engine matched rules,8113041
+3,2056,Default,Engine matched rules,5214584
+3,8445,Default,Engine matched rules,3583583
+3,884,Default,Engine matched rules,1108041
+3,7481,Default,Engine matched rules,3009750
+3,6428,Default,Engine matched rules,5188792
+3,950,Default,Font shaping,5201459
+3,8313,Default,Font shaping,11601542
+3,3517,Default,Font shaping,18645084
+3,614,Default,Font shaping,7235750
+3,1408,Default,Font shaping,6218458
+3,7104,Default,Font shaping,11930416
+3,6851,Default,Font shaping,11990542
+3,1144,Default,Font shaping,5509458
+3,3943,Default,Font shaping,7912333
+3,1486,Default,Font shaping,5398083
+3,6955,Default,Font shaping,11164875
+3,968,Default,Font shaping,6396917
+3,2028,Default,Font shaping,9527250
+3,3657,Default,Font shaping,9114000
+3,1013,Default,Font shaping,7749333
+3,6499,Default,Font shaping,9927875
+3,812,Default,Font shaping,9197208
+3,3622,Default,Font shaping,9654459
+3,763,Default,Font shaping,6665084
+3,2181,Default,Font shaping,9107250
+3,4744,Default,Font shaping,9627500
+3,6867,Default,Font shaping,9803625
+3,2363,Default,Font shaping,10000375
+3,8858,Default,Font shaping,6824541
+3,1929,Default,Font shaping,521041
+3,5054,Default,Font shaping,10599083
+3,2961,Default,Font shaping,6288584
+3,1688,Default,Font shaping,5926500
+3,3078,Default,Font shaping,7085459
+3,6101,Default,Font shaping,10409584
+3,1596,Default,Font shaping,6931584
+3,8974,Default,Font shaping,9551542
+3,1028,Default,Font shaping,7924083
+3,976,Default,Font shaping,6817084
+3,3374,Default,Font shaping,10898208
+3,8133,Default,Font shaping,8049166
+3,8711,Default,Font shaping,6823583
+3,7005,Default,Font shaping,10198458
+3,5146,Default,Font shaping,9443125
+3,7628,Default,Font shaping,12740250
+3,7424,Default,Font shaping,6528459
+3,5924,Default,Font shaping,11345250
+3,4911,Default,Font shaping,13166000
+3,4070,Default,Font shaping,12676459
+3,2945,Default,Font shaping,6656708
+3,3999,Default,Font shaping,10107625
+3,1341,Default,Font shaping,6899209
+3,4919,Default,Font shaping,7715333
+3,8604,Default,Font shaping,11636708
+3,8111,Default,Font shaping,7894250
+3,5627,Default,Font shaping,13729209
+3,7353,Default,Font shaping,10047708
+3,4717,Default,Font shaping,12415584
+3,1199,Default,Font shaping,8138709
+3,1934,Default,Font shaping,1845541
+3,8387,Default,Font shaping,8228459
+3,6850,Default,Font shaping,9458875
+3,2702,Default,Font shaping,8896209
+3,5604,Default,Font shaping,14019875
+3,2490,Default,Font shaping,8396375
+3,8011,Default,Font shaping,8982416
+3,6909,Default,Font shaping,9573458
+3,642,Default,Font shaping,6765584
+3,1271,Default,Font shaping,7370042
+3,5140,Default,Font shaping,9002583
+3,5572,Default,Font shaping,10855375
+3,5737,Default,Font shaping,9284375
+3,8137,Default,Font shaping,9326958
+3,7474,Default,Font shaping,6493083
+3,1126,Default,Font shaping,5663459
+3,1533,Default,Font shaping,6982000
+3,4422,Default,Font shaping,8767833
+3,7767,Default,Font shaping,8382375
+3,1064,Default,Font shaping,3934125
+3,994,Default,Font shaping,5366375
+3,5072,Default,Font shaping,8627958
+3,7301,Default,Font shaping,11960416
+3,4662,Default,Font shaping,9764250
+3,6320,Default,Font shaping,9709500
+3,5685,Default,Font shaping,14141333
+3,369,Default,Font shaping,7311875
+3,7564,Default,Font shaping,12242750
+3,5823,Default,Font shaping,14529458
+3,2753,Default,Font shaping,11097209
+3,1918,Default,Font shaping,1812750
+3,8088,Default,Font shaping,4937958
+3,965,Default,Font shaping,8127542
+3,3575,Default,Font shaping,12058542
+3,4709,Default,Font shaping,11290625
+3,2119,Default,Font shaping,8807917
+3,4056,Default,Font shaping,9095500
+3,6519,Default,Font shaping,12069083
+3,6405,Default,Font shaping,11994083
+3,8134,Default,Font shaping,8798000
+3,1320,Default,Font shaping,6505458
+3,2725,Default,Font shaping,10220166
+3,7359,Default,Font shaping,9988708
+3,6580,Default,Font shaping,10556292
+3,4552,Default,Font shaping,9994959
+3,2243,Default,Font shaping,9141625
+3,7053,Default,Font shaping,6737292
+3,4561,Default,Font shaping,11011500
+3,6804,Default,Font shaping,7904542
+3,5878,Default,Font shaping,9278875
+3,6233,Default,Font shaping,2785042
+3,3780,Default,Font shaping,8979583
+3,2472,Default,Font shaping,11560791
+3,1359,Default,Font shaping,7362291
+3,2887,Default,Font shaping,9964500
+3,2478,Default,Font shaping,7669750
+3,3800,Default,Font shaping,12801333
+3,3822,Default,Font shaping,8226125
+3,197,Default,Font shaping,7364667
+3,7945,Default,Font shaping,12224875
+3,2987,Default,Font shaping,13713000
+3,4304,Default,Font shaping,8625208
+3,4619,Default,Font shaping,10419000
+3,67,Default,Font shaping,5997416
+3,2386,Default,Font shaping,7573250
+3,6864,Default,Font shaping,13453666
+3,8758,Default,Font shaping,11797875
+3,6049,Default,Font shaping,15879125
+3,5220,Default,Font shaping,15105208
+3,2056,Default,Font shaping,10189500
+3,8445,Default,Font shaping,13619959
+3,884,Default,Font shaping,4538958
+3,7481,Default,Font shaping,11496667
+3,6428,Default,Font shaping,9730000
+3,950,Default,Font + extraction,5637833
+3,8313,Default,Font + extraction,12668500
+3,3517,Default,Font + extraction,20244500
+3,614,Default,Font + extraction,8035292
+3,1408,Default,Font + extraction,6745500
+3,7104,Default,Font + extraction,13016875
+3,6851,Default,Font + extraction,13036917
+3,1144,Default,Font + extraction,6022500
+3,3943,Default,Font + extraction,8331417
+3,1486,Default,Font + extraction,5938542
+3,6955,Default,Font + extraction,12021458
+3,968,Default,Font + extraction,6997667
+3,2028,Default,Font + extraction,10501625
+3,3657,Default,Font + extraction,10002959
+3,1013,Default,Font + extraction,8288666
+3,6499,Default,Font + extraction,10843750
+3,812,Default,Font + extraction,10048375
+3,3622,Default,Font + extraction,10564291
+3,763,Default,Font + extraction,7381000
+3,2181,Default,Font + extraction,10016792
+3,4744,Default,Font + extraction,10578084
+3,6867,Default,Font + extraction,10552042
+3,2363,Default,Font + extraction,10641625
+3,8858,Default,Font + extraction,7520958
+3,1929,Default,Font + extraction,595667
+3,5054,Default,Font + extraction,11729333
+3,2961,Default,Font + extraction,6801916
+3,1688,Default,Font + extraction,6456625
+3,3078,Default,Font + extraction,7793292
+3,6101,Default,Font + extraction,11330459
+3,1596,Default,Font + extraction,7691958
+3,8974,Default,Font + extraction,10568167
+3,1028,Default,Font + extraction,8747875
+3,976,Default,Font + extraction,7556875
+3,3374,Default,Font + extraction,11835750
+3,8133,Default,Font + extraction,8616958
+3,8711,Default,Font + extraction,7414791
+3,7005,Default,Font + extraction,10997000
+3,5146,Default,Font + extraction,10654875
+3,7628,Default,Font + extraction,13929708
+3,7424,Default,Font + extraction,7146416
+3,5924,Default,Font + extraction,12466459
+3,4911,Default,Font + extraction,15004708
+3,4070,Default,Font + extraction,13995208
+3,2945,Default,Font + extraction,7488250
+3,3999,Default,Font + extraction,11259667
+3,1341,Default,Font + extraction,7826167
+3,4919,Default,Font + extraction,8414500
+3,8604,Default,Font + extraction,12802625
+3,8111,Default,Font + extraction,8613625
+3,5627,Default,Font + extraction,15122250
+3,7353,Default,Font + extraction,11029917
+3,4717,Default,Font + extraction,13679417
+3,1199,Default,Font + extraction,8610083
+3,1934,Default,Font + extraction,2027125
+3,8387,Default,Font + extraction,8925791
+3,6850,Default,Font + extraction,10353417
+3,2702,Default,Font + extraction,9678125
+3,5604,Default,Font + extraction,15418792
+3,2490,Default,Font + extraction,9057291
+3,8011,Default,Font + extraction,9997875
+3,6909,Default,Font + extraction,10448667
+3,642,Default,Font + extraction,7724458
+3,1271,Default,Font + extraction,8222667
+3,5140,Default,Font + extraction,9750167
+3,5572,Default,Font + extraction,11814750
+3,5737,Default,Font + extraction,10233959
+3,8137,Default,Font + extraction,10488458
+3,7474,Default,Font + extraction,7314334
+3,1126,Default,Font + extraction,6321541
+3,1533,Default,Font + extraction,7546125
+3,4422,Default,Font + extraction,9751084
+3,7767,Default,Font + extraction,9246834
+3,1064,Default,Font + extraction,4238125
+3,994,Default,Font + extraction,5741208
+3,5072,Default,Font + extraction,9463917
+3,7301,Default,Font + extraction,13229583
+3,4662,Default,Font + extraction,10951792
+3,6320,Default,Font + extraction,10632541
+3,5685,Default,Font + extraction,15246334
+3,369,Default,Font + extraction,8073667
+3,7564,Default,Font + extraction,13714334
+3,5823,Default,Font + extraction,16181167
+3,2753,Default,Font + extraction,13511000
+3,1918,Default,Font + extraction,2055209
+3,8088,Default,Font + extraction,5653500
+3,965,Default,Font + extraction,9110167
+3,3575,Default,Font + extraction,13235041
+3,4709,Default,Font + extraction,12365125
+3,2119,Default,Font + extraction,9452416
+3,4056,Default,Font + extraction,10106166
+3,6519,Default,Font + extraction,13310917
+3,6405,Default,Font + extraction,13107375
+3,8134,Default,Font + extraction,9735666
+3,1320,Default,Font + extraction,6940167
+3,2725,Default,Font + extraction,11360209
+3,7359,Default,Font + extraction,10988750
+3,6580,Default,Font + extraction,11849916
+3,4552,Default,Font + extraction,11043292
+3,2243,Default,Font + extraction,9986125
+3,7053,Default,Font + extraction,7597958
+3,4561,Default,Font + extraction,12040792
+3,6804,Default,Font + extraction,8718584
+3,5878,Default,Font + extraction,10424167
+3,6233,Default,Font + extraction,3022541
+3,3780,Default,Font + extraction,9919334
+3,2472,Default,Font + extraction,12651250
+3,1359,Default,Font + extraction,8136458
+3,2887,Default,Font + extraction,10689875
+3,2478,Default,Font + extraction,8660000
+3,3800,Default,Font + extraction,13935042
+3,3822,Default,Font + extraction,8838625
+3,197,Default,Font + extraction,8109750
+3,7945,Default,Font + extraction,13461333
+3,2987,Default,Font + extraction,15143791
+3,4304,Default,Font + extraction,9704250
+3,4619,Default,Font + extraction,11380583
+3,67,Default,Font + extraction,6502459
+3,2386,Default,Font + extraction,8240958
+3,6864,Default,Font + extraction,14759584
+3,8758,Default,Font + extraction,13079250
+3,6049,Default,Font + extraction,17537500
+3,5220,Default,Font + extraction,16576375
+3,2056,Default,Font + extraction,11364792
+3,8445,Default,Font + extraction,14734416
+3,884,Default,Font + extraction,4986625
+3,7481,Default,Font + extraction,12673000
+3,6428,Default,Font + extraction,10686875
+3,950,Quality,Engine matched rules,5654958
+3,8313,Quality,Engine matched rules,12334292
+3,3517,Quality,Engine matched rules,19629917
+3,614,Quality,Engine matched rules,7837833
+3,1408,Quality,Engine matched rules,6576584
+3,7104,Quality,Engine matched rules,11254708
+3,6851,Quality,Engine matched rules,12179166
+3,1144,Quality,Engine matched rules,6015042
+3,3943,Quality,Engine matched rules,7847500
+3,1486,Quality,Engine matched rules,6304334
+3,6955,Quality,Engine matched rules,11475458
+3,968,Quality,Engine matched rules,6585875
+3,2028,Quality,Engine matched rules,9183958
+3,3657,Quality,Engine matched rules,10254500
+3,1013,Quality,Engine matched rules,8795958
+3,6499,Quality,Engine matched rules,11121375
+3,812,Quality,Engine matched rules,11547625
+3,3622,Quality,Engine matched rules,10106209
+3,763,Quality,Engine matched rules,8481625
+3,2181,Quality,Engine matched rules,9904291
+3,4744,Quality,Engine matched rules,10494083
+3,6867,Quality,Engine matched rules,10488167
+3,2363,Quality,Engine matched rules,8647125
+3,8858,Quality,Engine matched rules,7724542
+3,1929,Quality,Engine matched rules,706583
+3,5054,Quality,Engine matched rules,11246667
+3,2961,Quality,Engine matched rules,5894959
+3,1688,Quality,Engine matched rules,5949750
+3,3078,Quality,Engine matched rules,6935584
+3,6101,Quality,Engine matched rules,10407084
+3,1596,Quality,Engine matched rules,7112542
+3,8974,Quality,Engine matched rules,9808208
+3,1028,Quality,Engine matched rules,10075875
+3,976,Quality,Engine matched rules,7177292
+3,3374,Quality,Engine matched rules,10729292
+3,8133,Quality,Engine matched rules,7900500
+3,8711,Quality,Engine matched rules,7059292
+3,7005,Quality,Engine matched rules,10064541
+3,5146,Quality,Engine matched rules,10914000
+3,7628,Quality,Engine matched rules,13625083
+3,7424,Quality,Engine matched rules,7217625
+3,5924,Quality,Engine matched rules,11756792
+3,4911,Quality,Engine matched rules,14448584
+3,4070,Quality,Engine matched rules,12364542
+3,2945,Quality,Engine matched rules,6083500
+3,3999,Quality,Engine matched rules,10815459
+3,1341,Quality,Engine matched rules,7464041
+3,4919,Quality,Engine matched rules,8263250
+3,8604,Quality,Engine matched rules,13041584
+3,8111,Quality,Engine matched rules,7904459
+3,5627,Quality,Engine matched rules,15109625
+3,7353,Quality,Engine matched rules,10466959
+3,4717,Quality,Engine matched rules,14083917
+3,1199,Quality,Engine matched rules,8552625
+3,1934,Quality,Engine matched rules,2373333
+3,8387,Quality,Engine matched rules,8197375
+3,6850,Quality,Engine matched rules,9494167
+3,2702,Quality,Engine matched rules,9386458
+3,5604,Quality,Engine matched rules,14775917
+3,2490,Quality,Engine matched rules,8677625
+3,8011,Quality,Engine matched rules,9049125
+3,6909,Quality,Engine matched rules,10239084
+3,642,Quality,Engine matched rules,7243500
+3,1271,Quality,Engine matched rules,7977333
+3,5140,Quality,Engine matched rules,9350000
+3,5572,Quality,Engine matched rules,10873375
+3,5737,Quality,Engine matched rules,9275459
+3,8137,Quality,Engine matched rules,9544417
+3,7474,Quality,Engine matched rules,7173042
+3,1126,Quality,Engine matched rules,7533750
+3,1533,Quality,Engine matched rules,7145625
+3,4422,Quality,Engine matched rules,9888958
+3,7767,Quality,Engine matched rules,8662875
+3,1064,Quality,Engine matched rules,3678750
+3,994,Quality,Engine matched rules,5456875
+3,5072,Quality,Engine matched rules,8793875
+3,7301,Quality,Engine matched rules,12336250
+3,4662,Quality,Engine matched rules,11573417
+3,6320,Quality,Engine matched rules,10131959
+3,5685,Quality,Engine matched rules,16102792
+3,369,Quality,Engine matched rules,8563834
+3,7564,Quality,Engine matched rules,13905792
+3,5823,Quality,Engine matched rules,15640416
+3,2753,Quality,Engine matched rules,11626125
+3,1918,Quality,Engine matched rules,2020750
+3,8088,Quality,Engine matched rules,5340584
+3,965,Quality,Engine matched rules,7645792
+3,3575,Quality,Engine matched rules,13200208
+3,4709,Quality,Engine matched rules,12318500
+3,2119,Quality,Engine matched rules,8328500
+3,4056,Quality,Engine matched rules,9121042
+3,6519,Quality,Engine matched rules,12765041
+3,6405,Quality,Engine matched rules,12605833
+3,8134,Quality,Engine matched rules,8904000
+3,1320,Quality,Engine matched rules,6678875
+3,2725,Quality,Engine matched rules,11011209
+3,7359,Quality,Engine matched rules,9649083
+3,6580,Quality,Engine matched rules,11816000
+3,4552,Quality,Engine matched rules,11595000
+3,2243,Quality,Engine matched rules,8417000
+3,7053,Quality,Engine matched rules,7330459
+3,4561,Quality,Engine matched rules,11956291
+3,6804,Quality,Engine matched rules,8267458
+3,5878,Quality,Engine matched rules,10741042
+3,6233,Quality,Engine matched rules,3216792
+3,3780,Quality,Engine matched rules,10215083
+3,2472,Quality,Engine matched rules,13062125
+3,1359,Quality,Engine matched rules,7804125
+3,2887,Quality,Engine matched rules,9197125
+3,2478,Quality,Engine matched rules,8572791
+3,3800,Quality,Engine matched rules,12054916
+3,3822,Quality,Engine matched rules,9061292
+3,197,Quality,Engine matched rules,8181292
+3,7945,Quality,Engine matched rules,12267375
+3,2987,Quality,Engine matched rules,14235375
+3,4304,Quality,Engine matched rules,8802917
+3,4619,Quality,Engine matched rules,11804375
+3,67,Quality,Engine matched rules,5975584
+3,2386,Quality,Engine matched rules,7736084
+3,6864,Quality,Engine matched rules,15269125
+3,8758,Quality,Engine matched rules,12757583
+3,6049,Quality,Engine matched rules,17895875
+3,5220,Quality,Engine matched rules,16604583
+3,2056,Quality,Engine matched rules,11003750
+3,8445,Quality,Engine matched rules,15858041
+3,884,Quality,Engine matched rules,5002125
+3,7481,Quality,Engine matched rules,11712084
+3,6428,Quality,Engine matched rules,10683333
+3,950,Quality,Font shaping,1952875
+3,8313,Quality,Font shaping,4355666
+3,3517,Quality,Font shaping,6863166
+3,614,Quality,Font shaping,2692250
+3,1408,Quality,Font shaping,2396542
+3,7104,Quality,Font shaping,3920208
+3,6851,Quality,Font shaping,4060584
+3,1144,Quality,Font shaping,2089709
+3,3943,Quality,Font shaping,2746209
+3,1486,Quality,Font shaping,2204958
+3,6955,Quality,Font shaping,3975417
+3,968,Quality,Font shaping,2277709
+3,2028,Quality,Font shaping,3197708
+3,3657,Quality,Font shaping,3642542
+3,1013,Quality,Font shaping,3070209
+3,6499,Quality,Font shaping,4094583
+3,812,Quality,Font shaping,4090125
+3,3622,Quality,Font shaping,3667875
+3,763,Quality,Font shaping,2917125
+3,2181,Quality,Font shaping,3500917
+3,4744,Quality,Font shaping,3787125
+3,6867,Quality,Font shaping,3639166
+3,2363,Quality,Font shaping,3001375
+3,8858,Quality,Font shaping,2761791
+3,1929,Quality,Font shaping,269791
+3,5054,Quality,Font shaping,3970958
+3,2961,Quality,Font shaping,2064500
+3,1688,Quality,Font shaping,2125292
+3,3078,Quality,Font shaping,2413292
+3,6101,Quality,Font shaping,3737167
+3,1596,Quality,Font shaping,2540958
+3,8974,Quality,Font shaping,3476709
+3,1028,Quality,Font shaping,3541208
+3,976,Quality,Font shaping,2602292
+3,3374,Quality,Font shaping,3698375
+3,8133,Quality,Font shaping,2693542
+3,8711,Quality,Font shaping,2482042
+3,7005,Quality,Font shaping,3575750
+3,5146,Quality,Font shaping,3867542
+3,7628,Quality,Font shaping,4785500
+3,7424,Quality,Font shaping,2578584
+3,5924,Quality,Font shaping,4183125
+3,4911,Quality,Font shaping,5277292
+3,4070,Quality,Font shaping,4432750
+3,2945,Quality,Font shaping,2219709
+3,3999,Quality,Font shaping,3816375
+3,1341,Quality,Font shaping,2649083
+3,4919,Quality,Font shaping,3027708
+3,8604,Quality,Font shaping,4626000
+3,8111,Quality,Font shaping,2856417
+3,5627,Quality,Font shaping,5295542
+3,7353,Quality,Font shaping,3819292
+3,4717,Quality,Font shaping,4922750
+3,1199,Quality,Font shaping,3054125
+3,1934,Quality,Font shaping,864458
+3,8387,Quality,Font shaping,2946459
+3,6850,Quality,Font shaping,3343167
+3,2702,Quality,Font shaping,3262959
+3,5604,Quality,Font shaping,5243042
+3,2490,Quality,Font shaping,3047417
+3,8011,Quality,Font shaping,3226083
+3,6909,Quality,Font shaping,3604792
+3,642,Quality,Font shaping,2513375
+3,1271,Quality,Font shaping,3046125
+3,5140,Quality,Font shaping,3286916
+3,5572,Quality,Font shaping,3936625
+3,5737,Quality,Font shaping,3328292
+3,8137,Quality,Font shaping,3518625
+3,7474,Quality,Font shaping,2616208
+3,1126,Quality,Font shaping,2572250
+3,1533,Quality,Font shaping,2506500
+3,4422,Quality,Font shaping,3323792
+3,7767,Quality,Font shaping,3103000
+3,1064,Quality,Font shaping,1259875
+3,994,Quality,Font shaping,2057250
+3,5072,Quality,Font shaping,3092792
+3,7301,Quality,Font shaping,4523708
+3,4662,Quality,Font shaping,4156666
+3,6320,Quality,Font shaping,3644042
+3,5685,Quality,Font shaping,5801959
+3,369,Quality,Font shaping,3008666
+3,7564,Quality,Font shaping,4835583
+3,5823,Quality,Font shaping,5720250
+3,2753,Quality,Font shaping,3876875
+3,1918,Quality,Font shaping,729833
+3,8088,Quality,Font shaping,1935166
+3,965,Quality,Font shaping,2771625
+3,3575,Quality,Font shaping,4641292
+3,4709,Quality,Font shaping,4523208
+3,2119,Quality,Font shaping,2911792
+3,4056,Quality,Font shaping,3278292
+3,6519,Quality,Font shaping,4396917
+3,6405,Quality,Font shaping,4428250
+3,8134,Quality,Font shaping,3154666
+3,1320,Quality,Font shaping,2337834
+3,2725,Quality,Font shaping,3712333
+3,7359,Quality,Font shaping,3415375
+3,6580,Quality,Font shaping,4134000
+3,4552,Quality,Font shaping,4064000
+3,2243,Quality,Font shaping,2855334
+3,7053,Quality,Font shaping,2613458
+3,4561,Quality,Font shaping,4270709
+3,6804,Quality,Font shaping,3028875
+3,5878,Quality,Font shaping,3754291
+3,6233,Quality,Font shaping,1202750
+3,3780,Quality,Font shaping,3634084
+3,2472,Quality,Font shaping,4729833
+3,1359,Quality,Font shaping,2707208
+3,2887,Quality,Font shaping,3125500
+3,2478,Quality,Font shaping,3099000
+3,3800,Quality,Font shaping,4056542
+3,3822,Quality,Font shaping,3306958
+3,197,Quality,Font shaping,2984875
+3,7945,Quality,Font shaping,4474250
+3,2987,Quality,Font shaping,5174542
+3,4304,Quality,Font shaping,3141875
+3,4619,Quality,Font shaping,4311583
+3,67,Quality,Font shaping,2102542
+3,2386,Quality,Font shaping,2745375
+3,6864,Quality,Font shaping,5415917
+3,8758,Quality,Font shaping,4355708
+3,6049,Quality,Font shaping,6311333
+3,5220,Quality,Font shaping,5797916
+3,2056,Quality,Font shaping,3929042
+3,8445,Quality,Font shaping,5313417
+3,884,Quality,Font shaping,1730666
+3,7481,Quality,Font shaping,4383583
+3,6428,Quality,Font shaping,3803667
+3,950,Quality,Font + extraction,2540166
+3,8313,Quality,Font + extraction,5607666
+3,3517,Quality,Font + extraction,10074125
+3,614,Quality,Font + extraction,3729000
+3,1408,Quality,Font + extraction,3038125
+3,7104,Quality,Font + extraction,5742208
+3,6851,Quality,Font + extraction,5500292
+3,1144,Quality,Font + extraction,2677958
+3,3943,Quality,Font + extraction,3606750
+3,1486,Quality,Font + extraction,2860250
+3,6955,Quality,Font + extraction,5331459
+3,968,Quality,Font + extraction,3004375
+3,2028,Quality,Font + extraction,4191000
+3,3657,Quality,Font + extraction,5005334
+3,1013,Quality,Font + extraction,4278083
+3,6499,Quality,Font + extraction,5069666
+3,812,Quality,Font + extraction,5024292
+3,3622,Quality,Font + extraction,4543875
+3,763,Quality,Font + extraction,3637667
+3,2181,Quality,Font + extraction,4372250
+3,4744,Quality,Font + extraction,4672084
+3,6867,Quality,Font + extraction,4650125
+3,2363,Quality,Font + extraction,3939125
+3,8858,Quality,Font + extraction,3447000
+3,1929,Quality,Font + extraction,331958
+3,5054,Quality,Font + extraction,4986542
+3,2961,Quality,Font + extraction,2565375
+3,1688,Quality,Font + extraction,2896000
+3,3078,Quality,Font + extraction,3064875
+3,6101,Quality,Font + extraction,4552041
+3,1596,Quality,Font + extraction,3178375
+3,8974,Quality,Font + extraction,4328250
+3,1028,Quality,Font + extraction,4549375
+3,976,Quality,Font + extraction,3209500
+3,3374,Quality,Font + extraction,4619375
+3,8133,Quality,Font + extraction,3465625
+3,8711,Quality,Font + extraction,3228667
+3,7005,Quality,Font + extraction,4503958
+3,5146,Quality,Font + extraction,4872667
+3,7628,Quality,Font + extraction,6117083
+3,7424,Quality,Font + extraction,3354375
+3,5924,Quality,Font + extraction,5245041
+3,4911,Quality,Font + extraction,6575500
+3,4070,Quality,Font + extraction,5609583
+3,2945,Quality,Font + extraction,2841375
+3,3999,Quality,Font + extraction,4832708
+3,1341,Quality,Font + extraction,3292708
+3,4919,Quality,Font + extraction,3666792
+3,8604,Quality,Font + extraction,5766583
+3,8111,Quality,Font + extraction,3497042
+3,5627,Quality,Font + extraction,6616792
+3,7353,Quality,Font + extraction,4862208
+3,4717,Quality,Font + extraction,6070792
+3,1199,Quality,Font + extraction,3802167
+3,1934,Quality,Font + extraction,1080750
+3,8387,Quality,Font + extraction,3658875
+3,6850,Quality,Font + extraction,4382667
+3,2702,Quality,Font + extraction,4170250
+3,5604,Quality,Font + extraction,6494500
+3,2490,Quality,Font + extraction,3864500
+3,8011,Quality,Font + extraction,4046125
+3,6909,Quality,Font + extraction,4484708
+3,642,Quality,Font + extraction,3262417
+3,1271,Quality,Font + extraction,3593042
+3,5140,Quality,Font + extraction,4238125
+3,5572,Quality,Font + extraction,4897583
+3,5737,Quality,Font + extraction,4151084
+3,8137,Quality,Font + extraction,4346000
+3,7474,Quality,Font + extraction,3200708
+3,1126,Quality,Font + extraction,3370083
+3,1533,Quality,Font + extraction,3161000
+3,4422,Quality,Font + extraction,4280375
+3,7767,Quality,Font + extraction,3854875
+3,1064,Quality,Font + extraction,1589500
+3,994,Quality,Font + extraction,2461583
+3,5072,Quality,Font + extraction,3853375
+3,7301,Quality,Font + extraction,5712292
+3,4662,Quality,Font + extraction,5086458
+3,6320,Quality,Font + extraction,4586750
+3,5685,Quality,Font + extraction,7389250
+3,369,Quality,Font + extraction,3761708
+3,7564,Quality,Font + extraction,6169708
+3,5823,Quality,Font + extraction,7052833
+3,2753,Quality,Font + extraction,5018000
+3,1918,Quality,Font + extraction,917625
+3,8088,Quality,Font + extraction,2422417
+3,965,Quality,Font + extraction,3524625
+3,3575,Quality,Font + extraction,5845792
+3,4709,Quality,Font + extraction,5602042
+3,2119,Quality,Font + extraction,3708959
+3,4056,Quality,Font + extraction,4112667
+3,6519,Quality,Font + extraction,5566041
+3,6405,Quality,Font + extraction,5456916
+3,8134,Quality,Font + extraction,3902875
+3,1320,Quality,Font + extraction,2962958
+3,2725,Quality,Font + extraction,4762959
+3,7359,Quality,Font + extraction,4376208
+3,6580,Quality,Font + extraction,5283125
+3,4552,Quality,Font + extraction,5059709
+3,2243,Quality,Font + extraction,3655166
+3,7053,Quality,Font + extraction,3357292
+3,4561,Quality,Font + extraction,5334666
+3,6804,Quality,Font + extraction,3620250
+3,5878,Quality,Font + extraction,4710042
+3,6233,Quality,Font + extraction,1517792
+3,3780,Quality,Font + extraction,4506917
+3,2472,Quality,Font + extraction,5902250
+3,1359,Quality,Font + extraction,3434166
+3,2887,Quality,Font + extraction,4067417
+3,2478,Quality,Font + extraction,3846000
+3,3800,Quality,Font + extraction,5095834
+3,3822,Quality,Font + extraction,4128417
+3,197,Quality,Font + extraction,3635625
+3,7945,Quality,Font + extraction,5667917
+3,2987,Quality,Font + extraction,6418333
+3,4304,Quality,Font + extraction,3935583
+3,4619,Quality,Font + extraction,5299167
+3,67,Quality,Font + extraction,2617834
+3,2386,Quality,Font + extraction,3466583
+3,6864,Quality,Font + extraction,6582958
+3,8758,Quality,Font + extraction,5574416
+3,6049,Quality,Font + extraction,7952459
+3,5220,Quality,Font + extraction,7297875
+3,2056,Quality,Font + extraction,4964208
+3,8445,Quality,Font + extraction,6711500
+3,884,Quality,Font + extraction,2187458
+3,7481,Quality,Font + extraction,5296416
+3,6428,Quality,Font + extraction,4742875
+3,950,All,Engine matched rules,7882875
+3,8313,All,Engine matched rules,14495000
+3,3517,All,Engine matched rules,22755750
+3,614,All,Engine matched rules,9194375
+3,1408,All,Engine matched rules,7743708
+3,7104,All,Engine matched rules,15736209
+3,6851,All,Engine matched rules,13583750
+3,1144,All,Engine matched rules,7096792
+3,3943,All,Engine matched rules,11013000
+3,1486,All,Engine matched rules,7503875
+3,6955,All,Engine matched rules,16118667
+3,968,All,Engine matched rules,9210709
+3,2028,All,Engine matched rules,10413166
+3,3657,All,Engine matched rules,14420208
+3,1013,All,Engine matched rules,10370542
+3,6499,All,Engine matched rules,13312750
+3,812,All,Engine matched rules,13200000
+3,3622,All,Engine matched rules,11814625
+3,763,All,Engine matched rules,9798542
+3,2181,All,Engine matched rules,11650125
+3,4744,All,Engine matched rules,12005666
+3,6867,All,Engine matched rules,11940500
+3,2363,All,Engine matched rules,10111458
+3,8858,All,Engine matched rules,9146084
+3,1929,All,Engine matched rules,838875
+3,5054,All,Engine matched rules,15941875
+3,2961,All,Engine matched rules,6581584
+3,1688,All,Engine matched rules,6801625
+3,3078,All,Engine matched rules,7888375
+3,6101,All,Engine matched rules,11942667
+3,1596,All,Engine matched rules,8101000
+3,8974,All,Engine matched rules,11399625
+3,1028,All,Engine matched rules,11583667
+3,976,All,Engine matched rules,10170542
+3,3374,All,Engine matched rules,12153375
+3,8133,All,Engine matched rules,8963958
+3,8711,All,Engine matched rules,9920208
+3,7005,All,Engine matched rules,14457334
+3,5146,All,Engine matched rules,12484167
+3,7628,All,Engine matched rules,19544750
+3,7424,All,Engine matched rules,10122875
+3,5924,All,Engine matched rules,16486667
+3,4911,All,Engine matched rules,20789041
+3,4070,All,Engine matched rules,17394500
+3,2945,All,Engine matched rules,7422291
+3,3999,All,Engine matched rules,14964833
+3,1341,All,Engine matched rules,8634084
+3,4919,All,Engine matched rules,9553958
+3,8604,All,Engine matched rules,18638875
+3,8111,All,Engine matched rules,10934750
+3,5627,All,Engine matched rules,21441833
+3,7353,All,Engine matched rules,12098250
+3,4717,All,Engine matched rules,16246875
+3,1199,All,Engine matched rules,9714875
+3,1934,All,Engine matched rules,2837000
+3,8387,All,Engine matched rules,11536250
+3,6850,All,Engine matched rules,10789167
+3,2702,All,Engine matched rules,13138000
+3,5604,All,Engine matched rules,17065292
+3,2490,All,Engine matched rules,10014583
+3,8011,All,Engine matched rules,12992333
+3,6909,All,Engine matched rules,14617333
+3,642,All,Engine matched rules,8450500
+3,1271,All,Engine matched rules,11391209
+3,5140,All,Engine matched rules,10852833
+3,5572,All,Engine matched rules,15163209
+3,5737,All,Engine matched rules,13313375
+3,8137,All,Engine matched rules,10907542
+3,7474,All,Engine matched rules,10140250
+3,1126,All,Engine matched rules,8745708
+3,1533,All,Engine matched rules,9858417
+3,4422,All,Engine matched rules,11241208
+3,7767,All,Engine matched rules,9842500
+3,1064,All,Engine matched rules,4159833
+3,994,All,Engine matched rules,6343250
+3,5072,All,Engine matched rules,10285500
+3,7301,All,Engine matched rules,17667875
+3,4662,All,Engine matched rules,13368625
+3,6320,All,Engine matched rules,11980125
+3,5685,All,Engine matched rules,18992292
+3,369,All,Engine matched rules,12034875
+3,7564,All,Engine matched rules,19452000
+3,5823,All,Engine matched rules,22459500
+3,2753,All,Engine matched rules,16685375
+3,1918,All,Engine matched rules,2343667
+3,8088,All,Engine matched rules,7843417
+3,965,All,Engine matched rules,10822000
+3,3575,All,Engine matched rules,18275375
+3,4709,All,Engine matched rules,17356541
+3,2119,All,Engine matched rules,9785125
+3,4056,All,Engine matched rules,10715916
+3,6519,All,Engine matched rules,14623459
+3,6405,All,Engine matched rules,14970292
+3,8134,All,Engine matched rules,10679833
+3,1320,All,Engine matched rules,7655625
+3,2725,All,Engine matched rules,15354792
+3,7359,All,Engine matched rules,13737334
+3,6580,All,Engine matched rules,16533166
+3,4552,All,Engine matched rules,16107292
+3,2243,All,Engine matched rules,9898541
+3,7053,All,Engine matched rules,10622084
+3,4561,All,Engine matched rules,16920542
+3,6804,All,Engine matched rules,9279875
+3,5878,All,Engine matched rules,12322958
+3,6233,All,Engine matched rules,3619375
+3,3780,All,Engine matched rules,11518250
+3,2472,All,Engine matched rules,18101208
+3,1359,All,Engine matched rules,10809834
+3,2887,All,Engine matched rules,10514125
+3,2478,All,Engine matched rules,10241792
+3,3800,All,Engine matched rules,13775375
+3,3822,All,Engine matched rules,12967875
+3,197,All,Engine matched rules,9550625
+3,7945,All,Engine matched rules,14523750
+3,2987,All,Engine matched rules,20154959
+3,4304,All,Engine matched rules,10584833
+3,4619,All,Engine matched rules,13425041
+3,67,All,Engine matched rules,6797334
+3,2386,All,Engine matched rules,9110667
+3,6864,All,Engine matched rules,17709625
+3,8758,All,Engine matched rules,18093250
+3,6049,All,Engine matched rules,20157417
+3,5220,All,Engine matched rules,23648708
+3,2056,All,Engine matched rules,15519000
+3,8445,All,Engine matched rules,18131708
+3,884,All,Engine matched rules,5642625
+3,7481,All,Engine matched rules,13938583
+3,6428,All,Engine matched rules,15269916
+3,950,All,Font shaping,6347167
+3,8313,All,Font shaping,14198166
+3,3517,All,Font shaping,22977292
+3,614,All,Font shaping,8918334
+3,1408,All,Font shaping,7621542
+3,7104,All,Font shaping,14276875
+3,6851,All,Font shaping,14364750
+3,1144,All,Font shaping,6804709
+3,3943,All,Font shaping,9427959
+3,1486,All,Font shaping,6753416
+3,6955,All,Font shaping,13412959
+3,968,All,Font shaping,7795584
+3,2028,All,Font shaping,11399958
+3,3657,All,Font shaping,11561959
+3,1013,All,Font shaping,9514417
+3,6499,All,Font shaping,12244375
+3,812,All,Font shaping,11419834
+3,3622,All,Font shaping,11878291
+3,763,All,Font shaping,8288875
+3,2181,All,Font shaping,11182583
+3,4744,All,Font shaping,11971875
+3,6867,All,Font shaping,11848417
+3,2363,All,Font shaping,11890375
+3,8858,All,Font shaping,8434041
+3,1929,All,Font shaping,683959
+3,5054,All,Font shaping,13027583
+3,2961,All,Font shaping,7417709
+3,1688,All,Font shaping,6983625
+3,3078,All,Font shaping,8634542
+3,6101,All,Font shaping,12614167
+3,1596,All,Font shaping,8580209
+3,8974,All,Font shaping,11700958
+3,1028,All,Font shaping,10155208
+3,976,All,Font shaping,8393667
+3,3374,All,Font shaping,13079709
+3,8133,All,Font shaping,9756917
+3,8711,All,Font shaping,8258417
+3,7005,All,Font shaping,12274208
+3,5146,All,Font shaping,11822625
+3,7628,All,Font shaping,15480292
+3,7424,All,Font shaping,8153834
+3,5924,All,Font shaping,14011458
+3,4911,All,Font shaping,16261834
+3,4070,All,Font shaping,15291667
+3,2945,All,Font shaping,8031791
+3,3999,All,Font shaping,12578292
+3,1341,All,Font shaping,8599541
+3,4919,All,Font shaping,9655000
+3,8604,All,Font shaping,14217584
+3,8111,All,Font shaping,9588167
+3,5627,All,Font shaping,16748500
+3,7353,All,Font shaping,12469375
+3,4717,All,Font shaping,15600375
+3,1199,All,Font shaping,9615250
+3,1934,All,Font shaping,2309417
+3,8387,All,Font shaping,9887084
+3,6850,All,Font shaping,11545000
+3,2702,All,Font shaping,10888250
+3,5604,All,Font shaping,17111916
+3,2490,All,Font shaping,10283417
+3,8011,All,Font shaping,10891209
+3,6909,All,Font shaping,11611667
+3,642,All,Font shaping,8481042
+3,1271,All,Font shaping,9155958
+3,5140,All,Font shaping,10879166
+3,5572,All,Font shaping,13142292
+3,5737,All,Font shaping,11764917
+3,8137,All,Font shaping,11537209
+3,7474,All,Font shaping,8078209
+3,1126,All,Font shaping,7363750
+3,1533,All,Font shaping,8332958
+3,4422,All,Font shaping,10658792
+3,7767,All,Font shaping,10305458
+3,1064,All,Font shaping,4715542
+3,994,All,Font shaping,6473625
+3,5072,All,Font shaping,10717667
+3,7301,All,Font shaping,14795250
+3,4662,All,Font shaping,12385125
+3,6320,All,Font shaping,11882875
+3,5685,All,Font shaping,17476542
+3,369,All,Font shaping,9143542
+3,7564,All,Font shaping,15186209
+3,5823,All,Font shaping,18094208
+3,2753,All,Font shaping,13366500
+3,1918,All,Font shaping,2261083
+3,8088,All,Font shaping,6086792
+3,965,All,Font shaping,9601791
+3,3575,All,Font shaping,14897459
+3,4709,All,Font shaping,13969916
+3,2119,All,Font shaping,10533125
+3,4056,All,Font shaping,11296334
+3,6519,All,Font shaping,14645542
+3,6405,All,Font shaping,14570625
+3,8134,All,Font shaping,10726792
+3,1320,All,Font shaping,7728291
+3,2725,All,Font shaping,12466791
+3,7359,All,Font shaping,12126709
+3,6580,All,Font shaping,13048833
+3,4552,All,Font shaping,12652916
+3,2243,All,Font shaping,10951500
+3,7053,All,Font shaping,8343458
+3,4561,All,Font shaping,13404875
+3,6804,All,Font shaping,9807417
+3,5878,All,Font shaping,11643792
+3,6233,All,Font shaping,3475208
+3,3780,All,Font shaping,11229375
+3,2472,All,Font shaping,14288958
+3,1359,All,Font shaping,8983167
+3,2887,All,Font shaping,11863209
+3,2478,All,Font shaping,9414459
+3,3800,All,Font shaping,15071542
+3,3822,All,Font shaping,10163791
+3,197,All,Font shaping,9161250
+3,7945,All,Font shaping,15054333
+3,2987,All,Font shaping,16913125
+3,4304,All,Font shaping,10586750
+3,4619,All,Font shaping,12742750
+3,67,All,Font shaping,7270041
+3,2386,All,Font shaping,9140584
+3,6864,All,Font shaping,16647208
+3,8758,All,Font shaping,14403916
+3,6049,All,Font shaping,19848333
+3,5220,All,Font shaping,18734458
+3,2056,All,Font shaping,12763375
+3,8445,All,Font shaping,16786708
+3,884,All,Font shaping,5552792
+3,7481,All,Font shaping,14192500
+3,6428,All,Font shaping,12245875
+3,950,All,Font + extraction,6776584
+3,8313,All,Font + extraction,15280459
+3,3517,All,Font + extraction,24766583
+3,614,All,Font + extraction,9714416
+3,1408,All,Font + extraction,8132250
+3,7104,All,Font + extraction,15457292
+3,6851,All,Font + extraction,15684875
+3,1144,All,Font + extraction,7280666
+3,3943,All,Font + extraction,9903666
+3,1486,All,Font + extraction,7188250
+3,6955,All,Font + extraction,14485000
+3,968,All,Font + extraction,8365125
+3,2028,All,Font + extraction,12241375
+3,3657,All,Font + extraction,12489584
+3,1013,All,Font + extraction,10226042
+3,6499,All,Font + extraction,13488583
+3,812,All,Font + extraction,12622292
+3,3622,All,Font + extraction,12858458
+3,763,All,Font + extraction,8998583
+3,2181,All,Font + extraction,12003458
+3,4744,All,Font + extraction,13882833
+3,6867,All,Font + extraction,16559208
+3,2363,All,Font + extraction,12940500
+3,8858,All,Font + extraction,9579708
+3,1929,All,Font + extraction,780958
+3,5054,All,Font + extraction,14533292
+3,2961,All,Font + extraction,8414375
+3,1688,All,Font + extraction,7893541
+3,3078,All,Font + extraction,11774791
+3,6101,All,Font + extraction,28282208
+3,1596,All,Font + extraction,17605125
+3,8974,All,Font + extraction,20587834
+3,1028,All,Font + extraction,19731666
+3,976,All,Font + extraction,10004209
+3,3374,All,Font + extraction,14469875
+3,8133,All,Font + extraction,10548667
+3,8711,All,Font + extraction,9296708
+3,7005,All,Font + extraction,13460583
+3,5146,All,Font + extraction,13159667
+3,7628,All,Font + extraction,17541125
+3,7424,All,Font + extraction,9175542
+3,5924,All,Font + extraction,16370583
+3,4911,All,Font + extraction,19735542
+3,4070,All,Font + extraction,16897792
+3,2945,All,Font + extraction,8652417
+3,3999,All,Font + extraction,13198042
+3,1341,All,Font + extraction,9173875
+3,4919,All,Font + extraction,10068250
+3,8604,All,Font + extraction,15359667
+3,8111,All,Font + extraction,10216875
+3,5627,All,Font + extraction,18219500
+3,7353,All,Font + extraction,13884209
+3,4717,All,Font + extraction,16986625
+3,1199,All,Font + extraction,10485125
+3,1934,All,Font + extraction,2529416
+3,8387,All,Font + extraction,10572583
+3,6850,All,Font + extraction,12177583
+3,2702,All,Font + extraction,11614792
+3,5604,All,Font + extraction,18250542
+3,2490,All,Font + extraction,10837708
+3,8011,All,Font + extraction,11544541
+3,6909,All,Font + extraction,12936542
+3,642,All,Font + extraction,9152208
+3,1271,All,Font + extraction,10154459
+3,5140,All,Font + extraction,12039000
+3,5572,All,Font + extraction,14442750
+3,5737,All,Font + extraction,13542375
+3,8137,All,Font + extraction,12745042
+3,7474,All,Font + extraction,10429250
+3,1126,All,Font + extraction,8212709
+3,1533,All,Font + extraction,9253625
+3,4422,All,Font + extraction,14024833
+3,7767,All,Font + extraction,11371250
+3,1064,All,Font + extraction,4997167
+3,994,All,Font + extraction,6820209
+3,5072,All,Font + extraction,11257959
+3,7301,All,Font + extraction,15923750
+3,4662,All,Font + extraction,13528375
+3,6320,All,Font + extraction,13555500
+3,5685,All,Font + extraction,19463750
+3,369,All,Font + extraction,11015459
+3,7564,All,Font + extraction,17012959
+3,5823,All,Font + extraction,19246709
+3,2753,All,Font + extraction,14314541
+3,1918,All,Font + extraction,2519125
+3,8088,All,Font + extraction,6571042
+3,965,All,Font + extraction,10389458
+3,3575,All,Font + extraction,15909000
+3,4709,All,Font + extraction,14912208
+3,2119,All,Font + extraction,11142917
+3,4056,All,Font + extraction,11716375
+3,6519,All,Font + extraction,15433000
+3,6405,All,Font + extraction,15447084
+3,8134,All,Font + extraction,11252000
+3,1320,All,Font + extraction,8281625
+3,2725,All,Font + extraction,13336917
+3,7359,All,Font + extraction,12750500
+3,6580,All,Font + extraction,13747833
+3,4552,All,Font + extraction,13328333
+3,2243,All,Font + extraction,11547500
+3,7053,All,Font + extraction,8890625
+3,4561,All,Font + extraction,14329500
+3,6804,All,Font + extraction,10209792
+3,5878,All,Font + extraction,12533500
+3,6233,All,Font + extraction,3773625
+3,3780,All,Font + extraction,12005583
+3,2472,All,Font + extraction,15365708
+3,1359,All,Font + extraction,9407542
+3,2887,All,Font + extraction,12451125
+3,2478,All,Font + extraction,10120667
+3,3800,All,Font + extraction,16216875
+3,3822,All,Font + extraction,10887416
+3,197,All,Font + extraction,9824084
+3,7945,All,Font + extraction,15779000
+3,2987,All,Font + extraction,17943250
+3,4304,All,Font + extraction,11302709
+3,4619,All,Font + extraction,13776500
+3,67,All,Font + extraction,7527416
+3,2386,All,Font + extraction,9879625
+3,6864,All,Font + extraction,18239708
+3,8758,All,Font + extraction,15383542
+3,6049,All,Font + extraction,21254666
+3,5220,All,Font + extraction,20031875
+3,2056,All,Font + extraction,13459667
+3,8445,All,Font + extraction,17803125
+3,884,All,Font + extraction,6092542
+3,7481,All,Font + extraction,15533125
+3,6428,All,Font + extraction,13195334
+4,950,All,Font + extraction,6801500
+4,8313,All,Font + extraction,15553125
+4,3517,All,Font + extraction,25222125
+4,614,All,Font + extraction,9750542
+4,1408,All,Font + extraction,8295042
+4,7104,All,Font + extraction,15973292
+4,6851,All,Font + extraction,16026333
+4,1144,All,Font + extraction,7470500
+4,3943,All,Font + extraction,10361250
+4,1486,All,Font + extraction,7513166
+4,6955,All,Font + extraction,14686834
+4,968,All,Font + extraction,8642667
+4,2028,All,Font + extraction,12580292
+4,3657,All,Font + extraction,12619541
+4,1013,All,Font + extraction,10633958
+4,6499,All,Font + extraction,13869708
+4,812,All,Font + extraction,12831625
+4,3622,All,Font + extraction,12995709
+4,763,All,Font + extraction,9279417
+4,2181,All,Font + extraction,12400083
+4,4744,All,Font + extraction,13294000
+4,6867,All,Font + extraction,12945375
+4,2363,All,Font + extraction,12923958
+4,8858,All,Font + extraction,9481958
+4,1929,All,Font + extraction,770958
+4,5054,All,Font + extraction,14168333
+4,2961,All,Font + extraction,8189958
+4,1688,All,Font + extraction,8097250
+4,3078,All,Font + extraction,9677042
+4,6101,All,Font + extraction,13657583
+4,1596,All,Font + extraction,9109875
+4,8974,All,Font + extraction,12746750
+4,1028,All,Font + extraction,11354417
+4,976,All,Font + extraction,9362083
+4,3374,All,Font + extraction,14110167
+4,8133,All,Font + extraction,10471875
+4,8711,All,Font + extraction,9058083
+4,7005,All,Font + extraction,13587959
+4,5146,All,Font + extraction,12970875
+4,7628,All,Font + extraction,16952667
+4,7424,All,Font + extraction,8934334
+4,5924,All,Font + extraction,15292792
+4,4911,All,Font + extraction,17819083
+4,4070,All,Font + extraction,16683167
+4,2945,All,Font + extraction,8686041
+4,3999,All,Font + extraction,13262000
+4,1341,All,Font + extraction,9152750
+4,4919,All,Font + extraction,10128083
+4,8604,All,Font + extraction,15507167
+4,8111,All,Font + extraction,10049083
+4,5627,All,Font + extraction,17824167
+4,7353,All,Font + extraction,13256750
+4,4717,All,Font + extraction,16729459
+4,1199,All,Font + extraction,10843250
+4,1934,All,Font + extraction,2606917
+4,8387,All,Font + extraction,10703084
+4,6850,All,Font + extraction,12159125
+4,2702,All,Font + extraction,11772416
+4,5604,All,Font + extraction,18262334
+4,2490,All,Font + extraction,11173000
+4,8011,All,Font + extraction,11801250
+4,6909,All,Font + extraction,12719625
+4,642,All,Font + extraction,9019458
+4,1271,All,Font + extraction,10015208
+4,5140,All,Font + extraction,11889042
+4,5572,All,Font + extraction,14368208
+4,5737,All,Font + extraction,12287166
+4,8137,All,Font + extraction,12478375
+4,7474,All,Font + extraction,8768584
+4,1126,All,Font + extraction,7834250
+4,1533,All,Font + extraction,9021459
+4,4422,All,Font + extraction,11588416
+4,7767,All,Font + extraction,11004625
+4,1064,All,Font + extraction,4888667
+4,994,All,Font + extraction,6899959
+4,5072,All,Font + extraction,11343750
+4,7301,All,Font + extraction,15688250
+4,4662,All,Font + extraction,13263875
+4,6320,All,Font + extraction,12618166
+4,5685,All,Font + extraction,19009708
+4,369,All,Font + extraction,10005542
+4,7564,All,Font + extraction,16428875
+4,5823,All,Font + extraction,19598291
+4,2753,All,Font + extraction,14485917
+4,1918,All,Font + extraction,2451292
+4,8088,All,Font + extraction,6646125
+4,965,All,Font + extraction,10691000
+4,3575,All,Font + extraction,16028958
+4,4709,All,Font + extraction,15101375
+4,2119,All,Font + extraction,11281625
+4,4056,All,Font + extraction,11801459
+4,6519,All,Font + extraction,15822708
+4,6405,All,Font + extraction,15667292
+4,8134,All,Font + extraction,11495125
+4,1320,All,Font + extraction,8260417
+4,2725,All,Font + extraction,13394708
+4,7359,All,Font + extraction,13207708
+4,6580,All,Font + extraction,14002708
+4,4552,All,Font + extraction,13348334
+4,2243,All,Font + extraction,11688458
+4,7053,All,Font + extraction,8772459
+4,4561,All,Font + extraction,14360708
+4,6804,All,Font + extraction,10470167
+4,5878,All,Font + extraction,12709833
+4,6233,All,Font + extraction,3795417
+4,3780,All,Font + extraction,12162083
+4,2472,All,Font + extraction,15754958
+4,1359,All,Font + extraction,9665333
+4,2887,All,Font + extraction,12223417
+4,2478,All,Font + extraction,10161500
+4,3800,All,Font + extraction,16171417
+4,3822,All,Font + extraction,10885125
+4,197,All,Font + extraction,9797417
+4,7945,All,Font + extraction,16216917
+4,2987,All,Font + extraction,18210542
+4,4304,All,Font + extraction,11480250
+4,4619,All,Font + extraction,13753750
+4,67,All,Font + extraction,7710125
+4,2386,All,Font + extraction,9766666
+4,6864,All,Font + extraction,17859334
+4,8758,All,Font + extraction,15365416
+4,6049,All,Font + extraction,21380834
+4,5220,All,Font + extraction,19859083
+4,2056,All,Font + extraction,13518584
+4,8445,All,Font + extraction,17922625
+4,884,All,Font + extraction,5911541
+4,7481,All,Font + extraction,15207875
+4,6428,All,Font + extraction,13004792
+4,950,All,Font shaping,6341542
+4,8313,All,Font shaping,14234875
+4,3517,All,Font shaping,22679459
+4,614,All,Font shaping,8913542
+4,1408,All,Font shaping,7576917
+4,7104,All,Font shaping,14407834
+4,6851,All,Font shaping,14649208
+4,1144,All,Font shaping,6789459
+4,3943,All,Font shaping,9204667
+4,1486,All,Font shaping,6656959
+4,6955,All,Font shaping,13390250
+4,968,All,Font shaping,7715917
+4,2028,All,Font shaping,11492541
+4,3657,All,Font shaping,11321917
+4,1013,All,Font shaping,9578208
+4,6499,All,Font shaping,12346542
+4,812,All,Font shaping,11591916
+4,3622,All,Font shaping,12102500
+4,763,All,Font shaping,8366167
+4,2181,All,Font shaping,11071333
+4,4744,All,Font shaping,11943083
+4,6867,All,Font shaping,12017917
+4,2363,All,Font shaping,11670875
+4,8858,All,Font shaping,8529042
+4,1929,All,Font shaping,692959
+4,5054,All,Font shaping,12882000
+4,2961,All,Font shaping,7499625
+4,1688,All,Font shaping,7098750
+4,3078,All,Font shaping,8655208
+4,6101,All,Font shaping,12606625
+4,1596,All,Font shaping,8488500
+4,8974,All,Font shaping,11702667
+4,1028,All,Font shaping,10151916
+4,976,All,Font shaping,8287000
+4,3374,All,Font shaping,13158583
+4,8133,All,Font shaping,9627125
+4,8711,All,Font shaping,8301542
+4,7005,All,Font shaping,12229875
+4,5146,All,Font shaping,11831584
+4,7628,All,Font shaping,15382875
+4,7424,All,Font shaping,7931500
+4,5924,All,Font shaping,13628541
+4,4911,All,Font shaping,16475750
+4,4070,All,Font shaping,15331209
+4,2945,All,Font shaping,8129625
+4,3999,All,Font shaping,12398000
+4,1341,All,Font shaping,8572667
+4,4919,All,Font shaping,9487750
+4,8604,All,Font shaping,14545625
+4,8111,All,Font shaping,9586333
+4,5627,All,Font shaping,16754416
+4,7353,All,Font shaping,12366083
+4,4717,All,Font shaping,15230791
+4,1199,All,Font shaping,9764125
+4,1934,All,Font shaping,2323917
+4,8387,All,Font shaping,9934000
+4,6850,All,Font shaping,11344958
+4,2702,All,Font shaping,10831667
+4,5604,All,Font shaping,17061208
+4,2490,All,Font shaping,10126333
+4,8011,All,Font shaping,10891291
+4,6909,All,Font shaping,11711000
+4,642,All,Font shaping,8322292
+4,1271,All,Font shaping,9246000
+4,5140,All,Font shaping,10832084
+4,5572,All,Font shaping,13002750
+4,5737,All,Font shaping,11584125
+4,8137,All,Font shaping,11584250
+4,7474,All,Font shaping,8178834
+4,1126,All,Font shaping,7400958
+4,1533,All,Font shaping,8546583
+4,4422,All,Font shaping,10783459
+4,7767,All,Font shaping,10302250
+4,1064,All,Font shaping,4636708
+4,994,All,Font shaping,6358375
+4,5072,All,Font shaping,10656459
+4,7301,All,Font shaping,14754917
+4,4662,All,Font shaping,12455250
+4,6320,All,Font shaping,11922500
+4,5685,All,Font shaping,17303500
+4,369,All,Font shaping,9180333
+4,7564,All,Font shaping,15365500
+4,5823,All,Font shaping,18098791
+4,2753,All,Font shaping,13508583
+4,1918,All,Font shaping,2273083
+4,8088,All,Font shaping,6172000
+4,965,All,Font shaping,9824125
+4,3575,All,Font shaping,14834541
+4,4709,All,Font shaping,14278459
+4,2119,All,Font shaping,10621125
+4,4056,All,Font shaping,11174000
+4,6519,All,Font shaping,14615375
+4,6405,All,Font shaping,14488541
+4,8134,All,Font shaping,10805625
+4,1320,All,Font shaping,7630542
+4,2725,All,Font shaping,12425166
+4,7359,All,Font shaping,12265250
+4,6580,All,Font shaping,13106125
+4,4552,All,Font shaping,12510667
+4,2243,All,Font shaping,10927083
+4,7053,All,Font shaping,8357875
+4,4561,All,Font shaping,13457250
+4,6804,All,Font shaping,9734625
+4,5878,All,Font shaping,11777625
+4,6233,All,Font shaping,3505084
+4,3780,All,Font shaping,11101500
+4,2472,All,Font shaping,14490083
+4,1359,All,Font shaping,9069333
+4,2887,All,Font shaping,11686417
+4,2478,All,Font shaping,9507083
+4,3800,All,Font shaping,15098625
+4,3822,All,Font shaping,10135417
+4,197,All,Font shaping,9156458
+4,7945,All,Font shaping,15019000
+4,2987,All,Font shaping,16941125
+4,4304,All,Font shaping,10542583
+4,4619,All,Font shaping,12863209
+4,67,All,Font shaping,7168542
+4,2386,All,Font shaping,9094541
+4,6864,All,Font shaping,16453084
+4,8758,All,Font shaping,14280208
+4,6049,All,Font shaping,19784709
+4,5220,All,Font shaping,18567000
+4,2056,All,Font shaping,12542375
+4,8445,All,Font shaping,16502583
+4,884,All,Font shaping,5503916
+4,7481,All,Font shaping,13993834
+4,6428,All,Font shaping,11819334
+4,950,All,Engine matched rules,7809750
+4,8313,All,Engine matched rules,14114000
+4,3517,All,Engine matched rules,22779958
+4,614,All,Engine matched rules,9227209
+4,1408,All,Engine matched rules,7732958
+4,7104,All,Engine matched rules,15898208
+4,6851,All,Engine matched rules,13952292
+4,1144,All,Engine matched rules,7098083
+4,3943,All,Engine matched rules,10814958
+4,1486,All,Engine matched rules,7416500
+4,6955,All,Engine matched rules,16186500
+4,968,All,Engine matched rules,9230291
+4,2028,All,Engine matched rules,10370084
+4,3657,All,Engine matched rules,14418500
+4,1013,All,Engine matched rules,10278917
+4,6499,All,Engine matched rules,13224083
+4,812,All,Engine matched rules,13105209
+4,3622,All,Engine matched rules,12088416
+4,763,All,Engine matched rules,9794083
+4,2181,All,Engine matched rules,11628834
+4,4744,All,Engine matched rules,11935625
+4,6867,All,Engine matched rules,11820042
+4,2363,All,Engine matched rules,9759708
+4,8858,All,Engine matched rules,9088250
+4,1929,All,Engine matched rules,859542
+4,5054,All,Engine matched rules,16065250
+4,2961,All,Engine matched rules,6579791
+4,1688,All,Engine matched rules,6853041
+4,3078,All,Engine matched rules,7875458
+4,6101,All,Engine matched rules,11870083
+4,1596,All,Engine matched rules,8087500
+4,8974,All,Engine matched rules,11579833
+4,1028,All,Engine matched rules,11557916
+4,976,All,Engine matched rules,10166000
+4,3374,All,Engine matched rules,12244875
+4,8133,All,Engine matched rules,8932500
+4,8711,All,Engine matched rules,9772292
+4,7005,All,Engine matched rules,14498000
+4,5146,All,Engine matched rules,12579834
+4,7628,All,Engine matched rules,19635875
+4,7424,All,Engine matched rules,10264708
+4,5924,All,Engine matched rules,16353125
+4,4911,All,Engine matched rules,20726958
+4,4070,All,Engine matched rules,17272792
+4,2945,All,Engine matched rules,7317041
+4,3999,All,Engine matched rules,15013083
+4,1341,All,Engine matched rules,8657750
+4,4919,All,Engine matched rules,9508208
+4,8604,All,Engine matched rules,18537541
+4,8111,All,Engine matched rules,11036625
+4,5627,All,Engine matched rules,21310875
+4,7353,All,Engine matched rules,12073875
+4,4717,All,Engine matched rules,15878459
+4,1199,All,Engine matched rules,9762417
+4,1934,All,Engine matched rules,2771292
+4,8387,All,Engine matched rules,11434834
+4,6850,All,Engine matched rules,10666833
+4,2702,All,Engine matched rules,13078875
+4,5604,All,Engine matched rules,16921334
+4,2490,All,Engine matched rules,9749333
+4,8011,All,Engine matched rules,12887833
+4,6909,All,Engine matched rules,14321458
+4,642,All,Engine matched rules,8299041
+4,1271,All,Engine matched rules,11250500
+4,5140,All,Engine matched rules,10700291
+4,5572,All,Engine matched rules,15042541
+4,5737,All,Engine matched rules,13296709
+4,8137,All,Engine matched rules,10976167
+4,7474,All,Engine matched rules,10272166
+4,1126,All,Engine matched rules,8773792
+4,1533,All,Engine matched rules,9806541
+4,4422,All,Engine matched rules,11216042
+4,7767,All,Engine matched rules,9884042
+4,1064,All,Engine matched rules,4128417
+4,994,All,Engine matched rules,6263541
+4,5072,All,Engine matched rules,10155750
+4,7301,All,Engine matched rules,17665750
+4,4662,All,Engine matched rules,13022167
+4,6320,All,Engine matched rules,11901333
+4,5685,All,Engine matched rules,19069792
+4,369,All,Engine matched rules,11975333
+4,7564,All,Engine matched rules,19278250
+4,5823,All,Engine matched rules,22337958
+4,2753,All,Engine matched rules,16412792
+4,1918,All,Engine matched rules,2315250
+4,8088,All,Engine matched rules,7745375
+4,965,All,Engine matched rules,10868833
+4,3575,All,Engine matched rules,18230958
+4,4709,All,Engine matched rules,17139250
+4,2119,All,Engine matched rules,9811791
+4,4056,All,Engine matched rules,10587292
+4,6519,All,Engine matched rules,14523458
+4,6405,All,Engine matched rules,14596833
+4,8134,All,Engine matched rules,10577000
+4,1320,All,Engine matched rules,7632459
+4,2725,All,Engine matched rules,15232541
+4,7359,All,Engine matched rules,13508833
+4,6580,All,Engine matched rules,16611833
+4,4552,All,Engine matched rules,16082500
+4,2243,All,Engine matched rules,9909083
+4,7053,All,Engine matched rules,10527709
+4,4561,All,Engine matched rules,17265917
+4,6804,All,Engine matched rules,9365416
+4,5878,All,Engine matched rules,12329417
+4,6233,All,Engine matched rules,3737833
+4,3780,All,Engine matched rules,11661667
+4,2472,All,Engine matched rules,18181542
+4,1359,All,Engine matched rules,11028459
+4,2887,All,Engine matched rules,10544917
+4,2478,All,Engine matched rules,9907584
+4,3800,All,Engine matched rules,13611625
+4,3822,All,Engine matched rules,13103666
+4,197,All,Engine matched rules,9410250
+4,7945,All,Engine matched rules,14435250
+4,2987,All,Engine matched rules,20037000
+4,4304,All,Engine matched rules,10366417
+4,4619,All,Engine matched rules,13583334
+4,67,All,Engine matched rules,6561041
+4,2386,All,Engine matched rules,9137000
+4,6864,All,Engine matched rules,17621833
+4,8758,All,Engine matched rules,17832833
+4,6049,All,Engine matched rules,19999459
+4,5220,All,Engine matched rules,23306958
+4,2056,All,Engine matched rules,15390416
+4,8445,All,Engine matched rules,18243542
+4,884,All,Engine matched rules,5657750
+4,7481,All,Engine matched rules,13688750
+4,6428,All,Engine matched rules,14991042
+4,950,Quality,Font + extraction,2508666
+4,8313,Quality,Font + extraction,5507875
+4,3517,Quality,Font + extraction,8812584
+4,614,Quality,Font + extraction,3494500
+4,1408,Quality,Font + extraction,2964916
+4,7104,Quality,Font + extraction,4956958
+4,6851,Quality,Font + extraction,5203042
+4,1144,Quality,Font + extraction,2671708
+4,3943,Quality,Font + extraction,3515167
+4,1486,Quality,Font + extraction,2877042
+4,6955,Quality,Font + extraction,5151291
+4,968,Quality,Font + extraction,2823125
+4,2028,Quality,Font + extraction,4062375
+4,3657,Quality,Font + extraction,4602667
+4,1013,Quality,Font + extraction,3922959
+4,6499,Quality,Font + extraction,5113542
+4,812,Quality,Font + extraction,5033583
+4,3622,Quality,Font + extraction,4400334
+4,763,Quality,Font + extraction,3572833
+4,2181,Quality,Font + extraction,4304291
+4,4744,Quality,Font + extraction,4601584
+4,6867,Quality,Font + extraction,4577542
+4,2363,Quality,Font + extraction,3836750
+4,8858,Quality,Font + extraction,3437250
+4,1929,Quality,Font + extraction,320416
+4,5054,Quality,Font + extraction,4978292
+4,2961,Quality,Font + extraction,2598334
+4,1688,Quality,Font + extraction,2633042
+4,3078,Quality,Font + extraction,3053667
+4,6101,Quality,Font + extraction,4440541
+4,1596,Quality,Font + extraction,3163375
+4,8974,Quality,Font + extraction,4384500
+4,1028,Quality,Font + extraction,4442375
+4,976,Quality,Font + extraction,3092916
+4,3374,Quality,Font + extraction,4544792
+4,8133,Quality,Font + extraction,3415708
+4,8711,Quality,Font + extraction,3113750
+4,7005,Quality,Font + extraction,4594250
+4,5146,Quality,Font + extraction,4856875
+4,7628,Quality,Font + extraction,6136167
+4,7424,Quality,Font + extraction,3192583
+4,5924,Quality,Font + extraction,5065542
+4,4911,Quality,Font + extraction,6406291
+4,4070,Quality,Font + extraction,5427000
+4,2945,Quality,Font + extraction,3956125
+4,3999,Quality,Font + extraction,4814084
+4,1341,Quality,Font + extraction,3371792
+4,4919,Quality,Font + extraction,3721333
+4,8604,Quality,Font + extraction,5971834
+4,8111,Quality,Font + extraction,3723834
+4,5627,Quality,Font + extraction,6544625
+4,7353,Quality,Font + extraction,4754958
+4,4717,Quality,Font + extraction,6119458
+4,1199,Quality,Font + extraction,3870125
+4,1934,Quality,Font + extraction,1093584
+4,8387,Quality,Font + extraction,3697917
+4,6850,Quality,Font + extraction,4290417
+4,2702,Quality,Font + extraction,4136208
+4,5604,Quality,Font + extraction,6473667
+4,2490,Quality,Font + extraction,3848041
+4,8011,Quality,Font + extraction,4134041
+4,6909,Quality,Font + extraction,4487750
+4,642,Quality,Font + extraction,3189209
+4,1271,Quality,Font + extraction,3577292
+4,5140,Quality,Font + extraction,3968500
+4,5572,Quality,Font + extraction,4843583
+4,5737,Quality,Font + extraction,4079416
+4,8137,Quality,Font + extraction,4376333
+4,7474,Quality,Font + extraction,3119500
+4,1126,Quality,Font + extraction,3316667
+4,1533,Quality,Font + extraction,3131084
+4,4422,Quality,Font + extraction,4140750
+4,7767,Quality,Font + extraction,3821917
+4,1064,Quality,Font + extraction,1549958
+4,994,Quality,Font + extraction,2438709
+4,5072,Quality,Font + extraction,3880583
+4,7301,Quality,Font + extraction,5587875
+4,4662,Quality,Font + extraction,5137833
+4,6320,Quality,Font + extraction,4677542
+4,5685,Quality,Font + extraction,7236000
+4,369,Quality,Font + extraction,3773708
+4,7564,Quality,Font + extraction,6190333
+4,5823,Quality,Font + extraction,7101834
+4,2753,Quality,Font + extraction,5005083
+4,1918,Quality,Font + extraction,907666
+4,8088,Quality,Font + extraction,2354125
+4,965,Quality,Font + extraction,3452834
+4,3575,Quality,Font + extraction,5841250
+4,4709,Quality,Font + extraction,5557541
+4,2119,Quality,Font + extraction,3728792
+4,4056,Quality,Font + extraction,4007875
+4,6519,Quality,Font + extraction,5572791
+4,6405,Quality,Font + extraction,5503042
+4,8134,Quality,Font + extraction,3841083
+4,1320,Quality,Font + extraction,3052416
+4,2725,Quality,Font + extraction,4630500
+4,7359,Quality,Font + extraction,4294333
+4,6580,Quality,Font + extraction,5180292
+4,4552,Quality,Font + extraction,4975417
+4,2243,Quality,Font + extraction,3615333
+4,7053,Quality,Font + extraction,3290292
+4,4561,Quality,Font + extraction,5345333
+4,6804,Quality,Font + extraction,3632709
+4,5878,Quality,Font + extraction,4758542
+4,6233,Quality,Font + extraction,1425666
+4,3780,Quality,Font + extraction,4557791
+4,2472,Quality,Font + extraction,5911541
+4,1359,Quality,Font + extraction,3441958
+4,2887,Quality,Font + extraction,4003708
+4,2478,Quality,Font + extraction,3877792
+4,3800,Quality,Font + extraction,5201500
+4,3822,Quality,Font + extraction,4126083
+4,197,Quality,Font + extraction,3661542
+4,7945,Quality,Font + extraction,5651750
+4,2987,Quality,Font + extraction,6384167
+4,4304,Quality,Font + extraction,3967959
+4,4619,Quality,Font + extraction,5261667
+4,67,Quality,Font + extraction,2682000
+4,2386,Quality,Font + extraction,3403000
+4,6864,Quality,Font + extraction,6720375
+4,8758,Quality,Font + extraction,5492417
+4,6049,Quality,Font + extraction,8137375
+4,5220,Quality,Font + extraction,7178666
+4,2056,Quality,Font + extraction,4915667
+4,8445,Quality,Font + extraction,6768083
+4,884,Quality,Font + extraction,2191250
+4,7481,Quality,Font + extraction,5392083
+4,6428,Quality,Font + extraction,4765666
+4,950,Quality,Font shaping,2055334
+4,8313,Quality,Font shaping,4377500
+4,3517,Quality,Font shaping,7037917
+4,614,Quality,Font shaping,2799542
+4,1408,Quality,Font shaping,2382333
+4,7104,Quality,Font shaping,3980208
+4,6851,Quality,Font shaping,4041417
+4,1144,Quality,Font shaping,2090458
+4,3943,Quality,Font shaping,2785959
+4,1486,Quality,Font shaping,2196583
+4,6955,Quality,Font shaping,3931792
+4,968,Quality,Font shaping,2354625
+4,2028,Quality,Font shaping,3237083
+4,3657,Quality,Font shaping,3674917
+4,1013,Quality,Font shaping,3114000
+4,6499,Quality,Font shaping,4048208
+4,812,Quality,Font shaping,4118583
+4,3622,Quality,Font shaping,3540375
+4,763,Quality,Font shaping,2897917
+4,2181,Quality,Font shaping,3616708
+4,4744,Quality,Font shaping,3690416
+4,6867,Quality,Font shaping,3632917
+4,2363,Quality,Font shaping,3012083
+4,8858,Quality,Font shaping,2807084
+4,1929,Quality,Font shaping,252958
+4,5054,Quality,Font shaping,3842500
+4,2961,Quality,Font shaping,2050333
+4,1688,Quality,Font shaping,2082083
+4,3078,Quality,Font shaping,2491500
+4,6101,Quality,Font shaping,3593375
+4,1596,Quality,Font shaping,2549542
+4,8974,Quality,Font shaping,3455125
+4,1028,Quality,Font shaping,3546125
+4,976,Quality,Font shaping,2549792
+4,3374,Quality,Font shaping,3657500
+4,8133,Quality,Font shaping,2727708
+4,8711,Quality,Font shaping,2484083
+4,7005,Quality,Font shaping,3626375
+4,5146,Quality,Font shaping,3940458
+4,7628,Quality,Font shaping,4969667
+4,7424,Quality,Font shaping,2605209
+4,5924,Quality,Font shaping,4185125
+4,4911,Quality,Font shaping,5287667
+4,4070,Quality,Font shaping,4223041
+4,2945,Quality,Font shaping,2121792
+4,3999,Quality,Font shaping,3752458
+4,1341,Quality,Font shaping,2606000
+4,4919,Quality,Font shaping,2939917
+4,8604,Quality,Font shaping,4604208
+4,8111,Quality,Font shaping,2818875
+4,5627,Quality,Font shaping,5275458
+4,7353,Quality,Font shaping,3854209
+4,4717,Quality,Font shaping,4931333
+4,1199,Quality,Font shaping,2917291
+4,1934,Quality,Font shaping,873416
+4,8387,Quality,Font shaping,2914000
+4,6850,Quality,Font shaping,3362208
+4,2702,Quality,Font shaping,3303667
+4,5604,Quality,Font shaping,5127000
+4,2490,Quality,Font shaping,3047166
+4,8011,Quality,Font shaping,3249791
+4,6909,Quality,Font shaping,3576542
+4,642,Quality,Font shaping,2541208
+4,1271,Quality,Font shaping,2823959
+4,5140,Quality,Font shaping,3168167
+4,5572,Quality,Font shaping,3864000
+4,5737,Quality,Font shaping,3285916
+4,8137,Quality,Font shaping,3451208
+4,7474,Quality,Font shaping,2527042
+4,1126,Quality,Font shaping,2708500
+4,1533,Quality,Font shaping,2506209
+4,4422,Quality,Font shaping,3288416
+4,7767,Quality,Font shaping,3109958
+4,1064,Quality,Font shaping,1242084
+4,994,Quality,Font shaping,1911166
+4,5072,Quality,Font shaping,3083750
+4,7301,Quality,Font shaping,4417500
+4,4662,Quality,Font shaping,4102417
+4,6320,Quality,Font shaping,3685291
+4,5685,Quality,Font shaping,5779042
+4,369,Quality,Font shaping,3069167
+4,7564,Quality,Font shaping,4877084
+4,5823,Quality,Font shaping,5654959
+4,2753,Quality,Font shaping,3933334
+4,1918,Quality,Font shaping,832083
+4,8088,Quality,Font shaping,1995625
+4,965,Quality,Font shaping,2794292
+4,3575,Quality,Font shaping,4652458
+4,4709,Quality,Font shaping,4444959
+4,2119,Quality,Font shaping,2942291
+4,4056,Quality,Font shaping,3233958
+4,6519,Quality,Font shaping,4413958
+4,6405,Quality,Font shaping,4333084
+4,8134,Quality,Font shaping,3056125
+4,1320,Quality,Font shaping,2307667
+4,2725,Quality,Font shaping,3706458
+4,7359,Quality,Font shaping,3431125
+4,6580,Quality,Font shaping,4137833
+4,4552,Quality,Font shaping,4033209
+4,2243,Quality,Font shaping,2887209
+4,7053,Quality,Font shaping,2591375
+4,4561,Quality,Font shaping,4260875
+4,6804,Quality,Font shaping,2873959
+4,5878,Quality,Font shaping,3783042
+4,6233,Quality,Font shaping,1142250
+4,3780,Quality,Font shaping,3648875
+4,2472,Quality,Font shaping,4814167
+4,1359,Quality,Font shaping,2766166
+4,2887,Quality,Font shaping,3189375
+4,2478,Quality,Font shaping,3095875
+4,3800,Quality,Font shaping,4112667
+4,3822,Quality,Font shaping,3259250
+4,197,Quality,Font shaping,2879458
+4,7945,Quality,Font shaping,4407417
+4,2987,Quality,Font shaping,5086416
+4,4304,Quality,Font shaping,3199917
+4,4619,Quality,Font shaping,4159375
+4,67,Quality,Font shaping,2113583
+4,2386,Quality,Font shaping,2831167
+4,6864,Quality,Font shaping,5338334
+4,8758,Quality,Font shaping,4433375
+4,6049,Quality,Font shaping,6304667
+4,5220,Quality,Font shaping,5684667
+4,2056,Quality,Font shaping,3977792
+4,8445,Quality,Font shaping,5289583
+4,884,Quality,Font shaping,1749875
+4,7481,Quality,Font shaping,4255250
+4,6428,Quality,Font shaping,3864375
+4,950,Quality,Engine matched rules,5580000
+4,8313,Quality,Engine matched rules,12341833
+4,3517,Quality,Engine matched rules,19289292
+4,614,Quality,Engine matched rules,7786958
+4,1408,Quality,Engine matched rules,6603416
+4,7104,Quality,Engine matched rules,11291583
+4,6851,Quality,Engine matched rules,11873375
+4,1144,Quality,Engine matched rules,6088625
+4,3943,Quality,Engine matched rules,7776250
+4,1486,Quality,Engine matched rules,6245084
+4,6955,Quality,Engine matched rules,11427791
+4,968,Quality,Engine matched rules,6592625
+4,2028,Quality,Engine matched rules,8891208
+4,3657,Quality,Engine matched rules,10303833
+4,1013,Quality,Engine matched rules,8606500
+4,6499,Quality,Engine matched rules,11029583
+4,812,Quality,Engine matched rules,11370292
+4,3622,Quality,Engine matched rules,9883416
+4,763,Quality,Engine matched rules,8438041
+4,2181,Quality,Engine matched rules,9889792
+4,4744,Quality,Engine matched rules,10391666
+4,6867,Quality,Engine matched rules,10253833
+4,2363,Quality,Engine matched rules,8582542
+4,8858,Quality,Engine matched rules,7622166
+4,1929,Quality,Engine matched rules,726167
+4,5054,Quality,Engine matched rules,11270292
+4,2961,Quality,Engine matched rules,5786375
+4,1688,Quality,Engine matched rules,5962459
+4,3078,Quality,Engine matched rules,6986250
+4,6101,Quality,Engine matched rules,10165750
+4,1596,Quality,Engine matched rules,7076208
+4,8974,Quality,Engine matched rules,9784875
+4,1028,Quality,Engine matched rules,10044667
+4,976,Quality,Engine matched rules,7259083
+4,3374,Quality,Engine matched rules,10597875
+4,8133,Quality,Engine matched rules,7795708
+4,8711,Quality,Engine matched rules,7021041
+4,7005,Quality,Engine matched rules,10047459
+4,5146,Quality,Engine matched rules,10863459
+4,7628,Quality,Engine matched rules,13702250
+4,7424,Quality,Engine matched rules,7183917
+4,5924,Quality,Engine matched rules,11895917
+4,4911,Quality,Engine matched rules,14410625
+4,4070,Quality,Engine matched rules,12329416
+4,2945,Quality,Engine matched rules,6067458
+4,3999,Quality,Engine matched rules,10651125
+4,1341,Quality,Engine matched rules,7388208
+4,4919,Quality,Engine matched rules,8173333
+4,8604,Quality,Engine matched rules,12947625
+4,8111,Quality,Engine matched rules,7918291
+4,5627,Quality,Engine matched rules,14798542
+4,7353,Quality,Engine matched rules,10399250
+4,4717,Quality,Engine matched rules,14011625
+4,1199,Quality,Engine matched rules,8466459
+4,1934,Quality,Engine matched rules,2438542
+4,8387,Quality,Engine matched rules,8075250
+4,6850,Quality,Engine matched rules,9407166
+4,2702,Quality,Engine matched rules,9185958
+4,5604,Quality,Engine matched rules,14887459
+4,2490,Quality,Engine matched rules,8663458
+4,8011,Quality,Engine matched rules,9055167
+4,6909,Quality,Engine matched rules,10247125
+4,642,Quality,Engine matched rules,7233500
+4,1271,Quality,Engine matched rules,8119166
+4,5140,Quality,Engine matched rules,9215041
+4,5572,Quality,Engine matched rules,10731625
+4,5737,Quality,Engine matched rules,9207583
+4,8137,Quality,Engine matched rules,9668583
+4,7474,Quality,Engine matched rules,7164250
+4,1126,Quality,Engine matched rules,7360959
+4,1533,Quality,Engine matched rules,7098666
+4,4422,Quality,Engine matched rules,9831000
+4,7767,Quality,Engine matched rules,8666250
+4,1064,Quality,Engine matched rules,3611209
+4,994,Quality,Engine matched rules,5522000
+4,5072,Quality,Engine matched rules,8942958
+4,7301,Quality,Engine matched rules,12412541
+4,4662,Quality,Engine matched rules,11431709
+4,6320,Quality,Engine matched rules,10084250
+4,5685,Quality,Engine matched rules,15977125
+4,369,Quality,Engine matched rules,8512333
+4,7564,Quality,Engine matched rules,13613125
+4,5823,Quality,Engine matched rules,15658917
+4,2753,Quality,Engine matched rules,11579666
+4,1918,Quality,Engine matched rules,2057000
+4,8088,Quality,Engine matched rules,5272292
+4,965,Quality,Engine matched rules,7778667
+4,3575,Quality,Engine matched rules,12946625
+4,4709,Quality,Engine matched rules,12417500
+4,2119,Quality,Engine matched rules,8254833
+4,4056,Quality,Engine matched rules,9140333
+4,6519,Quality,Engine matched rules,12748334
+4,6405,Quality,Engine matched rules,12550125
+4,8134,Quality,Engine matched rules,8952416
+4,1320,Quality,Engine matched rules,6646542
+4,2725,Quality,Engine matched rules,10834583
+4,7359,Quality,Engine matched rules,9615667
+4,6580,Quality,Engine matched rules,11732625
+4,4552,Quality,Engine matched rules,11401709
+4,2243,Quality,Engine matched rules,8400541
+4,7053,Quality,Engine matched rules,7501750
+4,4561,Quality,Engine matched rules,12095125
+4,6804,Quality,Engine matched rules,8093375
+4,5878,Quality,Engine matched rules,10648292
+4,6233,Quality,Engine matched rules,3173500
+4,3780,Quality,Engine matched rules,10055875
+4,2472,Quality,Engine matched rules,12990583
+4,1359,Quality,Engine matched rules,7738167
+4,2887,Quality,Engine matched rules,9041000
+4,2478,Quality,Engine matched rules,8564667
+4,3800,Quality,Engine matched rules,11712584
+4,3822,Quality,Engine matched rules,9195333
+4,197,Quality,Engine matched rules,8149458
+4,7945,Quality,Engine matched rules,12242083
+4,2987,Quality,Engine matched rules,14428708
+4,4304,Quality,Engine matched rules,8786041
+4,4619,Quality,Engine matched rules,11885834
+4,67,Quality,Engine matched rules,5802333
+4,2386,Quality,Engine matched rules,7673333
+4,6864,Quality,Engine matched rules,15058375
+4,8758,Quality,Engine matched rules,12561542
+4,6049,Quality,Engine matched rules,17716583
+4,5220,Quality,Engine matched rules,16451375
+4,2056,Quality,Engine matched rules,11016125
+4,8445,Quality,Engine matched rules,15936792
+4,884,Quality,Engine matched rules,4876750
+4,7481,Quality,Engine matched rules,11866209
+4,6428,Quality,Engine matched rules,10610750
+4,950,Default,Font + extraction,5602583
+4,8313,Default,Font + extraction,12460709
+4,3517,Default,Font + extraction,20121791
+4,614,Default,Font + extraction,7923708
+4,1408,Default,Font + extraction,6557083
+4,7104,Default,Font + extraction,12876125
+4,6851,Default,Font + extraction,12984417
+4,1144,Default,Font + extraction,5938458
+4,3943,Default,Font + extraction,8202750
+4,1486,Default,Font + extraction,5852417
+4,6955,Default,Font + extraction,11867875
+4,968,Default,Font + extraction,6773292
+4,2028,Default,Font + extraction,10143833
+4,3657,Default,Font + extraction,9900959
+4,1013,Default,Font + extraction,8390292
+4,6499,Default,Font + extraction,11094416
+4,812,Default,Font + extraction,10139834
+4,3622,Default,Font + extraction,10246333
+4,763,Default,Font + extraction,7256042
+4,2181,Default,Font + extraction,9850000
+4,4744,Default,Font + extraction,10650916
+4,6867,Default,Font + extraction,10564083
+4,2363,Default,Font + extraction,10640375
+4,8858,Default,Font + extraction,7444166
+4,1929,Default,Font + extraction,590167
+4,5054,Default,Font + extraction,11367208
+4,2961,Default,Font + extraction,6725042
+4,1688,Default,Font + extraction,6369667
+4,3078,Default,Font + extraction,7702000
+4,6101,Default,Font + extraction,11082458
+4,1596,Default,Font + extraction,7818292
+4,8974,Default,Font + extraction,10368125
+4,1028,Default,Font + extraction,8832833
+4,976,Default,Font + extraction,7396875
+4,3374,Default,Font + extraction,11775000
+4,8133,Default,Font + extraction,8643750
+4,8711,Default,Font + extraction,7297292
+4,7005,Default,Font + extraction,10783250
+4,5146,Default,Font + extraction,10510791
+4,7628,Default,Font + extraction,13679417
+4,7424,Default,Font + extraction,7055250
+4,5924,Default,Font + extraction,12396584
+4,4911,Default,Font + extraction,14372292
+4,4070,Default,Font + extraction,13691084
+4,2945,Default,Font + extraction,7075834
+4,3999,Default,Font + extraction,10965292
+4,1341,Default,Font + extraction,7672417
+4,4919,Default,Font + extraction,8400416
+4,8604,Default,Font + extraction,12730375
+4,8111,Default,Font + extraction,8688208
+4,5627,Default,Font + extraction,14852541
+4,7353,Default,Font + extraction,10817375
+4,4717,Default,Font + extraction,13741208
+4,1199,Default,Font + extraction,8495459
+4,1934,Default,Font + extraction,2012584
+4,8387,Default,Font + extraction,8927291
+4,6850,Default,Font + extraction,10031334
+4,2702,Default,Font + extraction,9694542
+4,5604,Default,Font + extraction,15291208
+4,2490,Default,Font + extraction,8755292
+4,8011,Default,Font + extraction,9732333
+4,6909,Default,Font + extraction,10493417
+4,642,Default,Font + extraction,7412375
+4,1271,Default,Font + extraction,8099916
+4,5140,Default,Font + extraction,9689708
+4,5572,Default,Font + extraction,11699042
+4,5737,Default,Font + extraction,10086833
+4,8137,Default,Font + extraction,10368292
+4,7474,Default,Font + extraction,7224583
+4,1126,Default,Font + extraction,6414792
+4,1533,Default,Font + extraction,7556250
+4,4422,Default,Font + extraction,9685292
+4,7767,Default,Font + extraction,9030708
+4,1064,Default,Font + extraction,4163959
+4,994,Default,Font + extraction,5698833
+4,5072,Default,Font + extraction,9354583
+4,7301,Default,Font + extraction,13168917
+4,4662,Default,Font + extraction,10938458
+4,6320,Default,Font + extraction,10415417
+4,5685,Default,Font + extraction,15331416
+4,369,Default,Font + extraction,8087500
+4,7564,Default,Font + extraction,13439208
+4,5823,Default,Font + extraction,16246041
+4,2753,Default,Font + extraction,12097958
+4,1918,Default,Font + extraction,2010833
+4,8088,Default,Font + extraction,5421958
+4,965,Default,Font + extraction,9050834
+4,3575,Default,Font + extraction,13041708
+4,4709,Default,Font + extraction,12619833
+4,2119,Default,Font + extraction,9496792
+4,4056,Default,Font + extraction,9878542
+4,6519,Default,Font + extraction,13010250
+4,6405,Default,Font + extraction,13045250
+4,8134,Default,Font + extraction,9538333
+4,1320,Default,Font + extraction,6860458
+4,2725,Default,Font + extraction,11053375
+4,7359,Default,Font + extraction,10779625
+4,6580,Default,Font + extraction,11721083
+4,4552,Default,Font + extraction,10715084
+4,2243,Default,Font + extraction,9784833
+4,7053,Default,Font + extraction,7394959
+4,4561,Default,Font + extraction,11930542
+4,6804,Default,Font + extraction,8757750
+4,5878,Default,Font + extraction,10323833
+4,6233,Default,Font + extraction,3065041
+4,3780,Default,Font + extraction,9851583
+4,2472,Default,Font + extraction,12723167
+4,1359,Default,Font + extraction,7879042
+4,2887,Default,Font + extraction,10735167
+4,2478,Default,Font + extraction,8263708
+4,3800,Default,Font + extraction,13845041
+4,3822,Default,Font + extraction,9014333
+4,197,Default,Font + extraction,8141000
+4,7945,Default,Font + extraction,13335042
+4,2987,Default,Font + extraction,14978500
+4,4304,Default,Font + extraction,9407375
+4,4619,Default,Font + extraction,11297084
+4,67,Default,Font + extraction,6467083
+4,2386,Default,Font + extraction,8158625
+4,6864,Default,Font + extraction,14521250
+4,8758,Default,Font + extraction,12769167
+4,6049,Default,Font + extraction,17587542
+4,5220,Default,Font + extraction,16389209
+4,2056,Default,Font + extraction,11186125
+4,8445,Default,Font + extraction,14656959
+4,884,Default,Font + extraction,4802208
+4,7481,Default,Font + extraction,12543750
+4,6428,Default,Font + extraction,10489333
+4,950,Default,Font shaping,5181083
+4,8313,Default,Font shaping,11428500
+4,3517,Default,Font shaping,18465375
+4,614,Default,Font shaping,7216584
+4,1408,Default,Font shaping,6073500
+4,7104,Default,Font shaping,11871083
+4,6851,Default,Font shaping,12053708
+4,1144,Default,Font shaping,5475084
+4,3943,Default,Font shaping,7613125
+4,1486,Default,Font shaping,5309625
+4,6955,Default,Font shaping,10804542
+4,968,Default,Font shaping,6235042
+4,2028,Default,Font shaping,9379667
+4,3657,Default,Font shaping,8922875
+4,1013,Default,Font shaping,7475042
+4,6499,Default,Font shaping,9824333
+4,812,Default,Font shaping,8956542
+4,3622,Default,Font shaping,9659709
+4,763,Default,Font shaping,6470416
+4,2181,Default,Font shaping,8994209
+4,4744,Default,Font shaping,9735209
+4,6867,Default,Font shaping,9842292
+4,2363,Default,Font shaping,9757042
+4,8858,Default,Font shaping,7053375
+4,1929,Default,Font shaping,479834
+4,5054,Default,Font shaping,10353291
+4,2961,Default,Font shaping,6123542
+4,1688,Default,Font shaping,5899375
+4,3078,Default,Font shaping,7111500
+4,6101,Default,Font shaping,10355917
+4,1596,Default,Font shaping,6957875
+4,8974,Default,Font shaping,9473167
+4,1028,Default,Font shaping,7962541
+4,976,Default,Font shaping,6873666
+4,3374,Default,Font shaping,10739667
+4,8133,Default,Font shaping,7914958
+4,8711,Default,Font shaping,6681125
+4,7005,Default,Font shaping,10084208
+4,5146,Default,Font shaping,9245292
+4,7628,Default,Font shaping,12537000
+4,7424,Default,Font shaping,6463333
+4,5924,Default,Font shaping,11165291
+4,4911,Default,Font shaping,12947667
+4,4070,Default,Font shaping,12560042
+4,2945,Default,Font shaping,6629500
+4,3999,Default,Font shaping,10158375
+4,1341,Default,Font shaping,7048708
+4,4919,Default,Font shaping,7735583
+4,8604,Default,Font shaping,11634167
+4,8111,Default,Font shaping,7729667
+4,5627,Default,Font shaping,13459417
+4,7353,Default,Font shaping,9994209
+4,4717,Default,Font shaping,12227792
+4,1199,Default,Font shaping,7878500
+4,1934,Default,Font shaping,1785959
+4,8387,Default,Font shaping,8032833
+4,6850,Default,Font shaping,9212000
+4,2702,Default,Font shaping,8902375
+4,5604,Default,Font shaping,13846708
+4,2490,Default,Font shaping,8319875
+4,8011,Default,Font shaping,8810584
+4,6909,Default,Font shaping,9473000
+4,642,Default,Font shaping,6632125
+4,1271,Default,Font shaping,7342291
+4,5140,Default,Font shaping,8740542
+4,5572,Default,Font shaping,10724542
+4,5737,Default,Font shaping,9520291
+4,8137,Default,Font shaping,9501792
+4,7474,Default,Font shaping,6492416
+4,1126,Default,Font shaping,5750000
+4,1533,Default,Font shaping,6946292
+4,4422,Default,Font shaping,8667167
+4,7767,Default,Font shaping,8354666
+4,1064,Default,Font shaping,3784834
+4,994,Default,Font shaping,5284125
+4,5072,Default,Font shaping,8702042
+4,7301,Default,Font shaping,11747417
+4,4662,Default,Font shaping,9896542
+4,6320,Default,Font shaping,9752250
+4,5685,Default,Font shaping,13678250
+4,369,Default,Font shaping,7323959
+4,7564,Default,Font shaping,12089917
+4,5823,Default,Font shaping,14284667
+4,2753,Default,Font shaping,11071250
+4,1918,Default,Font shaping,1805875
+4,8088,Default,Font shaping,4912292
+4,965,Default,Font shaping,8132541
+4,3575,Default,Font shaping,12000125
+4,4709,Default,Font shaping,11139625
+4,2119,Default,Font shaping,8624541
+4,4056,Default,Font shaping,9181500
+4,6519,Default,Font shaping,11911209
+4,6405,Default,Font shaping,11812792
+4,8134,Default,Font shaping,8694750
+4,1320,Default,Font shaping,6312917
+4,2725,Default,Font shaping,10246000
+4,7359,Default,Font shaping,9900959
+4,6580,Default,Font shaping,10386875
+4,4552,Default,Font shaping,9936250
+4,2243,Default,Font shaping,9159625
+4,7053,Default,Font shaping,6726375
+4,4561,Default,Font shaping,10730333
+4,6804,Default,Font shaping,7933375
+4,5878,Default,Font shaping,9286667
+4,6233,Default,Font shaping,2768125
+4,3780,Default,Font shaping,8790917
+4,2472,Default,Font shaping,11394917
+4,1359,Default,Font shaping,7338375
+4,2887,Default,Font shaping,9935333
+4,2478,Default,Font shaping,7688166
+4,3800,Default,Font shaping,12566833
+4,3822,Default,Font shaping,8018125
+4,197,Default,Font shaping,7393375
+4,7945,Default,Font shaping,12175000
+4,2987,Default,Font shaping,13450333
+4,4304,Default,Font shaping,8626583
+4,4619,Default,Font shaping,10253417
+4,67,Default,Font shaping,6073917
+4,2386,Default,Font shaping,7431709
+4,6864,Default,Font shaping,13091041
+4,8758,Default,Font shaping,11599959
+4,6049,Default,Font shaping,16052750
+4,5220,Default,Font shaping,14936958
+4,2056,Default,Font shaping,9927750
+4,8445,Default,Font shaping,13185167
+4,884,Default,Font shaping,4426208
+4,7481,Default,Font shaping,11363667
+4,6428,Default,Font shaping,10049084
+4,950,Default,Engine matched rules,2628333
+4,8313,Default,Engine matched rules,2783833
+4,3517,Default,Engine matched rules,4758459
+4,614,Default,Engine matched rules,1949625
+4,1408,Default,Engine matched rules,1651291
+4,7104,Default,Engine matched rules,5528292
+4,6851,Default,Engine matched rules,2698167
+4,1144,Default,Engine matched rules,1558458
+4,3943,Default,Engine matched rules,3690667
+4,1486,Default,Engine matched rules,1675833
+4,6955,Default,Engine matched rules,5620000
+4,968,Default,Engine matched rules,3074334
+4,2028,Default,Engine matched rules,2071208
+4,3657,Default,Engine matched rules,4859125
+4,1013,Default,Engine matched rules,2158667
+4,6499,Default,Engine matched rules,2980959
+4,812,Default,Engine matched rules,2589208
+4,3622,Default,Engine matched rules,2647083
+4,763,Default,Engine matched rules,2016667
+4,2181,Default,Engine matched rules,2524458
+4,4744,Default,Engine matched rules,2307167
+4,6867,Default,Engine matched rules,2311708
+4,2363,Default,Engine matched rules,1925375
+4,8858,Default,Engine matched rules,1970416
+4,1929,Default,Engine matched rules,177500
+4,5054,Default,Engine matched rules,5710333
+4,2961,Default,Engine matched rules,1356750
+4,1688,Default,Engine matched rules,1304291
+4,3078,Default,Engine matched rules,1530291
+4,6101,Default,Engine matched rules,2337459
+4,1596,Default,Engine matched rules,1595375
+4,8974,Default,Engine matched rules,2315041
+4,1028,Default,Engine matched rules,2165666
+4,976,Default,Engine matched rules,3405875
+4,3374,Default,Engine matched rules,2487166
+4,8133,Default,Engine matched rules,1797333
+4,8711,Default,Engine matched rules,3366500
+4,7005,Default,Engine matched rules,5282958
+4,5146,Default,Engine matched rules,2608750
+4,7628,Default,Engine matched rules,6917000
+4,7424,Default,Engine matched rules,3387500
+4,5924,Default,Engine matched rules,5570333
+4,4911,Default,Engine matched rules,7518083
+4,4070,Default,Engine matched rules,5804833
+4,2945,Default,Engine matched rules,1611042
+4,3999,Default,Engine matched rules,5335291
+4,1341,Default,Engine matched rules,1726625
+4,4919,Default,Engine matched rules,1994417
+4,8604,Default,Engine matched rules,6482292
+4,8111,Default,Engine matched rules,3660500
+4,5627,Default,Engine matched rules,7521750
+4,7353,Default,Engine matched rules,2221750
+4,4717,Default,Engine matched rules,3019625
+4,1199,Default,Engine matched rules,1851542
+4,1934,Default,Engine matched rules,609500
+4,8387,Default,Engine matched rules,3884959
+4,6850,Default,Engine matched rules,1968250
+4,2702,Default,Engine matched rules,4609083
+4,5604,Default,Engine matched rules,3269583
+4,2490,Default,Engine matched rules,1873000
+4,8011,Default,Engine matched rules,4616000
+4,6909,Default,Engine matched rules,4929500
+4,642,Default,Engine matched rules,1636209
+4,1271,Default,Engine matched rules,3869667
+4,5140,Default,Engine matched rules,2259167
+4,5572,Default,Engine matched rules,5086375
+4,5737,Default,Engine matched rules,4604833
+4,8137,Default,Engine matched rules,2194875
+4,7474,Default,Engine matched rules,3537500
+4,1126,Default,Engine matched rules,1870958
+4,1533,Default,Engine matched rules,3337250
+4,4422,Default,Engine matched rules,2245000
+4,7767,Default,Engine matched rules,1967500
+4,1064,Default,Engine matched rules,816875
+4,994,Default,Engine matched rules,1227000
+4,5072,Default,Engine matched rules,2038250
+4,7301,Default,Engine matched rules,5931458
+4,4662,Default,Engine matched rules,2481709
+4,6320,Default,Engine matched rules,2478583
+4,5685,Default,Engine matched rules,4095917
+4,369,Default,Engine matched rules,4105209
+4,7564,Default,Engine matched rules,6499208
+4,5823,Default,Engine matched rules,7937791
+4,2753,Default,Engine matched rules,5795333
+4,1918,Default,Engine matched rules,466333
+4,8088,Default,Engine matched rules,2805333
+4,965,Default,Engine matched rules,3716083
+4,3575,Default,Engine matched rules,6181542
+4,4709,Default,Engine matched rules,5639833
+4,2119,Default,Engine matched rules,2121333
+4,4056,Default,Engine matched rules,2298958
+4,6519,Default,Engine matched rules,2844625
+4,6405,Default,Engine matched rules,3271416
+4,8134,Default,Engine matched rules,2343250
+4,1320,Default,Engine matched rules,1583875
+4,2725,Default,Engine matched rules,5207875
+4,7359,Default,Engine matched rules,4480250
+4,6580,Default,Engine matched rules,5712125
+4,4552,Default,Engine matched rules,5445375
+4,2243,Default,Engine matched rules,2157208
+4,7053,Default,Engine matched rules,3801042
+4,4561,Default,Engine matched rules,5940583
+4,6804,Default,Engine matched rules,1736417
+4,5878,Default,Engine matched rules,2455209
+4,6233,Default,Engine matched rules,699167
+4,3780,Default,Engine matched rules,2272583
+4,2472,Default,Engine matched rules,6400917
+4,1359,Default,Engine matched rules,3667042
+4,2887,Default,Engine matched rules,1973042
+4,2478,Default,Engine matched rules,2104958
+4,3800,Default,Engine matched rules,2687750
+4,3822,Default,Engine matched rules,4596166
+4,197,Default,Engine matched rules,1819042
+4,7945,Default,Engine matched rules,3227750
+4,2987,Default,Engine matched rules,6750459
+4,4304,Default,Engine matched rules,2204167
+4,4619,Default,Engine matched rules,2620292
+4,67,Default,Engine matched rules,1347667
+4,2386,Default,Engine matched rules,1943458
+4,6864,Default,Engine matched rules,3804250
+4,8758,Default,Engine matched rules,6057209
+4,6049,Default,Engine matched rules,3835083
+4,5220,Default,Engine matched rules,8194333
+4,2056,Default,Engine matched rules,5114917
+4,8445,Default,Engine matched rules,3500167
+4,884,Default,Engine matched rules,1116167
+4,7481,Default,Engine matched rules,2839084
+4,6428,Default,Engine matched rules,5255333

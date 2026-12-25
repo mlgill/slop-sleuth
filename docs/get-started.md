@@ -4,29 +4,29 @@ icon: lucide/rocket
 
 # Get started
 
-Slop Sleuth works as a command-line linter and as an MCP server for coding agents. The fastest way to try it is to run the CLI once with `uvx`.
+For an interactive preview, follow the [browser](../README.md#browser-preview) or [Marked](../README.md#marked-on-mac) setup. To try the command line without installing a tool, use `uvx`.
 
 ## Run once
 
 ```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth README.md
+uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth README.md
 ```
 
-That command selects `mlgill/slop-sleuth`, runs the linter, and exits without installing a long-lived tool. Install Slop Sleuth from Git. It has no PyPI release. Replace `@v0.1.0` with a full commit SHA for a fixed revision.
+That command selects `mlgill/slop-sleuth`, runs the linter, and exits without installing a long-lived tool. Install Slop Sleuth from Git. It has no PyPI release. Append `@<full-commit-sha>` to the Git URL to pin a revision.
 
 ## Install the CLI
 
 For a fresh install, use a `uv` tool. For an existing installation, see [migration](#migrate-an-existing-installation).
 
 ```bash
-uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
+uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
 slop-sleuth README.md
 ```
 
 Pin a full commit SHA when reproducibility matters.
 
 ```bash
-uv tool install --from 'git+https://github.com/mlgill/slop-sleuth@<full-commit-sha>' slop-sleuth
+uv tool install --from 'git+https://github.com/mlgill/slop-sleuth.git@<full-commit-sha>' slop-sleuth
 ```
 
 For a desktop MCP client, `uv tool dir --bin` reports the directory containing the installed executable. Configure its absolute `slop-sleuth-mcp` path as the command. See [Agents](agents.md) for launch arguments and connection checks.
@@ -36,9 +36,9 @@ For a desktop MCP client, `uv tool dir --bin` reports the directory containing t
 The new distribution shares four deprecated commands with earlier installations. An existing `uv tool upgrade slop-guard` cannot switch distributions. On macOS or Linux, stage the new tool separately.
 
 ```sh
-root="$HOME/.local/share/slop-sleuth/v0.1.0"
+root="$HOME/.local/share/slop-sleuth/cli"
 UV_TOOL_DIR="$root/tools" UV_TOOL_BIN_DIR="$root/bin" \
-  uv tool install --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth
+  uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
 "$root/bin/slop-sleuth" --version
 "$root/bin/slop-sleuth-mcp" --version
 export PATH="$root/bin:$PATH"

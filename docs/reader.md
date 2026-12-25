@@ -1,21 +1,15 @@
 # Slop Sleuth reader
 
-Review a local Markdown draft in your browser. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
-
-![Light reader with findings grouped by paragraph](assets/webkit-light.png)
-
-![Dark reader showing the same synthetic draft](assets/webkit-dark.png)
-
-Both screenshots show the local reader in macOS WebKit.
+For inline font marks and scoring profiles, use the [single-document preview](../README.md#browser-preview). This guide covers the optional sidebar reader. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
 
 ## Install from source
 
 Use a fresh environment in a checkout of this repository. The base wheel includes the UI files. The `viz` extra installs orjson for encoding local responses. The CLI and MCP server load no reader code during ordinary linting. Playwright is only for development.
 
 ```sh
-uv venv --python 3.13
-uv pip install '.[viz]'
-source .venv/bin/activate
+uv venv --python 3.13 .reader
+uv pip install --python .reader/bin/python '.[viz]'
+source .reader/bin/activate
 slop-sleuth --viz --preset all examples/ferry.md
 slop-sleuth --viz --watch draft.md
 slop-sleuth --viz --watch --edit draft.md

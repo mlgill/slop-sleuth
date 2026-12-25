@@ -7,7 +7,7 @@ icon: lucide/bot
 Connect Claude Code or Codex to the local Slop Sleuth MCP server over stdio. Both clients can select `mlgill/slop-sleuth` directly.
 
 ```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth@v0.1.0 slop-sleuth-mcp
+uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth-mcp
 ```
 
 That starts the local MCP server without any API calls or model-side judging. The tools return structured diagnostics that agents can use while they draft docs, release notes, or status updates.
@@ -21,7 +21,7 @@ Add this source-qualified command to `~/.codex/config.toml`.
 ```toml
 [mcp_servers.slop-sleuth]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp"]
 ```
 
 ## Claude Code
@@ -33,7 +33,7 @@ Add this source-qualified command to `.mcp.json`.
   "mcpServers": {
     "slop-sleuth": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp"]
     }
   }
 }
@@ -50,11 +50,11 @@ For Codex, add both entries to `~/.codex/config.toml`.
 ```toml
 [mcp_servers.slop-sleuth]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp"]
 
 [mcp_servers.slop-sleuth-writing-quality]
 command = "uvx"
-args = ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp", "--preset", "writing_quality"]
+args = ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp", "--preset", "writing_quality"]
 ```
 
 For Claude Code, add both entries to `.mcp.json`.
@@ -64,11 +64,11 @@ For Claude Code, add both entries to `.mcp.json`.
   "mcpServers": {
     "slop-sleuth": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp"]
     },
     "slop-sleuth-writing-quality": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth@v0.1.0", "slop-sleuth-mcp", "--preset", "writing_quality"]
+      "args": ["--from", "git+https://github.com/mlgill/slop-sleuth.git", "slop-sleuth-mcp", "--preset", "writing_quality"]
     }
   }
 }
@@ -78,10 +78,10 @@ When the active pipeline includes any non-default preset, each violation the MCP
 
 ## Pin a revision
 
-When an automation or team workflow needs a fixed revision, replace `@v0.1.0` with a full commit SHA from Slop Sleuth.
+When an automation or team workflow needs a fixed revision, append `@<full-commit-sha>` to the Git URL.
 
 ```bash
-uvx --from 'git+https://github.com/mlgill/slop-sleuth@<full-commit-sha>' slop-sleuth-mcp
+uvx --from 'git+https://github.com/mlgill/slop-sleuth.git@<full-commit-sha>' slop-sleuth-mcp
 ```
 
 Keep the Git source in the command so a fresh setup selects the same project.
