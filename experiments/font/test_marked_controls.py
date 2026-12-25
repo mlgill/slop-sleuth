@@ -28,9 +28,12 @@ def preview(source: bytes) -> bytes:
 def test_scores_and_source(sample, revision):
     source = (ROOT / "examples" / sample / f"{revision}.md").read_bytes()
     result = preview(source)
-    assert result.endswith(source)
+    body = result.split(b"</div>\n\n", 1)[1]
+    assert (
+        re.sub(rb'<span class="sleuth-hit [^>]*>(.*?)</span>', rb"\1", body) == source
+    )
     assert result.count(b'id="sleuth-review"') == 1
-    scores = [int(s) for s in re.findall(rb"<strong>(\d+)/100", result)]
+    scores = [int(s) for s in re.findall(rb"<strong[^>]*>(\d+)/100", result)]
     assert scores == [
         analyze_text(source.decode(), pipeline=p)["score"] for p in PIPELINES.values()
     ]
@@ -44,7 +47,7 @@ def test_edit_revert_and_group_order():
     source = (ROOT / "examples/library-workshop/before.md").read_bytes()
     first = preview(source)
     edited = preview(source.replace(b"robust", b"sturdy"))
-    assert [int(s) for s in re.findall(rb"<strong>(\d+)/100", edited)] == [
+    assert [int(s) for s in re.findall(rb"<strong[^>]*>(\d+)/100", edited)] == [
         42,
         54,
         37,
@@ -65,3 +68,12 @@ def test_findings_close_only_after_five_paragraphs_excluding_heading():
     short = b"# Workshop\n\n" + paragraph * 5
     assert b'<details open data-group="all"' in preview(short)
     assert b'<details data-group="all"' in preview(short + paragraph)
+
+
+def test_marked_keeps_code_links_and_repeated_matches_intact():
+    prose = b"The engineers built a robust bridge for our local workshop."
+    protected = b"`robust` [robust](https://example.org/robust)\n\nrobust and robust"
+    result = preview(prose + b"\n\n" + protected)
+    assert result.endswith(protected)
+    assert b">robust</span> bridge" in result
+    assert b"<li>Vague word (-2) " in result

@@ -13,7 +13,7 @@ from slop_sleuth.models import AnalysisPayload
 from slop_sleuth.rules.prose import code_spans, prose_text
 from slop_sleuth_reader.pair import LABELS, WIDE, sections, summary
 
-from .browser import HERE, PIPELINES
+from .browser import HERE, PIPELINES, mark_features
 
 # Leave the BOM, leading comments and metadata in front of the HTML block.
 PREFIX = re.compile(
@@ -72,7 +72,46 @@ def grouped(report: AnalysisPayload, source: str) -> dict:
     }
 
 
-def findings(reports: dict[str, AnalysisPayload], source: str) -> str:
+def hover_spans(reports, source, offset):
+    """Only wrap literal prose. Keep uncertain Markdown and overlaps in Findings."""
+    spans = {}
+    code = code_spans(AnalysisDocument.from_text(source))
+    for name, report in reports.items():
+        for hit in report["violations"]:
+            marks = mark_features(source, hit)
+            if not marks:
+                continue
+            a, b = hit["start"], hit["end"]
+            if a < offset or any(a < end and b > start for start, end in code):
+                continue
+            line_end = source.find("\n", b)
+            line = source[
+                source.rfind("\n", 0, a) + 1 : line_end
+                if line_end >= 0
+                else len(source)
+            ]
+            if (
+                line.startswith(("    ", "\t"))
+                or any(c in line for c in "<>[]`*_\\|")
+                or "://" in line
+            ):
+                continue
+            if line.count(source[a:b]) != 1:
+                continue
+            rule = hit["rule"]
+            label = LABELS.get(rule, rule.replace("_", " ").capitalize())
+            _, tips = spans.setdefault((a, b), (marks[0], {}))
+            tips[name] = f"{label} ({hit['penalty']})"
+    safe = {}
+    last = offset
+    for (a, b), data in sorted(spans.items()):
+        if a >= last:
+            safe[a, b] = data
+            last = b
+    return safe
+
+
+def findings(reports: dict[str, AnalysisPayload], source: str, spans) -> str:
     """Share the actual disclosure elements across profiles, even without JavaScript."""
     if not any(r["violations"] for r in reports.values()):
         return ""
@@ -110,7 +149,12 @@ def findings(reports: dict[str, AnalysisPayload], source: str) -> str:
                     if rule in WIDE and rule != "phrase_reuse"
                     else f" · {escape(match)}"
                 )
-                rows.append(f"<li>{escape(label)} ({hit['penalty']}){detail}</li>")
+                text = f"{escape(label)} ({hit['penalty']}){detail}"
+                span = spans.get((hit["start"], hit["end"]))
+                attr = ""
+                if span and span[1].get(name) == f"{label} ({hit['penalty']})":
+                    attr = f' class="row-{span[0]}"'
+                rows.append(f"<li{attr}>{text}</li>")
             lists.append(f'<ul data-show="{name}">{"".join(rows)}</ul>')
         if profiles:
             result.append(
@@ -140,8 +184,10 @@ def panel(report: AnalysisPayload) -> str:
         else ""
     )
     return (
-        f"<strong>{report['score']}/100</strong> {words} words · "
-        f"{points} penalty {'point' if points == 1 else 'points'}{rate}"
+        '<strong class="sleuth-help" data-tip="Overall writing score from 0 to 100, based on the detected patterns, their penalties and document length. Higher is better.">'
+        f"{report['score']}/100</strong> {words} words · "
+        '<span class="sleuth-help" data-tip="Total penalty points for the detected writing patterns under the selected scoring profile.">'
+        f"{points} penalty {'point' if points == 1 else 'points'}</span>{rate}"
     )
 
 
@@ -155,6 +201,7 @@ def main() -> None:
         name: analyze_text(source, pipeline=pipeline)
         for name, pipeline in PIPELINES.items()
     }
+    spans = {}
     reports = "".join(
         f'<div data-show="{name}" class="sleuth-score-panel">{panel(report)}</div>'
         for name, report in scores.items()
@@ -163,7 +210,8 @@ def main() -> None:
         next(iter(scores.values()))["word_count"]
         >= DEFAULT_HYPERPARAMETERS.short_text_word_count
     ):
-        reports += findings(scores, source)
+        spans = hover_spans(scores, source, offset)
+        reports += findings(scores, source, spans)
     # Escape plus signs so Apex cannot interpret ++ as inserted text.
     data = base64.b64encode((HERE / "SlopSleuthWeighted.ttf").read_bytes()).decode(
         "ascii"
@@ -178,12 +226,25 @@ def main() -> None:
     )
     block = (
         '<div id="sleuth-review">'
-        f"<div><b>Font marks</b>{radios('font', ['Default', 'Quality', 'All'], 'All')}</div>"
-        f"<div><b>Scoring</b>{radios('score', list(PIPELINES), 'Baseline')}</div>"
+        f"""<div><b class="sleuth-help" data-tip="Default flags stock wording, while Quality flags wordiness, clichés and redundancy. All combines both.">Font marks</b>{radios("font", ["Default", "Quality", "All"], "All")}</div>"""
+        f"""<div><b class="sleuth-help" data-tip="Baseline uses standard penalties, while Casual is lighter for personal writing. Professional is tuned for email, and Leadership is stricter about repetition.">Scoring</b>{radios("score", list(PIPELINES), "Baseline")}</div>"""
         f"{reports}</div>"
     )
     separator = "\n\n" if offset and source[:offset] != "\ufeff" else ""
-    preview = source[:offset] + separator + style + block + "\n\n" + source[offset:]
+    parts = [source[:offset], separator, style, block, "\n\n"]
+    for (a, b), (group, tips) in spans.items():
+        attrs = " ".join(f'data-{k.lower()}="{escape(v)}"' for k, v in tips.items())
+        parts.extend(
+            (
+                source[offset:a],
+                f'<span class="sleuth-hit {group}" {attrs}>',
+                source[a:b],
+                "</span>",
+            )
+        )
+        offset = b
+    parts.append(source[offset:])
+    preview = "".join(parts)
     sys.stdout.buffer.write(preview.encode("utf-8"))
 
 
