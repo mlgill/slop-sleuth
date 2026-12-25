@@ -1,0 +1,137 @@
+{
+  "as of my knowledge cutoff." : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 12630,
+    "original" : 12630,
+    "raw" : {
+      "Baseline" : 10,
+      "Casual" : 10,
+      "Leadership" : 10,
+      "Professional" : 10
+    }
+  },
+  "collaboration_after" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 1028794,
+    "original" : 1028794,
+    "raw" : {
+      "Baseline" : 0,
+      "Casual" : 0,
+      "Leadership" : 0,
+      "Professional" : 0
+    }
+  },
+  "collaboration_before" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 1106345,
+    "original" : 1106345,
+    "raw" : {
+      "Baseline" : 42,
+      "Casual" : 40,
+      "Leadership" : 42,
+      "Professional" : 42
+    }
+  },
+  "end result" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 4754,
+    "original" : 4754,
+    "raw" : {
+      "Baseline" : 1,
+      "Casual" : 1,
+      "Leadership" : 2,
+      "Professional" : 2
+    }
+  },
+  "in order to" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 5003,
+    "original" : 5003,
+    "raw" : {
+      "Baseline" : 2,
+      "Casual" : 1,
+      "Leadership" : 2,
+      "Professional" : 2
+    }
+  },
+  "library-workshop_after" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 751845,
+    "original" : 751845,
+    "raw" : {
+      "Baseline" : 0,
+      "Casual" : 0,
+      "Leadership" : 0,
+      "Professional" : 0
+    }
+  },
+  "library-workshop_before" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 777216,
+    "original" : 777216,
+    "raw" : {
+      "Baseline" : 9,
+      "Casual" : 7,
+      "Leadership" : 10,
+      "Professional" : 10
+    }
+  },
+  "robust" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 3101,
+    "original" : 3101,
+    "raw" : {
+      "Baseline" : 2,
+      "Casual" : 2,
+      "Leadership" : 2,
+      "Professional" : 2
+    }
+  },
+  "whether or not" : {
+    "mark_deltas" : {
+      "ss01" : 0,
+      "ss02" : 0,
+      "ss03" : 0
+    },
+    "off" : 7122,
+    "original" : 7122,
+    "raw" : {
+      "Baseline" : 2,
+      "Casual" : 1,
+      "Leadership" : 2,
+      "Professional" : 2
+    }
+  }
+}

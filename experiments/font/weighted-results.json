@@ -1,0 +1,365 @@
+{
+  "unit": 64,
+  "tags": {
+    "Baseline": "ss04",
+    "Casual": "ss05",
+    "Professional": "ss06",
+    "Leadership": "ss07"
+  },
+  "weights": {
+    "Baseline": {
+      "slop_word": 2,
+      "slop_phrase": 3,
+      "tone": 3,
+      "openers": 2,
+      "weasel": 2,
+      "ai_disclosure": 10,
+      "disclosures": 10,
+      "qualifier_word": 1,
+      "pretentious_word": 2,
+      "ecstatic_adjective": 1,
+      "verbose_phrase": 2,
+      "throat_clearing": 2,
+      "over_explanation": 2,
+      "redundant_pair": 1,
+      "cliche_phrase": 2,
+      "foreign_phrase": 1,
+      "substantial_prose_style": 2
+    },
+    "Casual": {
+      "slop_word": 2,
+      "slop_phrase": 3,
+      "tone": 3,
+      "openers": 2,
+      "weasel": 2,
+      "ai_disclosure": 10,
+      "disclosures": 10,
+      "qualifier_word": 1,
+      "pretentious_word": 2,
+      "ecstatic_adjective": 1,
+      "verbose_phrase": 1,
+      "throat_clearing": 2,
+      "over_explanation": 2,
+      "redundant_pair": 1,
+      "cliche_phrase": 1,
+      "foreign_phrase": 1,
+      "substantial_prose_style": 1
+    },
+    "Professional": {
+      "slop_word": 2,
+      "slop_phrase": 3,
+      "tone": 3,
+      "openers": 2,
+      "weasel": 2,
+      "ai_disclosure": 10,
+      "disclosures": 10,
+      "qualifier_word": 1,
+      "pretentious_word": 2,
+      "ecstatic_adjective": 1,
+      "verbose_phrase": 2,
+      "throat_clearing": 2,
+      "over_explanation": 2,
+      "redundant_pair": 2,
+      "cliche_phrase": 2,
+      "foreign_phrase": 1,
+      "substantial_prose_style": 2
+    },
+    "Leadership": {
+      "slop_word": 2,
+      "slop_phrase": 3,
+      "tone": 3,
+      "openers": 2,
+      "weasel": 2,
+      "ai_disclosure": 10,
+      "disclosures": 10,
+      "qualifier_word": 1,
+      "pretentious_word": 2,
+      "ecstatic_adjective": 1,
+      "verbose_phrase": 2,
+      "throat_clearing": 2,
+      "over_explanation": 2,
+      "redundant_pair": 2,
+      "cliche_phrase": 2,
+      "foreign_phrase": 1,
+      "substantial_prose_style": 2
+    }
+  },
+  "cases": {
+    "library-workshop_before": {
+      "Baseline": {
+        "font_raw": 9,
+        "engine_finite_raw": 9,
+        "engine_full_raw": 9,
+        "engine_score": 33,
+        "word_count": 324,
+        "finite_rules": {
+          "slop_word": 2,
+          "verbose_phrase": 2,
+          "redundant_pair": 1
+        }
+      },
+      "Casual": {
+        "font_raw": 7,
+        "engine_finite_raw": 7,
+        "engine_full_raw": 7,
+        "engine_score": 42,
+        "word_count": 324,
+        "finite_rules": {
+          "slop_word": 2,
+          "verbose_phrase": 2,
+          "redundant_pair": 1
+        }
+      },
+      "Professional": {
+        "font_raw": 10,
+        "engine_finite_raw": 10,
+        "engine_full_raw": 10,
+        "engine_score": 29,
+        "word_count": 324,
+        "finite_rules": {
+          "slop_word": 2,
+          "verbose_phrase": 2,
+          "redundant_pair": 1
+        }
+      },
+      "Leadership": {
+        "font_raw": 10,
+        "engine_finite_raw": 10,
+        "engine_full_raw": 12,
+        "engine_score": 23,
+        "word_count": 324,
+        "finite_rules": {
+          "slop_word": 2,
+          "verbose_phrase": 2,
+          "redundant_pair": 1
+        }
+      }
+    },
+    "library-workshop_after": {
+      "Baseline": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 313,
+        "finite_rules": {}
+      },
+      "Casual": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 313,
+        "finite_rules": {}
+      },
+      "Professional": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 313,
+        "finite_rules": {}
+      },
+      "Leadership": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 313,
+        "finite_rules": {}
+      }
+    },
+    "collaboration_before": {
+      "Baseline": {
+        "font_raw": 42,
+        "engine_finite_raw": 42,
+        "engine_full_raw": 53,
+        "engine_score": 0,
+        "word_count": 347,
+        "finite_rules": {
+          "slop_word": 19,
+          "cliche_phrase": 1,
+          "substantial_prose_style": 1
+        }
+      },
+      "Casual": {
+        "font_raw": 40,
+        "engine_finite_raw": 40,
+        "engine_full_raw": 49,
+        "engine_score": 0,
+        "word_count": 347,
+        "finite_rules": {
+          "slop_word": 19,
+          "cliche_phrase": 1,
+          "substantial_prose_style": 1
+        }
+      },
+      "Professional": {
+        "font_raw": 42,
+        "engine_finite_raw": 42,
+        "engine_full_raw": 52,
+        "engine_score": 0,
+        "word_count": 347,
+        "finite_rules": {
+          "slop_word": 19,
+          "cliche_phrase": 1,
+          "substantial_prose_style": 1
+        }
+      },
+      "Leadership": {
+        "font_raw": 42,
+        "engine_finite_raw": 42,
+        "engine_full_raw": 52,
+        "engine_score": 0,
+        "word_count": 347,
+        "finite_rules": {
+          "slop_word": 19,
+          "cliche_phrase": 1,
+          "substantial_prose_style": 1
+        }
+      }
+    },
+    "collaboration_after": {
+      "Baseline": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 328,
+        "finite_rules": {}
+      },
+      "Casual": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 328,
+        "finite_rules": {}
+      },
+      "Professional": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 328,
+        "finite_rules": {}
+      },
+      "Leadership": {
+        "font_raw": 0,
+        "engine_finite_raw": 0,
+        "engine_full_raw": 0,
+        "engine_score": 100,
+        "word_count": 328,
+        "finite_rules": {}
+      }
+    },
+    "boundary": {
+      "Baseline": {
+        "font_raw": 6,
+        "engine_finite_raw": 6,
+        "engine_full_raw": 16,
+        "engine_score": 0,
+        "word_count": 59,
+        "finite_rules": {
+          "slop_word": 2,
+          "tone": 1
+        }
+      },
+      "Casual": {
+        "font_raw": 6,
+        "engine_finite_raw": 6,
+        "engine_full_raw": 16,
+        "engine_score": 0,
+        "word_count": 59,
+        "finite_rules": {
+          "slop_word": 2,
+          "tone": 1
+        }
+      },
+      "Professional": {
+        "font_raw": 6,
+        "engine_finite_raw": 6,
+        "engine_full_raw": 21,
+        "engine_score": 0,
+        "word_count": 59,
+        "finite_rules": {
+          "slop_word": 2,
+          "tone": 1
+        }
+      },
+      "Leadership": {
+        "font_raw": 6,
+        "engine_finite_raw": 6,
+        "engine_full_raw": 21,
+        "engine_score": 0,
+        "word_count": 59,
+        "finite_rules": {
+          "slop_word": 2,
+          "tone": 1
+        }
+      }
+    },
+    "case_overlap": {
+      "Baseline": {
+        "font_raw": 24,
+        "engine_finite_raw": 24,
+        "engine_full_raw": 34,
+        "engine_score": 0,
+        "word_count": 61,
+        "finite_rules": {
+          "slop_word": 1,
+          "slop_phrase": 1,
+          "tone": 1,
+          "ai_disclosure": 1,
+          "verbose_phrase": 2,
+          "substantial_prose_style": 1
+        }
+      },
+      "Casual": {
+        "font_raw": 21,
+        "engine_finite_raw": 21,
+        "engine_full_raw": 31,
+        "engine_score": 0,
+        "word_count": 61,
+        "finite_rules": {
+          "slop_word": 1,
+          "slop_phrase": 1,
+          "tone": 1,
+          "ai_disclosure": 1,
+          "verbose_phrase": 2,
+          "substantial_prose_style": 1
+        }
+      },
+      "Professional": {
+        "font_raw": 24,
+        "engine_finite_raw": 24,
+        "engine_full_raw": 39,
+        "engine_score": 0,
+        "word_count": 61,
+        "finite_rules": {
+          "slop_word": 1,
+          "slop_phrase": 1,
+          "tone": 1,
+          "ai_disclosure": 1,
+          "verbose_phrase": 2,
+          "substantial_prose_style": 1
+        }
+      },
+      "Leadership": {
+        "font_raw": 24,
+        "engine_finite_raw": 24,
+        "engine_full_raw": 39,
+        "engine_score": 0,
+        "word_count": 61,
+        "finite_rules": {
+          "slop_word": 1,
+          "slop_phrase": 1,
+          "tone": 1,
+          "ai_disclosure": 1,
+          "verbose_phrase": 2,
+          "substantial_prose_style": 1
+        }
+      }
+    }
+  }
+}

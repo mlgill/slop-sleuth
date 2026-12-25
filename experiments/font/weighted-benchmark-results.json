@@ -1,0 +1,614 @@
+{
+  "source_sha256": "c70983be7c1480f93efacc63802f9c4c418e4c79c1783793caf7caef19e7f8cd",
+  "population": 9001,
+  "sample_size": 200,
+  "sample_seed": 20261225,
+  "indices": [
+    12,
+    33,
+    50,
+    108,
+    171,
+    203,
+    277,
+    389,
+    436,
+    557,
+    654,
+    876,
+    937,
+    943,
+    1017,
+    1033,
+    1037,
+    1110,
+    1146,
+    1196,
+    1299,
+    1371,
+    1373,
+    1410,
+    1471,
+    1487,
+    1533,
+    1563,
+    1568,
+    1635,
+    1643,
+    1657,
+    1687,
+    1768,
+    1798,
+    1856,
+    1859,
+    1883,
+    1906,
+    1924,
+    1934,
+    1956,
+    2080,
+    2119,
+    2130,
+    2134,
+    2167,
+    2203,
+    2278,
+    2414,
+    2471,
+    2493,
+    2626,
+    2654,
+    2726,
+    2745,
+    2766,
+    2770,
+    2794,
+    2839,
+    2906,
+    2924,
+    3020,
+    3168,
+    3177,
+    3217,
+    3235,
+    3262,
+    3313,
+    3380,
+    3448,
+    3484,
+    3525,
+    3528,
+    3531,
+    3603,
+    3625,
+    3764,
+    3774,
+    3806,
+    3823,
+    3859,
+    3911,
+    3969,
+    3972,
+    4004,
+    4041,
+    4075,
+    4103,
+    4175,
+    4239,
+    4242,
+    4304,
+    4359,
+    4475,
+    4497,
+    4534,
+    4693,
+    4743,
+    4806,
+    4843,
+    4845,
+    4872,
+    4876,
+    4879,
+    4889,
+    4949,
+    5029,
+    5036,
+    5087,
+    5110,
+    5168,
+    5245,
+    5251,
+    5346,
+    5350,
+    5381,
+    5412,
+    5421,
+    5459,
+    5473,
+    5613,
+    5647,
+    5648,
+    5651,
+    5683,
+    5686,
+    5721,
+    5932,
+    5987,
+    6022,
+    6051,
+    6151,
+    6180,
+    6221,
+    6252,
+    6292,
+    6371,
+    6413,
+    6451,
+    6469,
+    6472,
+    6475,
+    6483,
+    6561,
+    6578,
+    6622,
+    6640,
+    6652,
+    6661,
+    6684,
+    6687,
+    6711,
+    6871,
+    6873,
+    6883,
+    6903,
+    6953,
+    7019,
+    7039,
+    7169,
+    7175,
+    7244,
+    7266,
+    7348,
+    7385,
+    7411,
+    7439,
+    7450,
+    7575,
+    7672,
+    7701,
+    7847,
+    7907,
+    7914,
+    7936,
+    8016,
+    8065,
+    8073,
+    8076,
+    8184,
+    8214,
+    8239,
+    8276,
+    8287,
+    8426,
+    8434,
+    8490,
+    8507,
+    8551,
+    8610,
+    8628,
+    8698,
+    8704,
+    8715,
+    8729,
+    8906,
+    8912,
+    8963,
+    8984
+  ],
+  "results": {
+    "Baseline": {
+      "font_raw": 1260,
+      "finite_raw": 1262,
+      "full_raw": 5682,
+      "exact_rows": 182,
+      "absolute_error": 42,
+      "excess_points": 20,
+      "missing_points": 22,
+      "disagreements": [
+        {
+          "row": 2130,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2134,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2794,
+          "font_raw": 8,
+          "finite_raw": 6
+        },
+        {
+          "row": 3448,
+          "font_raw": 0,
+          "finite_raw": 2
+        },
+        {
+          "row": 4872,
+          "font_raw": 13,
+          "finite_raw": 11
+        },
+        {
+          "row": 4889,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 5381,
+          "font_raw": 6,
+          "finite_raw": 8
+        },
+        {
+          "row": 5647,
+          "font_raw": 9,
+          "finite_raw": 5
+        },
+        {
+          "row": 5683,
+          "font_raw": 13,
+          "finite_raw": 9
+        },
+        {
+          "row": 5987,
+          "font_raw": 10,
+          "finite_raw": 8
+        },
+        {
+          "row": 6051,
+          "font_raw": 16,
+          "finite_raw": 14
+        },
+        {
+          "row": 6475,
+          "font_raw": 12,
+          "finite_raw": 14
+        },
+        {
+          "row": 6483,
+          "font_raw": 8,
+          "finite_raw": 10
+        },
+        {
+          "row": 6578,
+          "font_raw": 15,
+          "finite_raw": 11
+        },
+        {
+          "row": 6687,
+          "font_raw": 7,
+          "finite_raw": 9
+        },
+        {
+          "row": 6711,
+          "font_raw": 5,
+          "finite_raw": 7
+        },
+        {
+          "row": 7244,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 7701,
+          "font_raw": 3,
+          "finite_raw": 5
+        }
+      ]
+    },
+    "Casual": {
+      "font_raw": 1170,
+      "finite_raw": 1172,
+      "full_raw": 5584,
+      "exact_rows": 182,
+      "absolute_error": 42,
+      "excess_points": 20,
+      "missing_points": 22,
+      "disagreements": [
+        {
+          "row": 2130,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2134,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2794,
+          "font_raw": 7,
+          "finite_raw": 5
+        },
+        {
+          "row": 3448,
+          "font_raw": 0,
+          "finite_raw": 2
+        },
+        {
+          "row": 4872,
+          "font_raw": 11,
+          "finite_raw": 9
+        },
+        {
+          "row": 4889,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 5381,
+          "font_raw": 6,
+          "finite_raw": 8
+        },
+        {
+          "row": 5647,
+          "font_raw": 8,
+          "finite_raw": 4
+        },
+        {
+          "row": 5683,
+          "font_raw": 13,
+          "finite_raw": 9
+        },
+        {
+          "row": 5987,
+          "font_raw": 10,
+          "finite_raw": 8
+        },
+        {
+          "row": 6051,
+          "font_raw": 16,
+          "finite_raw": 14
+        },
+        {
+          "row": 6475,
+          "font_raw": 10,
+          "finite_raw": 12
+        },
+        {
+          "row": 6483,
+          "font_raw": 8,
+          "finite_raw": 10
+        },
+        {
+          "row": 6578,
+          "font_raw": 13,
+          "finite_raw": 9
+        },
+        {
+          "row": 6687,
+          "font_raw": 7,
+          "finite_raw": 9
+        },
+        {
+          "row": 6711,
+          "font_raw": 5,
+          "finite_raw": 7
+        },
+        {
+          "row": 7244,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 7701,
+          "font_raw": 3,
+          "finite_raw": 5
+        }
+      ]
+    },
+    "Professional": {
+      "font_raw": 1264,
+      "finite_raw": 1266,
+      "full_raw": 6175,
+      "exact_rows": 182,
+      "absolute_error": 42,
+      "excess_points": 20,
+      "missing_points": 22,
+      "disagreements": [
+        {
+          "row": 2130,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2134,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2794,
+          "font_raw": 8,
+          "finite_raw": 6
+        },
+        {
+          "row": 3448,
+          "font_raw": 0,
+          "finite_raw": 2
+        },
+        {
+          "row": 4872,
+          "font_raw": 13,
+          "finite_raw": 11
+        },
+        {
+          "row": 4889,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 5381,
+          "font_raw": 6,
+          "finite_raw": 8
+        },
+        {
+          "row": 5647,
+          "font_raw": 9,
+          "finite_raw": 5
+        },
+        {
+          "row": 5683,
+          "font_raw": 13,
+          "finite_raw": 9
+        },
+        {
+          "row": 5987,
+          "font_raw": 10,
+          "finite_raw": 8
+        },
+        {
+          "row": 6051,
+          "font_raw": 16,
+          "finite_raw": 14
+        },
+        {
+          "row": 6475,
+          "font_raw": 12,
+          "finite_raw": 14
+        },
+        {
+          "row": 6483,
+          "font_raw": 8,
+          "finite_raw": 10
+        },
+        {
+          "row": 6578,
+          "font_raw": 15,
+          "finite_raw": 11
+        },
+        {
+          "row": 6687,
+          "font_raw": 7,
+          "finite_raw": 9
+        },
+        {
+          "row": 6711,
+          "font_raw": 5,
+          "finite_raw": 7
+        },
+        {
+          "row": 7244,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 7701,
+          "font_raw": 3,
+          "finite_raw": 5
+        }
+      ]
+    },
+    "Leadership": {
+      "font_raw": 1264,
+      "finite_raw": 1266,
+      "full_raw": 6153,
+      "exact_rows": 182,
+      "absolute_error": 42,
+      "excess_points": 20,
+      "missing_points": 22,
+      "disagreements": [
+        {
+          "row": 2130,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2134,
+          "font_raw": 4,
+          "finite_raw": 6
+        },
+        {
+          "row": 2794,
+          "font_raw": 8,
+          "finite_raw": 6
+        },
+        {
+          "row": 3448,
+          "font_raw": 0,
+          "finite_raw": 2
+        },
+        {
+          "row": 4872,
+          "font_raw": 13,
+          "finite_raw": 11
+        },
+        {
+          "row": 4889,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 5381,
+          "font_raw": 6,
+          "finite_raw": 8
+        },
+        {
+          "row": 5647,
+          "font_raw": 9,
+          "finite_raw": 5
+        },
+        {
+          "row": 5683,
+          "font_raw": 13,
+          "finite_raw": 9
+        },
+        {
+          "row": 5987,
+          "font_raw": 10,
+          "finite_raw": 8
+        },
+        {
+          "row": 6051,
+          "font_raw": 16,
+          "finite_raw": 14
+        },
+        {
+          "row": 6475,
+          "font_raw": 12,
+          "finite_raw": 14
+        },
+        {
+          "row": 6483,
+          "font_raw": 8,
+          "finite_raw": 10
+        },
+        {
+          "row": 6578,
+          "font_raw": 15,
+          "finite_raw": 11
+        },
+        {
+          "row": 6687,
+          "font_raw": 7,
+          "finite_raw": 9
+        },
+        {
+          "row": 6711,
+          "font_raw": 5,
+          "finite_raw": 7
+        },
+        {
+          "row": 7244,
+          "font_raw": 1,
+          "finite_raw": 3
+        },
+        {
+          "row": 7701,
+          "font_raw": 3,
+          "finite_raw": 5
+        }
+      ]
+    }
+  }
+}
