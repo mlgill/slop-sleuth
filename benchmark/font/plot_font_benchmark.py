@@ -47,7 +47,7 @@ def agreement(folder):
     fig.text(
         0.04,
         0.79,
-        "9,001 pages   ·   Matched + missed = 100% of Python findings. Extra marks use the same denominator.",
+        "9,001 pages   ·   Matched + missed = 100% of Python findings for the same patterns. Extras use that same total.",
         fontsize=12,
     )
     for ax, name in zip(axes, ("Default", "Quality", "All"), strict=True):
