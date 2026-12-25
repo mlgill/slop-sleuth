@@ -12,8 +12,8 @@ import sys
 from pathlib import Path
 from time import perf_counter_ns
 
-from slop_guard.document import AnalysisDocument
-from slop_guard.rules import build_default_rules
+from slop_sleuth.document import AnalysisDocument
+from slop_sleuth.rules import build_default_rules
 
 rows = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 rules = build_default_rules()

@@ -11,9 +11,9 @@ from slop_sleuth.config import DEFAULT_HYPERPARAMETERS
 from slop_sleuth.document import AnalysisDocument
 from slop_sleuth.models import AnalysisPayload
 from slop_sleuth.rules.prose import code_spans, prose_text
-from slop_sleuth_reader.pair import LABELS, WIDE, sections, summary
 
 from .browser import HERE, PIPELINES, mark_features
+from .findings import LABELS, WIDE, sections, summary
 from .profiles import OPENERS
 
 # Leave the BOM, leading comments and metadata in front of the HTML block.
@@ -292,4 +292,14 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--setup"]:
+        import shlex
+
+        print("Run Command")
+        print(
+            shlex.join([sys.executable, "-B", "-m", "slop_sleuth_reader.font.marked"])
+        )
+        print("\nInsert JavaScript File")
+        print(HERE / "marked.js")
+    else:
+        main()

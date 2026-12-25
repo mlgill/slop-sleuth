@@ -6,16 +6,16 @@ import sys
 from pathlib import Path
 
 import pytest
-from experiments.font.browser import PIPELINES
+from slop_sleuth_reader.font.browser import PIPELINES
 
 from slop_sleuth import analyze_text
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def preview(source: bytes) -> bytes:
     return subprocess.run(
-        [sys.executable, "-m", "experiments.font.marked"],
+        [sys.executable, "-m", "slop_sleuth_reader.font.marked"],
         cwd=ROOT,
         input=source,
         check=True,

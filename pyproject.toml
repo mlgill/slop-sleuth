@@ -41,20 +41,11 @@ viz = ["orjson>=3.11.5,<4"]
 
 [project.scripts]
 slop-sleuth-marked = "slop_sleuth_reader.marked:main"
-slop-sleuth-pair = "slop_sleuth_reader.pair:main"
+slop-sleuth-browser = "slop_sleuth_reader.font.browser:main"
 slop-sleuth = "slop_sleuth.apps.cli:main"
 slop-sleuth-mcp = "slop_sleuth.apps.mcp:main"
 slop-sleuth-fit = "slop_sleuth.apps.fit:main"
 slop-sleuth-hook = "slop_sleuth.apps.hook:main"
-
-# Deprecated alias for slop-sleuth-mcp.
-slop-guard = "slop_sleuth.apps.mcp:main"
-# Deprecated alias for slop-sleuth.
-sg = "slop_sleuth.apps.cli:main"
-# Deprecated alias for slop-sleuth-fit.
-sg-fit = "slop_sleuth.apps.fit:main"
-# Deprecated alias for slop-sleuth-hook.
-sg-hook = "slop_sleuth.apps.hook:main"
 
 [dependency-groups]
 viewer-test = ["playwright==1.63.0"]
@@ -70,12 +61,17 @@ docs = [
 ]
 
 [tool.hatch.build.targets.sdist]
-include = ["/src", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/pyproject.toml"]
+include = ["/src", "/examples", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/pyproject.toml"]
 exclude = ["**/__pycache__/**", "**/*.pyc", "**/.DS_Store", "**/.cache/**"]
 
 [tool.hatch.build.targets.wheel]
-# Deprecated slop_guard import shim for callers migrating to slop_sleuth.
-packages = ["src/slop_guard", "src/slop_sleuth", "src/slop_sleuth_reader"]
+packages = ["src/slop_sleuth", "src/slop_sleuth_reader"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"examples/library-workshop" = "slop_sleuth_reader/font/examples/library-workshop"
+"examples/collaboration" = "slop_sleuth_reader/font/examples/collaboration"
+"THIRD_PARTY_NOTICES.md" = "slop_sleuth_reader/font/THIRD_PARTY_NOTICES.md"
+"LICENSE" = "slop_sleuth_reader/font/LICENSE"
 
 [tool.hatch.version]
 source = "vcs"

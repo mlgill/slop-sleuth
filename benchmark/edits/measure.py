@@ -15,14 +15,16 @@ import sys
 from pathlib import Path
 from time import perf_counter_ns
 
-import slop_guard
-from slop_guard import analyze_text
+import slop_sleuth
+from slop_sleuth import analyze_text
+from slop_sleuth.annotations import annotate
+from slop_sleuth.rules.presets import load_preset
 
 here = Path(__file__).resolve().parent
 mode, corpus = sys.argv[1:]
-if mode not in ("upstream", "sleuth", "viewer"):
+if mode not in ("sleuth", "viewer"):
     raise ValueError(mode)
-if Path(slop_guard.__file__).resolve() != Path.cwd() / "src/slop_guard/__init__.py":
+if Path(slop_sleuth.__file__).resolve() != Path.cwd() / "src/slop_sleuth/__init__.py":
     raise RuntimeError("Unexpected checkout")
 if subprocess.check_output(
     ["git", "status", "--porcelain", "--", "src", "pyproject.toml", "uv.lock"]
@@ -34,14 +36,11 @@ sample = [pages[i] for i in indices]
 del pages
 gold = json.loads((here / "gold.json").read_text())
 audiences = ("casual", "professional-email", "leadership-update")
-profiles = ["default"]
+profiles = ["default", "writing_quality", "all", *audiences]
 pipelines = {"default": None}
-if mode != "upstream":
-    from slop_guard.annotations import annotate
-    from slop_guard.rules.presets import load_preset
 
-    profiles.extend(["writing_quality", "all", *audiences])
-    pipelines.update({name: load_preset(name) for name in profiles[1:]})
+
+pipelines.update({name: load_preset(name) for name in profiles[1:]})
 
 
 def evaluate(text: str, name: str) -> dict:

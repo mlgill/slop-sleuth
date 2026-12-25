@@ -17,7 +17,7 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
     path.write_bytes((sample / "before.md").read_bytes())
     edited = (sample / "after.md").read_text()
     with subprocess.Popen(
-        [sys.executable, str(root / "experiments/font/browser.py"), str(path)],
+        [sys.executable, "-m", "slop_sleuth_reader.font.browser", str(path)],
         stdout=subprocess.PIPE,
         text=True,
     ) as server:

@@ -1,15 +1,10 @@
-# /// script
-# requires-python = ">=3.11"
-# dependencies = ["slop-sleuth"]
-# [tool.uv.sources]
-# slop-sleuth = { path = "../..", editable = true }
-# ///
 """Serve editable examples with independent font and scoring controls."""
 
 import argparse
 import json
 import os
 import secrets
+import shutil
 import subprocess
 from contextlib import nullcontext
 from dataclasses import replace
@@ -17,15 +12,40 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from slop_sleuth import analyze_text
+from slop_sleuth.models import ViolationPayload
 from slop_sleuth.rules.passage.substantial_prose_style import SubstantialProseStyleRule
 from slop_sleuth.rules.pipeline import Pipeline
 from slop_sleuth.rules.presets import load_preset
 from slop_sleuth.rules.prose import ProsePipeline
 from slop_sleuth_reader.document import LIMIT, Conflict, Document, open_document
-from slop_sleuth_reader.pair import WIDE, pandoc
+
+from .findings import WIDE
+
+
+def pandoc(data, fmt, output):
+    binary = shutil.which("pandoc")
+    if not binary:
+        raise ValueError("Install Pandoc for Markdown preview.")
+    return subprocess.run(
+        [
+            binary,
+            "--sandbox",
+            "-f",
+            fmt,
+            "-t",
+            output,
+            "--wrap=none",
+        ],
+        input=data,
+        capture_output=True,
+        env={"LC_ALL": "en_US.UTF-8"},
+        cwd="/",
+        check=True,
+    ).stdout
+
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE if (HERE / "examples").is_dir() else HERE.parents[2]
 ADDRESS = ("127.0.0.1", 48739)
 HOST = f"{ADDRESS[0]}:{ADDRESS[1]}"
 AUDIENCES = {
@@ -73,12 +93,9 @@ FILES = {
 }
 
 
-def mark_features(text: str, hit: dict) -> list[str]:
+def mark_features(text: str, hit: ViolationPayload) -> list[str]:
     """Return marking features that encode this exact local finding."""
-    if __package__:
-        from .profiles import FEATURES
-    else:
-        from profiles import FEATURES
+    from .profiles import FEATURES
 
     start, end = hit["start"], hit["end"]
     if hit["rule"] in WIDE or start is None or end is None:
@@ -225,7 +242,8 @@ class Demo(BaseHTTPRequestHandler):
         self.reply("application/json", json.dumps({**report, "hover": hover}).encode())
 
 
-if __name__ == "__main__":
+def main() -> None:
+    global HOST
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("document", nargs="?", type=Path)
     path = parser.parse_args().document
@@ -236,3 +254,7 @@ if __name__ == "__main__":
             HOST = f"{ADDRESS[0]}:{server.server_port}"
             print(f"http://{HOST}/{fragment}  PID {os.getpid()}", flush=True)
             server.serve_forever()
+
+
+if __name__ == "__main__":
+    main()

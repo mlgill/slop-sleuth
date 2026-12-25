@@ -15,7 +15,6 @@ from multiprocessing import Pool
 from pathlib import Path
 
 import uharfbuzz as hb
-from browser import scoring_pipeline
 from build_select import ASSET, DEFAULT, QUALITY
 from verify_profiles import shape
 
@@ -23,6 +22,7 @@ from slop_sleuth import analyze_text
 from slop_sleuth.rules.pipeline import Pipeline
 from slop_sleuth.rules.presets import load_preset
 from slop_sleuth.rules.sentence.slop_phrase import _SLOP_PHRASES_LITERAL
+from slop_sleuth_reader.font.browser import scoring_pipeline
 
 BASELINE = scoring_pipeline("Baseline")
 DEFAULT_PIPELINE = load_preset("default")

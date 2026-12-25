@@ -12,21 +12,22 @@ from copy import deepcopy
 from pathlib import Path
 
 import uharfbuzz as hb
-from browser import PIPELINES, ROOT
 from build_select import ASSET, FEATURES
 from fontTools.colorLib.builder import buildCOLR, buildCPAL
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
-from profiles import SUBSTRINGS
 
 from slop_sleuth import analyze_text
+from slop_sleuth_reader.font.browser import PIPELINES
+from slop_sleuth_reader.font.profiles import SUBSTRINGS
 
 UNIT = 64
 TAGS = dict(zip(PIPELINES, ("ss04", "ss05", "ss06", "ss07"), strict=True))
 FAMILIES = FEATURES["ss03"]
 ALIASES = {"openers": "tone", "disclosures": "ai_disclosure"}
-OUT = Path(__file__).with_name("SlopSleuthWeighted.ttf")
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "src/slop_sleuth_reader/font/SlopSleuthWeighted.ttf"
 
 
 def weight(profile, family):

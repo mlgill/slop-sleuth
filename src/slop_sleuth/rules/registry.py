@@ -49,9 +49,6 @@ def default_rule_types() -> tuple[RuleType, ...]:
 
 def resolve_rule_type(rule_type: str) -> RuleType:
     """Resolve a rule class from a full or short class name."""
-    # Deprecated slop_guard.rules paths in saved configs. Export slop_sleuth.rules.
-    if rule_type.startswith("slop_guard.rules."):
-        rule_type = "slop_sleuth." + rule_type.removeprefix("slop_guard.")
     resolved = _RULE_TYPES_BY_KEY.get(rule_type)
     if resolved is None:
         rule_path = _RULE_PATHS_BY_KEY.get(rule_type)

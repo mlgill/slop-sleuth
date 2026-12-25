@@ -2,7 +2,7 @@
 # requires-python = "==3.13.*"
 # dependencies = []
 # ///
-"""Run via uv run --no-sync python in each pinned project environment."""
+"""Run via uv run --no-sync python in the Slop Sleuth checkout."""
 
 import csv
 import json
@@ -13,13 +13,9 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from time import perf_counter_ns
 
-import slop_guard
-from slop_guard import analyze_text
+import slop_sleuth
+from slop_sleuth import analyze_text
 
-PINS = {
-    "eric": "7ef2113c52f1b4765287f90ac0741b2051d66fcb",
-    "sleuth": "643f56a6e36773c63d12ec1d59616eb9c8c0ec32",
-}
 PROFILES = (
     "writing_quality",
     "all",
@@ -38,22 +34,19 @@ def score(text: str) -> list[int]:
     return values
 
 
-def configure(project: str) -> None:
-    """Load the fork's extra presets once per scoring worker."""
-    global pipelines
-    pipelines = []
-    if project == "sleuth":
-        from slop_guard.rules.presets import load_preset
+def configure() -> None:
+    """Load the presets once per scoring worker."""
+    from slop_sleuth.rules.presets import load_preset
 
-        pipelines = [load_preset(name) for name in PROFILES]
+    global pipelines
+    pipelines = [load_preset(name) for name in PROFILES]
 
 
 def main() -> None:
     """Verify source identity and emit numeric records to standard output."""
-    project, source, mode = sys.argv[1:]
-    head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-    if head != PINS[project] or Path(slop_guard.__file__).resolve() != (
-        Path.cwd() / "src/slop_guard/__init__.py"
+    source, mode = sys.argv[1:]
+    if Path(slop_sleuth.__file__).resolve() != (
+        Path.cwd() / "src/slop_sleuth/__init__.py"
     ):
         raise ValueError("Wrong checkout or import")
     if subprocess.check_output(["git", "status", "--porcelain", "--", "src"]):
@@ -61,9 +54,8 @@ def main() -> None:
     rows = json.loads(Path(source).read_text(encoding="utf-8"))
     writer = csv.writer(sys.stdout, lineterminator="\n")
     if mode == "scores":
-        columns = PROFILES if project == "sleuth" else ()
-        writer.writerow(["row", "words", "default", *columns])
-        with ProcessPoolExecutor(4, initializer=configure, initargs=(project,)) as pool:
+        writer.writerow(["row", "words", "default", *PROFILES])
+        with ProcessPoolExecutor(4, initializer=configure) as pool:
             for index, values in enumerate(pool.map(score, rows, chunksize=16)):
                 writer.writerow([index, *values])
     elif mode == "time":
