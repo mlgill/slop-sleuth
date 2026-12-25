@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slop Sleuth</title>
+<style>
+@font-face { font-family:"Slop Sleuth"; src:url("/weighted.ttf") }
+:root {
+  color-scheme:only light;
+  --paper:#fff; --ink:#20242a; --muted:#505862; --line:#b9c0c8;
+  --wash:#f6f7f8; --jade:#116657;
+}
+* { box-sizing:border-box }
+body { margin:auto; max-width:1100px; padding:28px 4vw; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui }
+header,nav,section,.stats { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px }
+header,section { justify-content:space-between }
+header,label { font:bold 12px/1.5 system-ui; letter-spacing:.12em; text-transform:uppercase }
+header { padding-bottom:12px; border-bottom:2px solid }
+body > h1 { font:400 clamp(32px,4vw,54px)/1.25 "Slop Sleuth",serif; margin:20px 0; letter-spacing:-.025em }
+nav { gap:14px 36px; padding:16px 20px; background:var(--wash); border-left:3px solid var(--jade) }
+label { display:grid; gap:5px; color:var(--muted) }
+header label { display:flex; align-items:center; gap:12px }
+select,button { color:var(--ink); background:var(--paper); font:550 15px system-ui; cursor:pointer }
+select { padding:7px 12px; border:1px solid var(--line); border-radius:7px; min-width:215px }
+button { font-size:13px; padding:4px 10px; border-radius:16px; border:1px solid var(--line) }
+button:disabled { opacity:.5; cursor:default }
+nav p { flex:1 1 280px; margin:0; font-size:14px }
+main { margin:24px 0; border-top:2px solid var(--jade) }
+section { padding:12px 0 4px }
+.stats { font-size:14px; font-variant-numeric:tabular-nums; min-height:38px }
+#points { font-size:22px; color:var(--jade) }
+.stats strong { font-size:16px; font-weight:620 }
+details { border-bottom:1px solid var(--line); padding:4px 0 12px; margin-bottom:14px; font-size:14px }
+summary { cursor:pointer; color:var(--muted) }
+details ul { padding-left:20px; max-height:250px; overflow:auto }
+li { margin:5px 0; overflow-wrap:anywhere }
+article { overflow:auto; overflow-wrap:anywhere; font:20px/1.65 "Slop Sleuth",serif;
+  text-rendering:optimizeLegibility; font-feature-settings:var(--marks) }
+article :is(h1,h2,h3,h4) { line-height:1.25; margin:1em 0 .45em }
+article > :first-child { margin-top:0 }
+article p { margin:0 0 .95em }
+article blockquote { margin:1em 0; padding-left:1em; border-left:3px solid var(--line); color:var(--muted) }
+article table { border-collapse:collapse; margin:1em 0 }
+article :is(th,td) { border:1px solid var(--line); padding:.25em .65em }
+article th,article pre { background:var(--wash) }
+article pre { padding:.6em; overflow:auto }
+textarea { background:transparent; color:inherit; width:100%; border:none; resize:none; padding:0;
+  font:20px/1.78 "Slop Sleuth",serif; text-rendering:optimizeLegibility; font-feature-settings:var(--marks); overflow:hidden }
+:focus-visible { outline:2px solid var(--jade); outline-offset:4px }
+footer { border-top:1px solid var(--line); padding:16px 0; color:var(--muted); font-size:14px }
+a { color:inherit }
+@media screen and (hover:hover) and (pointer:fine) {
+  details:not(:has(summary:focus-visible)) li.on-page {
+    position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); margin:0;
+  }
+}
+#tip { position:fixed; z-index:1; pointer-events:none; max-width:min(360px,95vw);
+  padding:6px 10px; border-radius:6px; background:var(--ink); color:var(--paper);
+  font:14px/1.4 system-ui; white-space:pre-line }
+</style>
+<header>
+  <span>Slop Sleuth</span>
+  <label>Sample
+    <select id="sample">
+      <option>Library workshop</option>
+      <option>Library workshop · Edited</option>
+      <option>Research collaboration</option>
+      <option>Research collaboration · Edited</option>
+    </select>
+  </label>
+</header>
+<h1></h1>
+<nav aria-label="Review settings">
+  <label data-tip="Default flags stock wording, while Quality flags wordiness, clichés and redundancy. All combines both.">Font marks
+    <select id="font">
+      <option value="ss01">Default</option>
+      <option value="ss02">Quality</option>
+      <option value="ss03" selected>All</option>
+    </select>
+  </label>
+  <label data-tip="Baseline uses standard penalties. Casual gives wordy phrases one point each. Professional gives them two for work email. Leadership flags repeated passages sooner.">Scoring profile
+    <select id="scoring"><option>Baseline</option><option>Casual</option><option>Professional</option><option>Leadership</option></select>
+  </label>
+  <p>The score accounts for wording, context and document structure.</p>
+</nav>
+<main>
+  <section><strong id="points" role="status" tabindex="0" data-tip="Penalty points for writing patterns detected by the font, weighted by the selected scoring profile."></strong><button id="edit">Edit</button></section>
+  <div class="stats" role="status"></div>
+  <details><summary></summary><ul></ul></details>
+  <article></article>
+  <textarea hidden aria-label="Document" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+</main>
+<footer>
+  Reloading restores the samples. Scores use weighted penalties. The rate shows raw penalty points per 100 words.<br>
+  Synthetic samples · Research collaboration by Michelle Gill · Based on Literata by The Literata Project Authors · <a href="/OFL.txt">SIL OFL 1.1</a> · <a href="/LICENSE">MIT</a> · <a href="/credits">Credits</a>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script type="module">
+const tip = document.querySelector('#tip');
+function hideTip() {
+  tip.hidden = true;
+}
+function showTip(text, x, y) {
+  if (!text) return hideTip();
+  if (tip.textContent !== text) tip.textContent = text;
+  tip.hidden = false;
+  tip.style.left = Math.max(6, Math.min(x, innerWidth - tip.offsetWidth - 6)) + 'px';
+  const top = y - tip.offsetHeight - 12;
+  tip.style.top = (top < 6 ? y + 18 : top) + 'px';
+}
+function explain(label) {
+  const control = label.querySelector('select') || label;
+  control.setAttribute('aria-description', label.dataset.tip);
+  control.onfocus = () => {
+    const box = label.getBoundingClientRect();
+    showTip(label.dataset.tip, box.left, box.top);
+  };
+  control.onblur = hideTip;
+}
+document.querySelectorAll('[data-tip]').forEach(explain);
+document.addEventListener('pointerleave', hideTip);
+document.addEventListener('scroll', hideTip, true);
+document.addEventListener('keydown', event => { if (event.key === 'Escape') hideTip(); });
+window.addEventListener('blur', hideTip);
+const font = document.querySelector('#font');
+const scoring = document.querySelector('#scoring');
+function marks() {
+  hideTip();
+  document.body.style.setProperty('--marks', '"' + font.value + '" 1');
+}
+font.onchange = () => { marks(); mapFindings(); };
+marks();
+
+// Each alias enables one scoring feature. Visible text uses only marking features.
+const faces = ['Off', 'Baseline', 'Casual', 'Professional', 'Leadership'];
+const css = document.createElement('style');
+css.textContent = faces.map((face, i) =>
+  '@font-face {font-family:Meter' + face + ';src:url("/weighted.ttf");' +
+  (i ? 'font-feature-settings:"ss0' + (i + 3) + '" 1;' : '') + '}'
+).join('\n');
+document.head.append(css);
+const meter = document.createElement('canvas').getContext('2d');
+if (meter) meter.textRendering = "optimizeLegibility";
+const fontSpec = face => '62.5px Meter' + face;
+const loaded = Promise.all(faces.map(face => document.fonts.load(fontSpec(face))))
+  .then(matches => matches.every(list => list.length > 0), () => false);
+
+let measuredProfile;
+let measuredLines = new Map();
+function fontPoints(text, profile) {
+  function width(face, line) {
+    meter.font = fontSpec(face);
+    return meter.measureText(line).width;
+  }
+  // At 62.5 px per 1000 units, 64 font units equal four pixels.
+  const points = line => (width(profile, line) - width('Off', line)) / 4;
+  const probe = profile === 'Casual' ? 1 : 2;
+  if (!meter || points('in order to') !== probe) return null;
+  // Keep only the current draft's line measurements for the next edit.
+  const next = new Map();
+  let total = 0;
+  for (const line of text.split('\n')) {
+    const prior = profile === measuredProfile ? measuredLines.get(line) : undefined;
+    const value = prior ?? next.get(line) ?? points(line);
+    next.set(line, value);
+    total += value;
+  }
+  measuredProfile = profile;
+  measuredLines = next;
+  return Number.isInteger(total) && total >= 0 ? total : null;
+}
+
+const sample = document.querySelector('#sample');
+let heading = '';
+const editor = document.querySelector('textarea');
+const stats = document.querySelector('.stats');
+const details = document.querySelector('details');
+const list = document.querySelector('ul');
+const title = document.querySelector('h1');
+
+const article = document.querySelector('article');
+const edit = document.querySelector('#edit');
+let findings = [];
+let renderedSource;
+let fontReady = false;
+document.fonts.load('20px "Slop Sleuth"').then(faces => {
+  fit();
+  fontReady = faces.length > 0;
+  mapFindings();
+}, hideTip);
+let ranges = [];
+function mapFindings() {
+  ranges = [];
+  hideTip();
+  for (const row of list.querySelectorAll('.on-page')) row.classList.remove('on-page');
+  if (!fontReady || !findings.length || !editor.hidden || renderedSource !== editor.value) return;
+  const source = heading + editor.value;
+  const lines = editor.value.split('\n');
+  const offsets = [heading.length];
+  for (const line of lines) offsets.push(offsets.at(-1) + line.length + 1);
+  // Match literal text only within its Pandoc block. Never guess between duplicates.
+  const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    if (node.parentElement.closest('code,pre')) continue;
+    const block = node.parentElement.closest('[data-pos]');
+    const pos = block?.dataset.pos.match(/^(\d+):\d+-(\d+):(\d+)$/);
+    if (!node.data.trim()) continue;
+    // Some Pandoc versions omit block positions. Require a unique source match then.
+    const from = pos ? offsets[pos[1]-1] : heading.length;
+    const to = pos ? offsets[pos[2]-1] + Number(pos[3]) - 1 : source.length;
+    const raw = source.slice(from, to);
+    const index = raw.indexOf(node.data);
+    if (index < 0 || index !== raw.lastIndexOf(node.data)) continue;
+    const start = from + index;
+    for (const hit of findings) {
+      if (!hit.marks.includes(font.value)) continue;
+      if (hit.start < start || hit.end > start + node.length) continue;
+      const range = new Range();
+      range.setStart(node, hit.start - start);
+      range.setEnd(node, hit.end - start);
+      if (![...range.getClientRects()].some(rect => rect.width && rect.height)) continue;
+      ranges.push({range, label:hit.label});
+      list.children[hit.index].classList.add('on-page');
+    }
+  }
+}
+document.addEventListener('pointermove', event => {
+  const hint = event.target.closest('[data-tip]');
+  if (hint) return showTip(hint.dataset.tip, event.clientX, event.clientY);
+  if (!article.contains(event.target)) return hideTip();
+  const labels = ranges.filter(({range}) => event.target.contains(range.startContainer) && [...range.getClientRects()].some(r =>
+    r.left <= event.clientX && event.clientX <= r.right && r.top <= event.clientY && event.clientY <= r.bottom
+  )).map(hit => hit.label);
+  showTip(labels.join('\n'), event.clientX, event.clientY);
+});
+async function preview() {
+  const source = editor.value;
+  renderedSource = undefined;
+  mapFindings();
+  try {
+    const response = await fetch('/preview', {method:'POST', body:source});
+    if (!response.ok) throw Error();
+    const template = document.createElement('template');
+    template.innerHTML = await response.text();
+    // Pandoc can pass raw HTML blocks through. Allow only inert formatting.
+    const tags = 'div p h1 h2 h3 h4 h5 h6 ul ol li blockquote table thead tbody tfoot tr th td caption strong em del code pre hr br sub sup'.split(' ');
+    for (const node of template.content.querySelectorAll('*')) {
+      if (node.localName === 'img') node.replaceWith(node.alt || '');
+      else if (!tags.includes(node.localName)) node.replaceWith(...node.childNodes);
+      else for (const attr of [...node.attributes]) {
+        if (attr.name !== 'data-pos') node.removeAttribute(attr.name);
+      }
+    }
+    if (source !== editor.value) return;
+    article.replaceChildren(template.content);
+    article.normalize();
+    renderedSource = source;
+    mapFindings();
+  } catch {
+    if (source === editor.value) article.textContent = 'Preview unavailable. Check Pandoc.';
+  }
+}
+function editing(active) {
+  hideTip();
+  editor.hidden = !active;
+  article.hidden = active;
+  edit.textContent = active ? (location.hash ? 'Save' : 'Done') : 'Edit';
+  if (active) {
+    mapFindings();
+    fit();
+    editor.focus();
+  } else preview();
+}
+edit.onclick = () => editing(editor.hidden);
+
+function fit() {
+  if (editor.hidden) return;
+  editor.style.height = 'auto';
+  editor.style.height = editor.scrollHeight + 'px';
+}
+function show(report) {
+  const {score, word_count: words, total_penalty: penalty, violations, review_requirements} = report;
+  if (words < 10) {
+    stats.textContent = 'Scoring starts at 10 words · ' + words + ' words';
+    details.hidden = true;
+    return;
+  }
+  const value = document.createElement('strong');
+  value.tabIndex = 0;
+  value.dataset.tip = 'Overall writing score from 0 to 100, based on the detected patterns, their penalties and document length. Higher is better.';
+  explain(value);
+  value.textContent = 'Score · ' + score + '/100';
+  const points = Math.abs(penalty);
+  const rate = words < 20 ? 'Rate starts at 20 words' : (100 * points / words).toFixed(1) + ' penalty points per 100 words';
+  stats.replaceChildren(value);
+  for (const text of [words + ' words', points + (points === 1 ? ' penalty point' : ' penalty points'), rate]) {
+    const item = document.createElement('span');
+    item.textContent = text;
+    stats.append(item);
+  }
+
+  const count = violations.length;
+  const guidance = review_requirements.flatMap(review => review.criteria);
+  details.hidden = !count && !guidance.length;
+  details.querySelector('summary').textContent =
+    count + (count === 1 ? ' finding' : ' findings') + (guidance.length ? ' · Style guidance' : '');
+  list.replaceChildren();
+  function add(text) {
+    const item = document.createElement('li');
+    item.textContent = text;
+    list.append(item);
+  }
+  for (const v of violations) add(v.rule.replaceAll('_', ' ') + ' (' + v.penalty + ') · ' + v.match);
+  findings = report.hover;
+  mapFindings();
+  if (guidance.length) {
+    add('Style guidance does not affect the score.');
+    for (const c of guidance) add(c.instruction);
+  }
+}
+
+// Let a single request finish, discarding results superseded by edits.
+let busy = false;
+async function update() {
+  findings = [];
+  mapFindings();
+  const points = document.querySelector('#points');
+  const textNow = heading + editor.value, profile = scoring.value;
+  const ready = await loaded;
+  if (textNow !== heading + editor.value || profile !== scoring.value) return;
+  const partial = ready ? fontPoints(textNow, profile) : null;
+  points.textContent = partial === null ? 'Font penalty points unavailable' : 'Font penalty points · ' + partial;
+  if (busy) return;
+  busy = true;
+  stats.textContent = 'Scoring…';
+  details.style.visibility = 'hidden';
+  try {
+    while (true) {
+      const choice = scoring.value, text = heading + editor.value;
+      const response = await fetch('/score/' + choice, {method:'POST', body:text});
+      const report = response.ok ? await response.json() : null;
+      if (choice !== scoring.value || text !== heading + editor.value) continue;
+      if (!response.ok) throw new Error(response.status);
+      show(report);
+      break;
+    }
+  } catch (error) {
+    details.hidden = true;
+    stats.textContent = 'Score unavailable. Check the local server.';
+  } finally {
+    details.style.visibility = '';
+    busy = false;
+  }
+}
+editor.oninput = () => { fit(); update(); };
+scoring.onchange = update;
+window.addEventListener('resize', fit);
+
+
+async function watchFile() {
+  const status = sample.parentElement;
+  status.replaceChildren();
+  editor.readOnly = true;
+  const load = document.createElement('button');
+  load.textContent = 'Load saved version';
+  load.hidden = true;
+  status.after(load);
+  const footer = document.querySelector('footer');
+  const headers = {'X-Sleuth': location.hash.slice(1)};
+  const unavailable = 'File unavailable · Draft kept';
+  let disk, pending, saving = false;
+  function buttons() {
+    load.hidden = !pending;
+    edit.disabled = saving || !disk?.editable || !!pending;
+  }
+  function accept(snapshot) {
+    disk = snapshot;
+    editor.readOnly = !disk.editable;
+    footer.textContent = disk.editable ? 'Save or press ⌘S to write your changes to this file.' : '';
+    pending = null;
+    status.textContent = disk.editable ? 'Live updates from: ' + disk.name : disk.readOnly || 'Mixed line endings · Normalize before editing';
+    buttons();
+  }
+  function show(snapshot) {
+    editor.value = snapshot.text;
+    editor.dispatchEvent(new Event('input'));
+    accept(snapshot);
+    if (editor.hidden) preview();
+  }
+  load.onclick = () => show(pending);
+  editor.addEventListener('input', buttons);
+  edit.onclick = async () => {
+    if (editor.hidden) return editing(true);
+    if (editor.value === disk.text) return editing(false);
+    saving = true;
+    buttons();
+    try {
+      const response = await fetch('/document', {
+        method: 'POST', headers: {...headers, 'If-Match': disk.revision}, body: editor.value
+      });
+      if (!response.ok) throw Error();
+      accept(await response.json());
+      if (editor.value === disk.text) editing(false);
+    } catch {
+      status.textContent = 'Save failed · Draft kept';
+    } finally {
+      saving = false;
+      buttons();
+    }
+  };
+  document.addEventListener('keydown', event => {
+    if (event.metaKey && event.key === 's') {
+      event.preventDefault();
+      if (!editor.hidden) edit.click();
+    }
+  });
+  async function poll() {
+    const base = disk;
+    try {
+      if (saving) return;
+      const response = await fetch('/document', {headers});
+      if (!response.ok) throw Error();
+      const latest = await response.json();
+      if (saving || disk !== base) return;
+      if (!disk) {
+        title.textContent = latest.name;
+        document.title = 'Slop Sleuth · ' + latest.name;
+        show(latest);
+      } else if (latest.revision !== disk.revision) {
+        if (editor.value === disk.text || editor.value === latest.text) show(latest);
+        else {
+          pending = latest;
+          status.textContent = 'File changed · Draft kept';
+          buttons();
+        }
+      } else if (pending || status.textContent === unavailable || latest.editable !== disk.editable || latest.readOnly !== disk.readOnly) accept(latest);
+    } catch {
+      status.textContent = unavailable;
+    } finally {
+      setTimeout(poll, 1000);
+    }
+  }
+  window.addEventListener('beforeunload', event => {
+    if (disk && editor.value !== disk.text) {
+      event.preventDefault();
+      event.returnValue = '';
+    }
+  });
+  buttons();
+  await poll();
+}
+
+if (location.hash) {
+  await watchFile();
+} else {
+  const samples = (await (await fetch('/samples')).json()).flat();
+  let index;
+  sample.onchange = () => {
+    if (index !== undefined) samples[index] = heading + editor.value;
+    index = sample.selectedIndex;
+    const text = samples[index];
+    heading = text.slice(0, text.indexOf('\n\n') + 2);
+    title.textContent = heading.slice(2).trim();
+    document.title = 'Slop Sleuth · ' + title.textContent;
+    editor.value = text.slice(heading.length);
+    editing(false);
+    update();
+  };
+  sample.onchange();
+}
+</script>

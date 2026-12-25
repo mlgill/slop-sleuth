@@ -13,11 +13,17 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
     """The writer can save a file and keep a draft when the disk changes."""
     root = Path(__file__).resolve().parents[1]
     sample = root / "examples/library-workshop"
-    path = tmp_path.resolve() / "Workshop.md"
+    path = tmp_path.resolve() / "Shared" / "Workshop.md"
+    path.parent.mkdir()
     path.write_bytes((sample / "before.md").read_bytes())
+    path.parent.chmod(0o770)
+    path.chmod(0o660)
+    link = path.with_name("Selected.md")
+    link.symlink_to(path)
+    tmp_path.chmod(0o310)  # A known path can be opened without listing its parent.
     edited = (sample / "after.md").read_text()
     with subprocess.Popen(
-        [sys.executable, str(root / "experiments/font/browser.py"), str(path)],
+        [sys.executable, "-m", "slop_sleuth_reader.font.browser", str(link)],
         stdout=subprocess.PIPE,
         text=True,
     ) as server:
@@ -109,7 +115,28 @@ def test_external_save_updates_review_without_overwriting_an_unsaved_draft(
                 expect(article.locator("td")).to_have_count(2)
                 expect(article.locator("script,img")).to_have_count(0)
                 expect(editor).to_be_hidden()
+                assert link.is_symlink() and path.stat().st_mode & 0o777 == 0o660
+                other = path.with_name("Second.md")
+                other.hardlink_to(path)
+                edit = page.get_by_role("button", name="Edit", exact=True)
+                expect(edit).to_be_disabled()
+                expect(article.locator("blockquote")).to_contain_text("A quote")
+                assert other.samefile(path)
+                other.unlink()
+                expect(edit).to_be_enabled()
+                assert path.read_text() == draft
+                # A long appendix used to save but leave preview and scoring unavailable.
+                draft += "\n\n" + "".join(
+                    f"Field note {i} records the morning temperature at station {i}.\n\n"
+                    for i in range(1700)
+                )
+                path.write_text(draft)
+                expect(article.locator("p").last).to_contain_text("station 1699")
+                expect(score).to_contain_text("/100")
+                path.chmod(0o440)
+                expect(edit).to_be_disabled()
                 browser.close()
                 assert path.read_text() == draft
         finally:
+            tmp_path.chmod(0o700)
             server.terminate()

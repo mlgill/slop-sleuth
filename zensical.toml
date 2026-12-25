@@ -7,17 +7,21 @@ repo_url = "https://github.com/mlgill/slop-sleuth"
 repo_name = "mlgill/slop-sleuth"
 edit_uri = "edit/main/docs/"
 copyright = """
-Copyright &copy; 2026 Eric Tramel
+Copyright &copy; 2026 Eric Tramel and Michelle Gill
 """
 nav = [
   { "Overview" = "index.md" },
   { "Get Started" = "get-started.md" },
-  { "Agents" = "agents.md" },
+  { "Marked" = "marked.md" },
   { "Writing profiles" = "writing-profiles.md" },
   { "Local reader" = "reader.md" },
   { "Integrations" = "integrations.md" },
-  { "Annotations" = "annotations.md" },
-  { "Fit a rule configuration" = "fitting.md" },
+  { "Python only" = [
+    { "Command line" = "cli.md" },
+    { "Annotations" = "annotations.md" },
+    { "Agents and MCP" = "agents.md" },
+    { "Fit a rule configuration" = "fitting.md" },
+  ] },
   { "Development" = "development.md" },
   { "Rules" = [
     { "Overview" = "rules/index.md" },
@@ -73,8 +77,8 @@ nav = [
 extra_css = ["stylesheets/extra.css"]
 
 [project.theme]
-logo = "images/icon_transparent_2.png"
-favicon = "images/icon_transparent_2.png"
+logo = "assets/sleuth.svg"
+favicon = "assets/sleuth.svg"
 features = [
   "content.code.copy",
   "navigation.footer",

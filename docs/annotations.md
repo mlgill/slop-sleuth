@@ -15,6 +15,9 @@ for item in report["findings"]:
         print(text[item["start"]:item["end"]], item["advice"])
 ```
 
+From a shell, `slop-sleuth --annotations --preset professional-email draft.md`
+prints the same report as JSON.
+
 The report omits the path, source, excerpts and quoted advice. A hash can
 still identify a known draft. Keep reports local. The example prints excerpts
 from the original text to your terminal.
@@ -58,8 +61,9 @@ overlaps at each distinct boundary and retain all active findings per segment.
   Never underline an approximate match or an entire document as a fallback.
 - `exclusions` contains protected `start` and `end` ranges from the engine's
   backtick code and paired HTML code/pre masks. These cover a subset of
-  Markdown. Tilde fences can still receive marks. Legacy rules can count patterns in code. The reader skips those
-  marks. Choose an audience profile to mask code before scoring too.
+  Markdown. Tilde fences can still receive marks. Legacy rules can count
+  patterns in code, though the reader skips those marks. Choose an audience
+  profile to mask code before scoring as well.
 - `paragraphs` groups consecutive nonblank lines after masking. Each entry
   gives `start`, `end`, prose `word_count`, and `penalty`, the sum of the
   absolute penalties of recorded findings that start in the paragraph.

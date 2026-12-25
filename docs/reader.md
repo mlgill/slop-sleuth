@@ -1,6 +1,6 @@
 # Slop Sleuth reader
 
-For inline font marks and scoring profiles, use the [single-document preview](../README.md#browser-preview). This guide covers the optional sidebar reader. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
+For inline font marks and scoring profiles, use the [single-document preview](get-started.md#browser-preview). This guide covers the optional sidebar reader. Click an underline for advice, or choose a finding to jump back to the passage. A double line means several rules overlap. Click again to cycle through them. Expand a block to see its findings. Each finding selects its own range even where underlines overlap. Findings without a reliable location stay in the sidebar.
 
 ## Install from source
 
@@ -15,13 +15,11 @@ slop-sleuth --viz --watch draft.md
 slop-sleuth --viz --watch --edit draft.md
 ```
 
-If you used the separate slop-sleuth-viz distribution, keep that environment for rollback. Never install the two distributions together. They both own the Marked script. In a fresh environment run `uv pip check`, preview the example and point launchers at this environment’s executables. If the packages already overlap, rebuild in a clean directory. Removing one package in place can remove the other’s command.
-
-Choose a trusted browser via BROWSER if the launcher cannot open. Keep the sandbox enabled. Reloading clears the session key. Close the tab and press Ctrl+C to end the session.
+Set `BROWSER` to a trusted browser if the tab does not open automatically, and keep the browser sandbox enabled. Reloading clears the session key and discards unsaved edits, so copy any work before reloading or closing the tab. Press Ctrl+C in the terminal to stop the server.
 
 ## Appearance
 
-Choose **System**, **Light** or **Dark** in the header. System follows live OS changes and is the initial setting. The reader saves only that choice in `~/.config/slop-sleuth-viz/theme` for future launches on this machine, including from read-only previews. If saving fails the current tab keeps the change. Reload clears access to the draft and discards unsaved edits. Copy your work before reloading or closing the tab. Use a modern browser supporting CSS `light-dark()`.
+Choose **System**, **Light**, or **Dark** in the header (requires CSS `light-dark()` support). System follows OS appearance changes by default. The reader stores only that preference in `~/.config/slop-sleuth-viz/theme`, even from read-only sessions. If saving fails, the current tab still updates.
 
 ## Read the results
 
@@ -38,12 +36,14 @@ The reader checks the exact UTF-8 revision and slices by Unicode code point. Mar
 ## Keep edits local
 
 - The reader binds to a random IPv4 loopback port. The browser opens a temporary owner-only HTML file so other accounts cannot see the key in process arguments. On Linux the file lives in a private, temporary directory directly under your home directory so browsers with an isolated /tmp can open it. The server removes this file on the first authenticated read or normal shutdown. The launch link carries a private key in its fragment. The page removes it from the address bar and keeps it in memory. Use a trusted browser and keep that link private. The app loads no external assets, sends no telemetry and writes no drafts to browser storage.
-- Use macOS or Linux and a UTF-8 file you own, up to 1 MiB. Use a physical path without symbolic links or hard links. On macOS, pass the physical `/private/tmp` path because `/tmp` is a symbolic link. The companion needs POSIX file descriptors and locks. Windows users can run the core CLI independently.
+- Choose a readable UTF-8 file up to 1 MiB. If you select a symbolic link, the reader opens its target once.
 - Watch checks the selected file once per second. It follows ordinary atomic editor replacements within the same directory. It never accepts paths from the page.
-- Only `--edit` exposes Save. Use a directory you own without group or public write access. Files with mixed line endings stay read-only. Save preserves uniform LF, CRLF or CR, stages a replacement beside the original and retains basic permission bits. The Mac version copies ACLs and extended attributes using fcopyfile. Files with Mac flags, including Finder locks, stay read-only. Linux saves require matching SELinux labels. Other Linux extended attributes or POSIX ACLs keep the file read-only. Read-only previews need no attribute checks. Save stops if the staged file has different ownership, group or mode. Atomic replacement changes inode identity and may change creation time. The first line break in a single-line file uses LF.
+- Only `--edit` exposes Save. You need write access to the file and its folder. You can read files owned by someone else, but replacing them would change their owner. Multiple hard links, mixed line endings or metadata that cannot be preserved keep a draft read-only. Save preserves uniform LF, CRLF or CR, stages a replacement beside the original and retains basic permission bits. The Mac version copies ACLs and extended attributes using fcopyfile. Files with Mac flags, including Finder locks, stay read-only. Linux saves require a readable parent folder for the save lock and matching SELinux labels. Other Linux extended attributes or POSIX ACLs keep the file read-only. Read-only previews need no attribute checks. Save stops if the staged file has different ownership, group or mode. Atomic replacement changes inode identity and may change creation time. The first line break in a single-line file uses LF.
 - Save checks the disk revision again before atomic replacement. Concurrent companion saves take a directory lock. An unrelated editor can still write between the last check and replacement. Finish external edits before saving here. On conflict, copy your unsaved text before choosing Cancel. Reopen the merged draft in your editor.
 
 ## Verify
+
+Install [Pandoc](https://pandoc.org/installing.html) first. The browser preview test requires it.
 
 ```sh
 uv sync --locked --extra viz --group viewer-test

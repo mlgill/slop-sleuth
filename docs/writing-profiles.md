@@ -1,6 +1,8 @@
 # Writing profiles
 
-Select a profile for the audience and purpose of a draft:
+For email, Professional charges two points for a wordy phrase such as “in order to”, compared with one in Casual. It also gives clichés and redundant pairs two points. Leadership flags longer passages repeated twice in a status update.
+
+In the browser and Marked these settings adjust six of the 39 rules. The Python audience presets below run just those six.
 
 | Profile | Intended use | Pattern penalty | Repeated phrase threshold |
 | --- | --- | --- | --- |
@@ -10,7 +12,7 @@ Select a profile for the audience and purpose of a draft:
 
 Each profile combines five existing rules with the substantial-prose rule:
 setup/resolution, phrase reuse, verbose phrases, redundant pairs, and clichés.
-The new phrase inventory has no duplicates of the existing cliché inventory.
+The substantial-prose phrase list does not duplicate the cliché list.
 The JSONL assets explicitly specify penalties, thresholds, caps, and review criteria.
 Their `{"prose_only": true}` header excludes backtick code and paired HTML code and pre elements from all
 profile rules, word counts, and fitting. Saved configurations retain this header.

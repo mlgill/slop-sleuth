@@ -47,7 +47,7 @@
               rewrite.
             </p>
             <p class="lede">
-              No LLM judge. No API calls. No cost.
+              Review a draft in the <a href="https://github.com/mlgill/slop-sleuth#browser-preview">browser</a> or <a href="https://github.com/mlgill/slop-sleuth#marked-on-mac">Marked</a>. Choose a scoring profile and which phrases to underline.
             </p>
           </div>
 
@@ -69,13 +69,13 @@
                 <button
                   class="copy-button"
                   type="button"
-                  data-copy-text="uv tool install git+https://github.com/mlgill/slop-sleuth.git"
+                  data-copy-text="uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth"
                   aria-label="Copy install the CLI command"
                 >
                   <span class="copy-button__icon" aria-hidden="true"></span>
                 </button>
                 <p class="command-card__label">Install The CLI</p>
-                <pre><code>uv tool install git+https://github.com/mlgill/slop-sleuth.git</code></pre>
+                <pre><code>uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth</code></pre>
               </article>
               <article class="command-card">
                 <button
@@ -299,15 +299,15 @@
 
       <section class="section" id="benchmark">
         <div class="section-head">
-          <p class="eyebrow">Benchmark · December 24, 2026</p>
+          <p class="eyebrow">Benchmark</p>
           <h2>9,001 newspaper pages</h2>
           <p class="lede">
-            We ran Slop Sleuth’s default rules on public-domain newspaper
-            pages from 1898 to 1918. The median score was 90. Each dot represents one page.
+            Slop Sleuth’s default rules gave public-domain newspaper
+            pages from 1898 to 1918 a median score of 90. Each dot represents one page.
             Scanning errors and page layout can affect the scores.
           </p>
           <p>
-            Eric W. Tramel designed the original benchmark.
+            Eric Tramel designed the original benchmark.
             <a href="https://github.com/mlgill/slop-sleuth/tree/main/benchmark"><u>Compare both runs and see the method</u></a>
             or read the <a href="https://github.com/mlgill/slop-sleuth#credits"><u>credits</u></a>.
           </p>

@@ -1,92 +1,53 @@
----
-icon: lucide/rocket
----
-
 # Get started
 
-For an interactive preview, follow the [browser](../README.md#browser-preview) or [Marked](../README.md#marked-on-mac) setup. To try the command line without installing a tool, use `uvx`.
+Choose the browser to edit Markdown directly or Marked on Mac to follow saves from your editor.
 
-## Run once
-
-```bash
-uvx --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth README.md
-```
-
-That command selects `mlgill/slop-sleuth`, runs the linter, and exits without installing a long-lived tool. Install Slop Sleuth from Git. It has no PyPI release. Append `@<full-commit-sha>` to the Git URL to pin a revision.
-
-## Install the CLI
-
-For a fresh install, use a `uv` tool. For an existing installation, see [migration](#migrate-an-existing-installation).
-
-```bash
-uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
-slop-sleuth README.md
-```
-
-Pin a full commit SHA when reproducibility matters.
-
-```bash
-uv tool install --from 'git+https://github.com/mlgill/slop-sleuth.git@<full-commit-sha>' slop-sleuth
-```
-
-For a desktop MCP client, `uv tool dir --bin` reports the directory containing the installed executable. Configure its absolute `slop-sleuth-mcp` path as the command. See [Agents](agents.md) for launch arguments and connection checks.
-
-## Migrate an existing installation
-
-The new distribution shares four deprecated commands with earlier installations. An existing `uv tool upgrade slop-guard` cannot switch distributions. On macOS or Linux, stage the new tool separately.
+Use Python 3.11 or later and [uv](https://docs.astral.sh/uv/).
 
 ```sh
-root="$HOME/.local/share/slop-sleuth/cli"
-UV_TOOL_DIR="$root/tools" UV_TOOL_BIN_DIR="$root/bin" \
-  uv tool install --from git+https://github.com/mlgill/slop-sleuth.git slop-sleuth
-"$root/bin/slop-sleuth" --version
-"$root/bin/slop-sleuth-mcp" --version
-export PATH="$root/bin:$PATH"
+git clone https://github.com/mlgill/slop-sleuth.git
+cd slop-sleuth
+uv sync --locked --no-dev
 ```
 
-This changes command selection in the current shell. Old absolute paths still
-work. Update your MCP command to the new absolute `bin/slop-sleuth-mcp` path
-and register it as `slop-sleuth`. Keep your preset and path arguments. Verify both [MCP tools](agents.md) before disabling the previous registration. To roll back,
-restore the old command and open a fresh shell. On Windows, use separate
-`UV_TOOL_DIR` and `UV_TOOL_BIN_DIR` environment variables and select the
-new executable directory in your shell.
+## Browser preview
 
-Replace `sg`, `sg-fit`, `sg-hook` and `slop-guard` with `slop-sleuth`, `slop-sleuth-fit`, `slop-sleuth-hook` and `slop-sleuth-mcp`, respectively. Change Python imports from `slop_guard` to `slop_sleuth`. The old names are deprecated. Existing JSONL rule paths still load.
+For the browser, install [Pandoc](https://pandoc.org/installing.html). Run the command below and open the local URL it prints.
 
-## Gate prose in CI
-
-Set a threshold to fail CI when prose falls below a score.
-
-```bash
-slop-sleuth -t 60 README.md docs/**/*.md
+```sh
+uv run slop-sleuth-browser examples/library-workshop/before.md
 ```
 
-Add `-v` to inspect individual hits, or `-j` when you want JSON output for scripts.
+Pass a UTF-8 Markdown file or omit the filename to try the examples. Choose Edit to change the source, then Save. The preview follows external saves and keeps unsaved edits if the file changes. You can read a draft even when the editor cannot safely replace it.
 
-## Pick a rule preset
+## Marked on Mac
 
-Slop Sleuth has six presets. Three [audience profiles](writing-profiles.md) cover casual writing, professional email and leadership updates. The default (`ai_slop`) targets model-generated tells. Pass `--preset writing_quality` for opinionated style checks, or `--preset all` to run both pipelines together.
+Slop Sleuth embeds the font and styles, so you can skip Font Book, custom CSS and Pandoc.
 
-Run the default `ai_slop` preset.
+Run `pwd` in the folder where you ran `uv sync --locked --no-dev`. Replace `/Users/you/slop-sleuth` in both examples below with the path it prints.
 
-```bash
-slop-sleuth README.md
-```
+1. In Marked, choose **Marked → Settings → Processor → Custom Rules** to open [Conductor](https://markedapp.com/help/Custom_Processor).
+2. Add a rule named **Slop Sleuth**. Select **Pre** (preprocessor) and check **Enabled**. Remove the default filename condition if present and keep only **Manually enabled**.
+3. Click **+ Action** and choose **Run Command**. Keep the quotes around the Python path.
 
-Run the `writing_quality` preset.
+    ```sh
+    "/Users/you/slop-sleuth/.venv/bin/python" -B -m slop_sleuth_reader.font.marked
+    ```
 
-```bash
-slop-sleuth --preset writing_quality README.md
-```
+    `uv sync --locked --no-dev` creates the local `.venv` folder and installs Slop Sleuth there. Run Command uses `.venv/bin/python` from that folder to run the installed Marked module. The folder stays out of Git.
 
-Run both presets in one pass.
+4. Click **+ Action** again and choose **Insert JavaScript File**. Select `src/slop_sleuth_reader/font/marked.js` from the repository.
 
-```bash
-slop-sleuth --preset all README.md
-```
+    ```text
+    /Users/you/slop-sleuth/src/slop_sleuth_reader/font/marked.js
+    ```
 
-When the active pipeline includes any non-default preset, each violation in the JSON output carries a `category` field set to the preset that registered the rule, and the result includes `category_counts` aggregating violations per category. The default-only `ai_slop` output omits both fields and matches the pre-preset release schema.
+5. Open your draft in Marked and choose **Preview → Enable Custom Rule → Slop Sleuth**. Save in your editor to refresh the preview.
 
-## Work from source
+[See the completed Conductor rule with example paths](assets/marked-conductor.png).
 
-See [development and verification](development.md) and [fitting a rule configuration](fitting.md). For local documentation, run `make docs-serve` or `make docs-build`.
+[Try the workshop draft](marked.md).
+
+## Python only
+
+See [CLI commands](cli.md), [MCP setup](agents.md) and [fitting a custom configuration](fitting.md).

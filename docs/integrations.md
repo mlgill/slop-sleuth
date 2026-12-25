@@ -2,46 +2,13 @@
 
 ## Marked on macOS
 
-For marks and scores in one window, follow the [live preview setup](../README.md#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font, and the JavaScript file keeps your selections across saves.
+For marks and scores in one window, follow the [live preview setup](get-started.md#marked-on-mac). Keep writing in your editor and save to refresh Marked. The preprocessor embeds the font, and the JavaScript file keeps your selections across saves.
 
-The **Font marks** setting controls the red underlines, while **Scoring** controls the penalties. In the [workshop draft](../examples/library-workshop/before.md), hover over “in order to” and switch from Baseline to Casual. The penalty drops from two points to one. These WebKit captures use Marked’s Apex renderer and built-in GitHub style.
+The **Font marks** setting controls the red underlines, while **Scoring** controls the penalties. In the [workshop draft](https://github.com/mlgill/slop-sleuth/blob/main/examples/library-workshop/before.md), hover over “in order to” and switch from Baseline to Casual. The penalty drops from two points to one. These WebKit captures use Marked’s [Apex renderer](https://github.com/ApexMarkdown/apex) and built-in GitHub style.
 
 ![The same red underline with a two-point penalty under Baseline and a one-point penalty under Casual](assets/marked-penalties.png)
 
 Open **Findings** for paragraph totals. A disclosure arrow appears when the paragraph has details to list. Document-wide findings stay in the list.
-
-## Optional paired windows
-
-The [base installation](get-started.md) includes the pair command. You need Marked 3 and Pandoc for Markdown. Plain text keeps its line breaks and literal punctuation. The scorer still applies its usual code exclusions. The pair runs locally without a browser, server or Marked processor rule.
-
-```sh
-slop-sleuth-pair --watch "My draft.md"
-slop-sleuth-pair --profile professional-email "Letter.txt"
-```
-
-The first command watches saves with all rules. The second opens a snapshot. Use UTF-8 files you own up to 1 MiB, with no symlinks or hard links. On macOS use a physical path such as /private/tmp. Edit the original in your usual editor. The pair only reads it.
-
-### Drop a file or choose one
-
-Install Apple’s Command Line Tools and Pandoc, then run `slop-sleuth-pair --install-app`. This compiles a local app with an ad hoc signature. It has no Developer ID or notarization. Keep the Python environment and Pandoc in place. The app registers as an alternate viewer. It leaves your default editor alone.
-
-Drop a single .md or .txt file on **Slop Sleuth Marked** in your home Applications folder, or double-click it to choose one. Stop watching before starting another session. To uninstall or rebuild, quit and move the app to Trash.
-
-### Review a save
-
-Drag Preview and Score side by side if needed. Choose a green mark in Score to jump to the yellow passage. Click the highlight to return to the first matching row. Overlaps share a mark. If the source location is uncertain, the row has no link.
-
-The watcher checks once a second and waits for two equal reads. Each save replaces two files in sequence. If the windows disagree, wait for both to refresh. Links use revision-specific targets. While a save is unreadable, the last good pair stays on screen. Relaunch if you move the file or either view stays stale. Code, embedded HTML and complicated markup may lack highlights. Remote images and web links are disabled. Some local images and links inside the draft folder remain active. Use trusted drafts and review Marked’s own processor and network settings.
-
-### Stop and remove private copies
-
-Click **Stop Watching** or press Control-C in Terminal. Closing Marked alone leaves the watcher running. Close the two Marked windows. Replace PAIR_ID with the 16 characters from the window titles or command output.
-
-```sh
-slop-sleuth-pair --clean PAIR_ID
-```
-
-Until cleanup, both copies contain private text under `~/Library/Application Support/Slop Sleuth Marked/Pairs/PAIR_ID/`. Keep the files together and unedited. Each launch creates a separate pair. Backups and Marked’s recent files can retain information after cleanup.
 
 ## Optional source proof sheet
 
@@ -49,7 +16,7 @@ For a read-only view of the Markdown source, use this separate processor.
 The processor underlines findings in escaped Markdown source. Hover for
 advice. The list includes findings without a precise location.
 
-1. Install the [reader extra](reader.md). From the repository root, try the processor with a synthetic buffer and copy its absolute path.
+1. Install the [local reader](reader.md) environment. From the repository root, test the processor on a sample buffer and print its absolute path.
 
    ```sh
    MARKED_PHASE=PROCESS MARKED_PATH=example.sleuth.md \
@@ -72,21 +39,10 @@ and [custom styles](https://marked2app.com/help/Custom_Styles.html).
 
 ## Local passage experiment
 
-Supply a local JSON file. Use only data you have permission to use and follow its license.
-The adapter reads a numeric `threshold` and a `weights` map from case-sensitive character
-sequences of lengths one through six to finite numbers. Use regular files you own, without symlinks, up
-to 1 MiB. Place the independently verified lowercase SHA-256 digest in
-`rank.json.sha256` beside `rank.json`. A single line of shasum output with the digest first also works. The check detects changed bytes.
-It cannot establish origin or rights.
+Pass a local JSON weights file with `--model`, using only data you have permission to use under its license. The adapter reads a numeric `threshold` and a `weights` map from case-sensitive 1–6 character sequences to finite numbers. Both files must be readable UTF-8 files up to 1 MiB each. The reader resolves symbolic links once when opening each file. Put the lowercase SHA-256 digest in `rank.json.sha256` beside `rank.json`; a single line of `shasum` output with the digest first also works. The digest detects changed bytes; it does not establish origin or rights.
 
 ```sh
 slop-sleuth --viz --model /absolute/path/rank.json draft.md
 ```
 
-The first 160 whitespace-separated words include Markdown and code. The
-adapter skips passages with fewer than 45 words containing ASCII letters.
-Use English only. It converts digit runs to zero, limits punctuation, pads
-the text and adds each matching character weight at each position. The sidebar compares that sum with the threshold in your file. It cannot establish authorship or predict which changes
-will improve an email or technical report. A short sample, a different genre
-or a code-heavy file can make the comparison misleading. No finding,
-paragraph penalty, semantic review, lint score or exit status uses the value.
+The adapter inspects the first 160 whitespace-separated words (including Markdown and code) and skips passages with fewer than 45 words containing ASCII letters. Use English only. It collapses digit runs to `0`, filters punctuation, pads the text, sums matching character weights at each position, and compares the total with `threshold`. This experimental signal stays separate from linting. No finding, paragraph penalty, semantic review, score, or exit status uses it, and it cannot establish authorship or tell you what to edit. Short drafts, genre shifts, or heavy code can skew the total.

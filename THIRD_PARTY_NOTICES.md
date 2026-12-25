@@ -23,4 +23,12 @@ from [Slop Sans by Context](https://github.com/context-dot-dev/slopsans).
 
 ## Repository artwork and fonts
 
-The inherited landing and benchmark trees contain Literata and Rubik Wet Paint under the [SIL Open Font License](FONT-LICENSE.txt). Neither ships in the Python packages. The documentation icon comes from the upstream MIT repository.
+The inherited landing and benchmark trees contain Literata and Rubik Wet Paint under the [SIL Open Font License](FONT-LICENSE.txt). The Python package includes a modified Literata face, Slop Sleuth Weighted, with its [OFL notice](src/slop_sleuth_reader/font/OFL.txt).
+
+## Rule contributors
+
+- [@SinatrasC](https://github.com/SinatrasC) contributed to closing-aphorism, copula-chain, extreme-sentence, paragraph-balance, paragraph-cv, slop-phrase, slop-word.
+
+- [@chris-alexiuk](https://github.com/chris-alexiuk) contributed to intrasentence-keyword-bold.
+
+- [@eric-tramel](https://github.com/eric-tramel) contributed to ai-disclosure, blockquote-density, bold-term-bullet-run, bullet-density, closing-aphorism, colon-density, contrast-pair, copula-chain, em-dash-density, extreme-sentence, horizontal-rule-overuse, intrasentence-keyword-bold, paragraph-balance, paragraph-cv, phrase-reuse, pithy-fragment, placeholder, rhythm, setup-resolution, slop-phrase, slop-word, structural-pattern, tone-marker, weasel-phrase.

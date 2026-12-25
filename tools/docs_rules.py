@@ -11,7 +11,6 @@ of ``assets/default.jsonl``, and writes one Markdown page per rule under
 from __future__ import annotations
 
 import argparse
-import html
 import inspect
 import json
 import re
@@ -45,21 +44,6 @@ _KNOWN_SECTIONS: frozenset[str] = frozenset(
         "Example Non-Violations",
     }
 )
-_GH_ICON_SVG = (
-    '<svg class="sg-source-chip__icon" viewBox="0 0 24 24" width="14" '
-    'height="14" aria-hidden="true" focusable="false">'
-    '<path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 '
-    "9.39 7.86 10.91.58.11.79-.25.79-.56v-2.02c-3.2.7-3.87-1.54-3.87-1.54-"
-    ".52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 "
-    "1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-"
-    "5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 "
-    "0 0 .97-.31 3.18 1.18.92-.26 1.9-.39 2.88-.4.98.01 1.96.14 2.88.4 "
-    "2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.19 1.84 "
-    "1.19 3.1 0 4.43-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.15v3.19c0 .31"
-    ".21.68.8.56 4.57-1.52 7.85-5.83 7.85-10.91C23.5 5.73 18.27.5 12 .5Z"
-    '"/></svg>'
-)
-
 _LEVEL_ORDER: tuple[str, ...] = ("word", "sentence", "paragraph", "passage")
 _LEVEL_LABEL: dict[str, str] = {
     "word": "Word",
@@ -105,14 +89,6 @@ class ExtraSection:
 
 
 @dataclass(frozen=True)
-class Contributor:
-    """A rule-file contributor from the original rule documentation."""
-
-    login: str
-    name: str
-
-
-@dataclass(frozen=True)
 class ParsedDocstring:
     """Structured view of a rule module's docstring sections."""
 
@@ -136,7 +112,6 @@ class RuleDoc:
     defaults: ConfigMap
     slug: str
     title: str
-    contributors: tuple[Contributor, ...]
 
 
 def _load_default_configs() -> dict[str, ConfigMap]:
@@ -267,20 +242,6 @@ def _rule_slug(rule_type: type[Rule[Any]]) -> str:
     return _slug(_CAMEL_SPLIT_RE.sub("-", trimmed))
 
 
-# Credits recorded in the last pre-import rule pages (85a4130). A shallow
-# checkout and the snapshot importer cannot identify upstream rule authors.
-_UPSTREAM: dict[str, list[str]] = json.loads(
-    Path(__file__).with_name("upstream_contributors.json").read_text(encoding="utf-8")
-)
-
-
-def _load_contributors(path: str) -> tuple[Contributor, ...]:
-    """Preserve recorded upstream attribution even when building offline."""
-    if path not in _UPSTREAM:
-        return ()
-    return tuple(Contributor(login=login, name=login) for login in _UPSTREAM[path])
-
-
 def _load_rule_doc(dotted_path: str, defaults: dict[str, ConfigMap]) -> RuleDoc:
     """Import one rule class and gather everything needed to render it."""
     module_name, _, class_name = dotted_path.rpartition(".")
@@ -298,131 +259,7 @@ def _load_rule_doc(dotted_path: str, defaults: dict[str, ConfigMap]) -> RuleDoc:
         defaults=defaults.get(dotted_path, {}),
         slug=_rule_slug(rule_type),
         title=_rule_title(rule_type),
-        contributors=_load_contributors(_rule_slug(rule_type)),
     )
-
-
-def _format_inline(text: str) -> str:
-    """Escape for HTML and lift ``**bold**`` into ``<strong>`` spans."""
-    escaped = html.escape(text, quote=False)
-    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
-
-
-def _render_header(doc: RuleDoc, summary: str, source_url: str) -> str:
-    """Render the top eyebrow + title + source chip + lede block."""
-    level = doc.rule_type.level.value
-    level_label = _LEVEL_LABEL[level].upper()
-    title = html.escape(doc.title)
-    lines = [
-        f'<header class="sg-rule-page__header sg-rule-page__header--{level}">',
-        f'  <div class="sg-rule-page__eyebrow">{level_label}</div>',
-        '  <div class="sg-rule-page__titlebar">',
-        f'    <h1 class="sg-rule-page__title">{title}</h1>',
-        f'    <a class="sg-source-chip" href="{html.escape(source_url)}">'
-        f"{_GH_ICON_SVG}<span>source</span></a>",
-        "  </div>",
-    ]
-    if summary:
-        lines.append(f'  <p class="sg-rule-page__lede" markdown>{summary}</p>')
-    lines.append("</header>")
-    return "\n".join(lines)
-
-
-def _render_meta_row(doc: RuleDoc) -> str:
-    """Render the three-column Class / Rule name / Count key strip."""
-    items = [
-        ("Class", doc.rule_type.__name__),
-        ("Rule name", doc.rule_type.name),
-        ("Count key", doc.rule_type.count_key),
-    ]
-    parts = ['<dl class="sg-rule-meta">']
-    for label, value in items:
-        parts.append(
-            '  <div class="sg-rule-meta__item">'
-            f"<dt>{html.escape(label)}</dt>"
-            f"<dd><code>{html.escape(value)}</code></dd>"
-            "</div>"
-        )
-    parts.append("</dl>")
-    return "\n".join(parts)
-
-
-def _render_behavior_table(doc: RuleDoc) -> str:
-    """Render the combined Triggers/Non-triggers table with status cells."""
-    rows: list[str] = []
-    for item in doc.parsed.example_violations:
-        rows.append(_render_behavior_row("flag", "Flag", item))
-    for item in doc.parsed.example_non_violations:
-        rows.append(_render_behavior_row("pass", "Pass", item))
-    if not rows:
-        return "_No behavior examples documented._"
-    return "\n".join(
-        [
-            '<table class="sg-behavior">',
-            "  <thead>",
-            "    <tr>"
-            '<th class="sg-behavior__th-result">Result</th>'
-            "<th>Input text</th>"
-            "<th>Why</th>"
-            "</tr>",
-            "  </thead>",
-            "  <tbody>",
-            *[f"    {row}" for row in rows],
-            "  </tbody>",
-            "</table>",
-        ]
-    )
-
-
-def _render_behavior_row(variant: str, label: str, item: Example) -> str:
-    """Render one row of the behavior table."""
-    text_html = _format_inline(item.text)
-    note_html = _format_inline(item.note) if item.note else ""
-    return (
-        f'<tr class="sg-behavior__row sg-behavior__row--{variant}">'
-        '<td class="sg-behavior__result">'
-        f'<span class="sg-status sg-status--{variant}">'
-        '<span class="sg-status__dot" aria-hidden="true"></span>'
-        f"{label}</span></td>"
-        f'<td><code class="sg-behavior__input">{text_html}</code></td>'
-        f'<td class="sg-behavior__why">{note_html}</td>'
-        "</tr>"
-    )
-
-
-def _render_defaults(defaults: ConfigMap) -> str:
-    """Render the default-configuration grid."""
-    if not defaults:
-        return "_No configurable parameters._"
-    parts = ['<div class="sg-defaults">']
-    for key in sorted(defaults):
-        value = defaults[key]
-        parts.append(
-            '  <div class="sg-defaults__item">'
-            f'<span class="sg-defaults__label">{html.escape(key)}</span>'
-            f'<span class="sg-defaults__value">{html.escape(str(value))}</span>'
-            "</div>"
-        )
-    parts.append("</div>")
-    return "\n".join(parts)
-
-
-def _render_contributors(contributors: tuple[Contributor, ...]) -> str:
-    """Render the upstream contributor chips."""
-    if not contributors:
-        return "_No contributors detected._"
-    parts = ['<div class="sg-contributors">']
-    for c in contributors:
-        avatar = f"https://github.com/{c.login}.png?size=72"
-        parts.append(
-            f'  <a class="sg-contrib" href="https://github.com/{c.login}">'
-            f'<img class="sg-contrib__avatar" src="{avatar}" '
-            'alt="" loading="lazy" width="24" height="24" />'
-            f'<span class="sg-contrib__name">@{c.login}</span>'
-            "</a>"
-        )
-    parts.append("</div>")
-    return "\n".join(parts)
 
 
 def _group_by_level(docs: list[RuleDoc]) -> dict[str, list[RuleDoc]]:
@@ -438,67 +275,35 @@ def render_rule_page(doc: RuleDoc) -> str:
     source_url = f"{_REPO_SOURCE_URL}/{doc.relative_source_path.as_posix()}"
     summary = doc.parsed.summary or doc.parsed.objective or ""
 
-    lines: list[str] = [
-        "---",
-        "icon: lucide/shield-check",
-        f"title: {doc.title}",
-        f"description: {summary}",
-        "---",
-        "",
-        '<div class="sg-rule-page" markdown>',
-        "",
-        _render_header(doc, summary, source_url),
-        "",
-        _render_meta_row(doc),
-        "",
-        "## Behavior",
-        "",
-        _render_behavior_table(doc),
-        "",
-    ]
+    lines = [f"# {doc.title}", "", summary, "", f"[Python source]({source_url})", ""]
+    for heading, examples in (
+        ("Flagged", doc.parsed.example_violations),
+        ("Not flagged", doc.parsed.example_non_violations),
+    ):
+        if examples:
+            lines.extend([f"## {heading}", ""])
+            for item in examples:
+                lines.append(f"- `{item.text}` {item.note}".rstrip())
+            lines.append("")
     if doc.parsed.severity:
         lines.extend(["## Severity", "", doc.parsed.severity, ""])
     for extra in doc.parsed.extras:
         lines.extend([f"## {extra.title}", "", extra.body, ""])
     lines.extend(
         [
-            "## Default configuration",
+            "## Casual configuration"
+            if doc.dotted_path.endswith(".SubstantialProseStyleRule")
+            else "## Default configuration",
             "",
-            _render_defaults(doc.defaults),
+            *[f"- `{key}` = `{value}`" for key, value in doc.defaults.items()],
             "",
         ]
     )
-    if doc.contributors:
-        lines.extend(
-            [
-                "## Contributors",
-                "",
-                _render_contributors(doc.contributors),
-                "",
-            ]
-        )
-    lines.append("</div>")
     return "\n".join(lines).rstrip() + "\n"
 
 
-def _render_index_card(doc: RuleDoc) -> str:
-    """Render one rule as a compact card on the landing page."""
-    summary = doc.parsed.summary or doc.parsed.objective or ""
-    return "\n".join(
-        [
-            '<div class="sg-rule-card">',
-            f'  <a class="sg-rule-card__link" href="./{doc.slug}/">',
-            f'    <div class="sg-rule-card__head">'
-            f'<span class="sg-rule-card__title">{doc.title}</span></div>',
-            f'    <p class="sg-rule-card__summary">{summary}</p>',
-            "  </a>",
-            "</div>",
-        ]
-    )
-
-
 def render_index_page(docs: list[RuleDoc]) -> str:
-    """Render the rule library overview page with per-level card grids."""
+    """List the rules by scope."""
     groups = _group_by_level(docs)
     total = len(docs)
     default_count = sum(1 for doc in docs if doc.dotted_path in DEFAULT_RULE_PATHS)
@@ -510,20 +315,20 @@ def render_index_page(docs: list[RuleDoc]) -> str:
         "---",
         "icon: lucide/list-checks",
         "title: Rule library",
-        "description: Catalog of the rules that Slop Sleuth runs on every check.",
+        "description: Python rules, examples and scoring settings.",
         "---",
         "",
         "# Rule library",
         "",
-        "Slop Sleuth ships a pipeline of small, independently scored rules. "
-        "Each rule targets one formulaic pattern, flags the exact matching "
-        "spans, and contributes a penalty toward the final score.",
+        "Python checks individual phrases and patterns across the document. "
+        "The font can underline selected phrases, including AI disclosures such as "
+        "“as of my knowledge cutoff”.",
         "",
         f"The library lists **{total} rules** across four scopes — "
-        f"**{default_count}** in the default `ai_slop` pipeline and "
+        f"**{default_count}** in the default `ai_slop` pipeline, "
         f"**{optional_count}** in the opt-in `writing_quality` preset, and "
         f"**{profile_count}** additional rule for audience profiles. "
-        "Open a card to read the full rule page, including example "
+        "Select a rule to read the full rule page, including example "
         "violations, default thresholds, and a link to the source file.",
         "",
     ]
@@ -536,10 +341,8 @@ def render_index_page(docs: list[RuleDoc]) -> str:
         body.append("")
         body.append(_LEVEL_BLURB[level])
         body.append("")
-        body.append('<div class="sg-rule-grid">')
         for doc in level_docs:
-            body.append(_render_index_card(doc))
-        body.append("</div>")
+            body.append(f"- [{doc.title}]({doc.slug}.md)")
         body.append("")
     return "\n".join(header + body).rstrip() + "\n"
 
