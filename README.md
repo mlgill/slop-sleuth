@@ -10,6 +10,8 @@
 
 Slop Sleuth checks your writing locally. See flagged phrases and your score update as you edit in a browser or save a draft in [Marked](https://markedapp.com/) on Mac. Scores are not a definitive indicator of whether text was written by a human or AI.
 
+For a detailed explanation of how the font works, read [Slop Sleuth: A Font That Marks Up Your Drafts](https://modernscientist.com/posts/2026/2026-12-25-slop_sleuth_a_font_that_marks_up_your_drafts/).
+
 ## Browser preview
 
 | Original | Edited |
