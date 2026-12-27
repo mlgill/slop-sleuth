@@ -360,7 +360,6 @@ def fit_main(argv: list[str] | None = None) -> int:
             else []
         )
 
-        pipeline = Pipeline.from_jsonl(args.init)
         samples, labels = _load_examples_from_paths(train_paths, default_label=1)
         if negative_paths:
             negative_samples, negative_labels = _load_examples_from_paths(
@@ -371,6 +370,10 @@ def fit_main(argv: list[str] | None = None) -> int:
             samples.extend(negative_samples)
             labels.extend(negative_labels)
 
+        if set(labels) != {0, 1}:
+            raise ValueError("fitting requires both positive and negative examples")
+
+        pipeline = Pipeline.from_jsonl(args.init)
         pipeline.fit(
             samples,
             labels,
