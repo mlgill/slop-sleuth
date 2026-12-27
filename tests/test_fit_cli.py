@@ -28,65 +28,79 @@ def test_fit_main_version_flag_prints_package_version(
     assert captured.err == ""
 
 
-def test_fit_main_uses_default_positive_labels_and_writes_output(
+@pytest.mark.parametrize("no_calibration", [False, True])
+@pytest.mark.parametrize(
+    ("name", "data", "as_negative"),
+    [
+        ("good.md", "We counted ten books.", False),
+        ("good.jsonl", '{"text":"We counted ten books."}\n', False),
+        ("bad.jsonl", '{"text":"A seamless approach.","label":0}\n', False),
+        ("forced.jsonl", '{"text":"A seamless approach.","label":0}\n', True),
+    ],
+)
+def test_single_class_fit_does_not_overwrite_saved_rules(
     write_text_file,
-    fit_pipeline,
     capsys: pytest.CaptureFixture[str],
+    name: str,
+    data: str,
+    as_negative: bool,
+    no_calibration: bool,
 ) -> None:
-    """Rows missing ``label`` should default to positive (1)."""
-    dataset = write_text_file(
-        "data.jsonl",
-        "\n".join(
-            [
-                '{"text":"first target sample"}',
-                '{"text":"second target sample","label":1}',
-            ]
-        ),
-    )
-    output = write_text_file("rules.fitted.jsonl", "")
-    exit_code = fit_cli.fit_main([str(dataset), str(output)])
+    """One effective class must not replace a writer's previous settings."""
+    dataset = write_text_file(name, data)
+    output = write_text_file("rules.fitted.jsonl", "keep my previous settings")
+    args = ["--output", str(output), str(dataset)]
+    if as_negative:
+        negative = write_text_file(
+            "negative.jsonl", '{"text":"A seamless approach.","label":1}\n'
+        )
+        args.extend(["--negative-dataset", str(negative)])
+    if no_calibration:
+        args.append("--no-calibration")
 
-    assert exit_code == fit_cli.EXIT_OK
-    assert fit_pipeline.loaded_paths == [None]
-    assert len(fit_pipeline.fit_calls) == 1
-    assert fit_pipeline.fit_calls[0].samples == (
-        "first target sample",
-        "second target sample",
-    )
-    assert fit_pipeline.fit_calls[0].labels == (1, 1)
-    assert fit_pipeline.fit_calls[0].calibrate_contrastive is True
-    assert fit_pipeline.output_paths == [output]
-
+    assert fit_cli.fit_main(args) == fit_cli.EXIT_ERROR
+    assert output.read_text() == "keep my previous settings"
     captured = capsys.readouterr()
-    assert "fitted 2 samples" in captured.out
-    assert captured.err == ""
+    assert "both positive and negative" in captured.err
+    assert captured.out == ""
 
 
-def test_fit_main_supports_multi_input_mode_with_output_flag(
+@pytest.mark.parametrize("mode", ["mixed", "separate", "mixed-and-separate"])
+def test_contrastive_cli_inputs_write_usable_fitted_rules(
     write_text_file,
-    fit_pipeline,
+    capsys: pytest.CaptureFixture[str],
+    mode: str,
 ) -> None:
-    """Multi-input mode should use ``--output`` and label text files as positives."""
-    first = write_text_file("first.txt", "first freeform text")
-    second = write_text_file("second.md", "second markdown body")
-    output = write_text_file("rules.fitted.jsonl", "")
-    exit_code = fit_cli.fit_main(
-        [
+    """Supported combined inputs must fit real rules a writer can load."""
+    first = write_text_file("first.txt", "We counted ten books.")
+    second = write_text_file("second.md", "The last box held two more.")
+    mixed = write_text_file(
+        "mixed.jsonl",
+        '{"text":"We counted ten books."}\n'
+        '{"text":"A robust and seamless approach.","label":0}\n',
+    )
+    negative = write_text_file(
+        "negative.jsonl", '{"text":"A robust and seamless approach.","label":1}\n'
+    )
+    output = write_text_file("rules.fitted.jsonl", "previous settings")
+    if mode == "mixed":
+        args = [str(mixed), str(output)]
+    else:
+        train = [str(first), str(second)] if mode == "separate" else [str(mixed)]
+        args = [
             "--output",
             str(output),
-            str(first),
-            str(second),
+            "--negative-dataset",
+            str(negative),
+            "--",
+            *train,
         ]
-    )
 
-    assert exit_code == fit_cli.EXIT_OK
-    assert fit_pipeline.fit_calls[0].samples == (
-        "first freeform text",
-        "second markdown body",
-    )
-    assert fit_pipeline.fit_calls[0].labels == (1, 1)
-    assert fit_pipeline.fit_calls[0].calibrate_contrastive is True
-    assert fit_pipeline.output_paths == [output]
+    assert fit_cli.fit_main(args) == fit_cli.EXIT_OK
+    assert fit_cli.Pipeline.from_jsonl(output).rules
+    captured = capsys.readouterr()
+    assert "calibration=on" in captured.out
+    assert captured.err == ""
 
 
 def test_fit_main_supports_init_and_negative_dataset_normalization(
@@ -313,7 +327,9 @@ def test_fit_main_can_disable_post_fit_calibration(
     fit_pipeline,
 ) -> None:
     """``--no-calibration`` should disable post-fit contrastive calibration."""
-    target = write_text_file("target.txt", "target body")
+    target = write_text_file(
+        "target.jsonl", '{"text":"target body"}\n{"text":"negative body","label":0}\n'
+    )
     output = write_text_file("rules.fitted.jsonl", "")
 
     exit_code = fit_cli.fit_main(
